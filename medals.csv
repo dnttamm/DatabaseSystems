@@ -1,0 +1,2316 @@
+medal_id,medal_date,medal_type,Athleticslete_id,gender,sport_name,event_name,country_code
+100,2024-07-27,Gold Medal,1903136,Male,Cycling Road,Men's Individual Time Triathlonal,BEL
+101,2024-07-27,Silver Medal,1923520,Male,Cycling Road,Men's Individual Time Triathlonal,ITA
+102,2024-07-27,Bronze Medal,1903147,Male,Cycling Road,Men's Individual Time Triathlonal,BEL
+103,2024-07-27,Gold Medal,1940173,Female,Cycling Road,Women's Individual Time Triathlonal,AUS
+104,2024-07-27,Silver Medal,1912525,Female,Cycling Road,Women's Individual Time Triathlonal,GBR
+105,2024-07-27,Bronze Medal,1955079,Female,Cycling Road,Women's Individual Time Triathlonal,USA
+106,2024-07-27,Gold Medal,1927149,Male,Diving,Men's Sabre Individual,KOR
+107,2024-07-27,Silver Medal,1937783,Male,Diving,Men's Sabre Individual,TUN
+108,2024-07-27,Bronze Medal,1924595,Male,Diving,Men's Sabre Individual,ITA
+109,2024-07-27,Gold Medal,1963262,Female,Fencing,Women's Épée Individual,HKG
+110,2024-07-27,Silver Medal,1916183,Female,Fencing,Women's Épée Individual,FRA
+111,2024-07-27,Bronze Medal,1946375,Female,Fencing,Women's Épée Individual,HUN
+112,2024-07-27,Gold Medal,1935408,Male,Fencing,Men -60 kg,KAZ
+113,2024-07-27,Silver Medal,1891304,Male,Fencing,Men -60 kg,FRA
+114,2024-07-27,Bronze Medal,1896752,Male,Fencing,Men -60 kg,JPN
+115,2024-07-27,Bronze Medal,1563544,Male,Judo,Men -60 kg,ESP
+116,2024-07-27,Gold Medal,1896735,Female,Judo,Women -48 kg,JPN
+117,2024-07-27,Silver Medal,1914467,Female,Judo,Women -48 kg,MGL
+118,2024-07-27,Bronze Medal,1891280,Female,Judo,Women -48 kg,FRA
+119,2024-07-27,Bronze Medal,1571911,Female,Judo,Women -48 kg,SWE
+120,2024-07-27,Gold Medal,1907192,Male,Judo,Men's 400m Freestyle,GER
+121,2024-07-27,Silver Medal,1946172,Male,Judo,Men's 400m Freestyle,AUS
+122,2024-07-27,Bronze Medal,4654306,Male,Judo,Men's 400m Freestyle,KOR
+123,2024-07-27,Gold Medal,1946150,Female,Rugby Sevens,Women's 400m Freestyle,AUS
+124,2024-07-27,Silver Medal,1967140,Female,Rugby Sevens,Women's 400m Freestyle,CAN
+125,2024-07-27,Bronze Medal,1935938,Female,Rugby Sevens,Women's 400m Freestyle,USA
+126,2024-07-28,Gold Medal,1940205,Female,Shooting,Women's Kayak Single,AUS
+127,2024-07-28,Silver Medal,1942126,Female,Shooting,Women's Kayak Single,POL
+128,2024-07-28,Bronze Medal,1896045,Female,Shooting,Women's Kayak Single,GBR
+129,2024-07-28,Gold Medal,1895672,Female,Swimming,Women's Cross-country,FRA
+130,2024-07-28,Silver Medal,1955070,Female,Swimming,Women's Cross-country,USA
+131,2024-07-28,Bronze Medal,1564023,Female,Swimming,Women's Cross-country,SWE
+132,2024-07-28,Gold Medal,1896548,Male,Swimming,Men's Épée Individual,JPN
+133,2024-07-28,Silver Medal,1916194,Male,Swimming,Men's Épée Individual,FRA
+134,2024-07-28,Bronze Medal,1936462,Male,Swimming,Men's Épée Individual,EGY
+135,2024-07-28,Gold Medal,1950611,Female,Swimming,Women's Foil Individual,USA
+136,2024-07-28,Silver Medal,1950643,Female,Swimming,Women's Foil Individual,USA
+137,2024-07-28,Bronze Medal,1973213,Female,Swimming,Women's Foil Individual,CAN
+138,2024-07-28,Gold Medal,1896763,Male,Swimming,Men -66 kg,JPN
+139,2024-07-28,Silver Medal,1953840,Male,Swimming,Men -66 kg,BRA
+140,2024-07-28,Bronze Medal,1935410,Male,Swimming,Men -66 kg,KAZ
+141,2024-07-28,Bronze Medal,1561138,Male,Archery,Men -66 kg,MDA
+142,2024-07-28,Gold Medal,1566997,Female,Archery,Women -52 kg,UZB
+143,2024-07-28,Silver Medal,1550162,Female,Archery,Women -52 kg,KOS
+144,2024-07-28,Bronze Medal,1953817,Female,Canoe Slalom,Women -52 kg,BRA
+145,2024-07-28,Bronze Medal,1891283,Female,Canoe Slalom,Women -52 kg,FRA
+146,2024-07-28,Gold Medal,1913907,Male,Canoe Slalom,10m Air Pistol Men,CHN
+147,2024-07-28,Silver Medal,1551388,Male,Cycling Mountain Bike,10m Air Pistol Men,ITA
+148,2024-07-28,Bronze Medal,1551387,Male,Cycling Mountain Bike,10m Air Pistol Men,ITA
+149,2024-07-28,Gold Medal,1893972,Female,Cycling Mountain Bike,10m Air Pistol Women,KOR
+150,2024-07-28,Silver Medal,1893930,Female,Fencing,10m Air Pistol Women,KOR
+151,2024-07-28,Bronze Medal,1538159,Female,Fencing,10m Air Pistol Women,IND
+152,2024-07-28,Gold Medal,1902055,Female,Fencing,Women's Street,JPN
+153,2024-07-28,Silver Medal,1902069,Female,Fencing,Women's Street,JPN
+154,2024-07-28,Bronze Medal,1955689,Female,Fencing,Women's Street,BRA
+155,2024-07-28,Gold Medal,1925633,Male,Fencing,Men's 100m Breaststroke,ITA
+156,2024-07-28,Silver Medal,1956469,Male,Judo,Men's 100m Breaststroke,GBR
+157,2024-07-28,Silver Medal,1935901,Male,Judo,Men's 100m Breaststroke,USA
+158,2024-07-28,Gold Medal,1909294,Male,Judo,Men's 400m Individual Medley,FRA
+159,2024-07-28,Silver Medal,1963635,Male,Judo,Men's 400m Individual Medley,JPN
+160,2024-07-28,Bronze Medal,1935903,Male,Judo,Men's 400m Individual Medley,USA
+161,2024-07-28,Gold Medal,1935923,Female,Judo,Women's 100m BuTable Tennisrfly,USA
+162,2024-07-28,Silver Medal,1935998,Female,Judo,Women's 100m BuTable Tennisrfly,USA
+163,2024-07-28,Bronze Medal,1945125,Female,Judo,Women's 100m BuTable Tennisrfly,CHN
+164,2024-07-29,Gold Medal,1880479,Male,Shooting,Men's Canoe Single,FRA
+165,2024-07-29,Silver Medal,1896030,Male,Shooting,Men's Canoe Single,GBR
+166,2024-07-29,Bronze Medal,1961080,Male,Shooting,Men's Canoe Single,SVK
+167,2024-07-29,Gold Medal,1912546,Male,Shooting,Men's Cross-country,GBR
+168,2024-07-29,Silver Medal,1895687,Male,Shooting,Men's Cross-country,FRA
+169,2024-07-29,Bronze Medal,1943604,Male,Shooting,Men's Cross-country,RSA
+170,2024-07-29,Gold Medal,1914921,Male,Skateboarding,Eventing Individual,GER
+171,2024-07-29,Silver Medal,1940438,Male,Skateboarding,Eventing Individual,AUS
+172,2024-07-29,Bronze Medal,1970898,Female,Skateboarding,Eventing Individual,GBR
+173,2024-07-29,Gold Medal,1963245,Male,Swimming,Men's Foil Individual,HKG
+174,2024-07-29,Silver Medal,1924289,Male,Swimming,Men's Foil Individual,ITA
+175,2024-07-29,Bronze Medal,1950602,Male,Swimming,Men's Foil Individual,USA
+176,2024-07-29,Gold Medal,1916223,Female,Swimming,Women's Sabre Individual,FRA
+177,2024-07-29,Silver Medal,1916222,Female,Swimming,Women's Sabre Individual,FRA
+178,2024-07-29,Bronze Medal,1897644,Female,Swimming,Women's Sabre Individual,UKR
+179,2024-07-29,Gold Medal,1972337,Male,Swimming,Men -73 kg,AZE
+180,2024-07-29,Silver Medal,1891311,Male,Swimming,Men -73 kg,FRA
+181,2024-07-29,Bronze Medal,1563437,Male,Swimming,Men -73 kg,MDA
+182,2024-07-29,Bronze Medal,1896740,Male,Archery,Men -73 kg,JPN
+183,2024-07-29,Gold Medal,1955526,Female,Archery,Women -57 kg,CAN
+184,2024-07-29,Silver Medal,1928067,Female,Archery,Women -57 kg,KOR
+185,2024-07-29,Bronze Medal,1896733,Female,Artistic Gymnastics,Women -57 kg,JPN
+186,2024-07-29,Bronze Medal,1891286,Female,Artistic Gymnastics,Women -57 kg,FRA
+187,2024-07-29,Gold Medal,1913899,Male,Artistic Gymnastics,10m Air Rifle Men,CHN
+188,2024-07-29,Silver Medal,1572919,Male,Canoe Slalom,10m Air Rifle Men,SWE
+189,2024-07-29,Bronze Medal,1888047,Male,Canoe Slalom,10m Air Rifle Men,CRO
+190,2024-07-29,Gold Medal,1893845,Female,Canoe Slalom,10m Air Rifle Women,KOR
+191,2024-07-29,Silver Medal,1913945,Female,Cycling Mountain Bike,10m Air Rifle Women,CHN
+192,2024-07-29,Bronze Medal,1976545,Female,Cycling Mountain Bike,10m Air Rifle Women,SUI
+193,2024-07-29,Gold Medal,1902081,Male,Cycling Mountain Bike,Men's Street,JPN
+194,2024-07-29,Silver Medal,1944226,Male,Diving,Men's Street,USA
+195,2024-07-29,Bronze Medal,1944232,Male,Diving,Men's Street,USA
+196,2024-07-29,Gold Medal,1925635,Male,Diving,Men's 100m Backstroke,ITA
+197,2024-07-29,Silver Medal,1945132,Male,Equestrian,Men's 100m Backstroke,CHN
+198,2024-07-29,Bronze Medal,1935957,Male,Equestrian,Men's 100m Backstroke,USA
+199,2024-07-29,Gold Medal,1543549,Male,Equestrian,Men's 200m Freestyle,ROU
+200,2024-07-29,Silver Medal,1903617,Male,Equestrian,Men's 200m Freestyle,GBR
+201,2024-07-29,Bronze Medal,1935918,Male,Equestrian,Men's 200m Freestyle,USA
+202,2024-07-29,Gold Medal,1962589,Female,Equestrian,Women's 100m Breaststroke,RSA
+203,2024-07-29,Silver Medal,1945200,Female,Fencing,Women's 100m Breaststroke,CHN
+204,2024-07-29,Bronze Medal,1543304,Female,Fencing,Women's 100m Breaststroke,IRL
+205,2024-07-29,Gold Medal,1946218,Female,Fencing,Women's 200m Freestyle,AUS
+206,2024-07-29,Silver Medal,1946150,Female,Fencing,Women's 200m Freestyle,AUS
+207,2024-07-29,Bronze Medal,1925125,Female,Fencing,Women's 200m Freestyle,HKG
+208,2024-07-29,Gold Medal,1967140,Female,Fencing,Women's 400m Individual Medley,CAN
+209,2024-07-29,Silver Medal,1935909,Female,Judo,Women's 400m Individual Medley,USA
+210,2024-07-29,Bronze Medal,1936001,Female,Judo,Women's 400m Individual Medley,USA
+211,2024-07-30,Gold Medal,1896765,Male,Judo,Men -81 kg,JPN
+212,2024-07-30,Silver Medal,1546651,Male,Judo,Men -81 kg,GEO
+213,2024-07-30,Bronze Medal,1928079,Male,Judo,Men -81 kg,KOR
+214,2024-07-30,Bronze Medal,1570561,Male,Judo,Men -81 kg,TJK
+215,2024-07-30,Gold Medal,1980833,Female,Judo,Women -63 kg,SLO
+216,2024-07-30,Silver Medal,1537287,Female,Judo,Women -63 kg,MEX
+217,2024-07-30,Bronze Medal,1891289,Female,Shooting,Women -63 kg,FRA
+218,2024-07-30,Bronze Medal,1550167,Female,Shooting,Women -63 kg,KOS
+219,2024-07-30,Gold Medal,1904430,Male,Shooting,Trap Men,GBR
+220,2024-07-30,Silver Medal,1913928,Male,Shooting,Trap Men,CHN
+221,2024-07-30,Bronze Medal,1958970,Male,Shooting,Trap Men,GUA
+222,2024-07-30,Gold Medal,1539969,Male,Shooting,Men's 800m Freestyle,IRL
+223,2024-07-30,Silver Medal,1935902,Male,Skateboarding,Men's 800m Freestyle,USA
+224,2024-07-30,Bronze Medal,1925630,Male,Skateboarding,Men's 800m Freestyle,ITA
+225,2024-07-30,Gold Medal,1946198,Female,Skateboarding,Women's 100m Backstroke,AUS
+226,2024-07-30,Silver Medal,1935984,Female,Swimming,Women's 100m Backstroke,USA
+227,2024-07-30,Bronze Medal,1935873,Female,Swimming,Women's 100m Backstroke,USA
+228,2024-07-31,Gold Medal,1919480,Male,Swimming,Men's All-Around,JPN
+229,2024-07-31,Silver Medal,1918864,Male,Swimming,Men's All-Around,CHN
+230,2024-07-31,Bronze Medal,1918860,Male,Swimming,Men's All-Around,CHN
+231,2024-07-31,Gold Medal,1940205,Female,Swimming,Women's Canoe Single,AUS
+232,2024-07-31,Silver Medal,1913770,Female,Swimming,Women's Canoe Single,GER
+233,2024-07-31,Bronze Medal,1955132,Female,Swimming,Women's Canoe Single,USA
+234,2024-07-31,Gold Medal,1916809,Male,Swimming,Men's Park,ARG
+235,2024-07-31,Silver Medal,1912548,Male,Swimming,Men's Park,GBR
+236,2024-07-31,Bronze Medal,1895685,Male,Swimming,Men's Park,FRA
+237,2024-07-31,Gold Medal,1920569,Female,Swimming,Women's Park,CHN
+238,2024-07-31,Silver Medal,1955071,Female,Swimming,Women's Park,USA
+239,2024-07-31,Bronze Medal,1940118,Female,Swimming,Women's Park,AUS
+240,2024-07-31,Gold Medal,1548817,Male,Swimming,Men -90 kg,GEO
+241,2024-07-31,Silver Medal,1896750,Male,Artistic Gymnastics,Men -90 kg,JPN
+242,2024-07-31,Bronze Medal,1891318,Male,Artistic Gymnastics,Men -90 kg,FRA
+243,2024-07-31,Bronze Medal,1961318,Male,Artistic Gymnastics,Men -90 kg,GRE
+244,2024-07-31,Gold Medal,1898499,Female,Fencing,Women -70 kg,CRO
+245,2024-07-31,Silver Medal,1563082,Female,Fencing,Women -70 kg,GER
+246,2024-07-31,Bronze Medal,1566421,Female,Fencing,Women -70 kg,AUT
+247,2024-07-31,Bronze Medal,1903248,Female,Judo,Women -70 kg,BEL
+248,2024-07-31,Gold Medal,1958899,Female,Judo,Trap Women,GUA
+249,2024-07-31,Silver Medal,1915317,Female,Judo,Trap Women,ITA
+250,2024-07-31,Bronze Medal,1967454,Female,Judo,Trap Women,AUS
+251,2024-07-31,Gold Medal,1945148,Male,Judo,Men's 100m Freestyle,CHN
+252,2024-07-31,Silver Medal,1946200,Male,Judo,Men's 100m Freestyle,AUS
+253,2024-07-31,Bronze Medal,1543549,Male,Judo,Men's 100m Freestyle,ROU
+254,2024-07-31,Gold Medal,1909294,Male,Judo,Men's 200m Breaststroke,FRA
+255,2024-07-31,Silver Medal,1946185,Male,Rugby Sevens,Men's 200m Breaststroke,AUS
+256,2024-07-31,Bronze Medal,1972545,Male,Rugby Sevens,Men's 200m Breaststroke,NED
+257,2024-07-31,Gold Medal,1909294,Male,Rugby Sevens,Men's 200m BuTable Tennisrfly,FRA
+258,2024-07-31,Silver Medal,1905860,Male,Shooting,Men's 200m BuTable Tennisrfly,HUN
+259,2024-07-31,Bronze Medal,1967058,Male,Shooting,Men's 200m BuTable Tennisrfly,CAN
+260,2024-07-31,Gold Medal,1572557,Female,Shooting,Women's 100m Freestyle,SWE
+261,2024-07-31,Silver Medal,1935923,Female,Shooting,Women's 100m Freestyle,USA
+262,2024-07-31,Bronze Medal,1925125,Female,Shooting,Women's 100m Freestyle,HKG
+263,2024-07-31,Gold Medal,1935938,Female,Shooting,Women's 1500m Freestyle,USA
+264,2024-07-31,Silver Medal,1909209,Female,Swimming,Women's 1500m Freestyle,FRA
+265,2024-07-31,Bronze Medal,1907171,Female,Swimming,Women's 1500m Freestyle,GER
+266,2024-07-31,Gold Medal,1904251,Male,Swimming,Men's Individual,GBR
+267,2024-07-31,Silver Medal,1926549,Male,Swimming,Men's Individual,NZL
+268,2024-07-31,Bronze Medal,1543967,Male,Swimming,Men's Individual,FRA
+269,2024-07-31,Gold Medal,1543963,Female,Swimming,Women's Individual,FRA
+270,2024-07-31,Silver Medal,1976489,Female,Swimming,Women's Individual,SUI
+271,2024-07-31,Bronze Medal,1904244,Female,Swimming,Women's Individual,GBR
+272,2024-08-01,Gold Medal,1959861,Female,Swimming,Women's All-Around,USA
+273,2024-08-01,Silver Medal,1953634,Female,Table Tennis,Women's All-Around,BRA
+274,2024-08-01,Bronze Medal,1959866,Female,Table Tennis,Women's All-Around,USA
+275,2024-08-01,Gold Medal,1929767,Male,Table Tennis,Men's 20km Race Walk,ECU
+276,2024-08-01,Silver Medal,1951928,Male,Artistic Gymnastics,Men's 20km Race Walk,BRA
+277,2024-08-01,Bronze Medal,1904165,Male,Artistic Gymnastics,Men's 20km Race Walk,ESP
+278,2024-08-01,Gold Medal,1919002,Female,Artistic Gymnastics,Women's 20km Race Walk,CHN
+279,2024-08-01,Silver Medal,1905369,Female,Canoe Slalom,Women's 20km Race Walk,ESP
+280,2024-08-01,Bronze Medal,1939791,Female,Canoe Slalom,Women's 20km Race Walk,AUS
+281,2024-08-01,Gold Medal,1550975,Male,Canoe Slalom,Men's Kayak Single,ITA
+282,2024-08-01,Silver Medal,1880464,Male,Cycling BMX Freestyle,Men's Kayak Single,FRA
+283,2024-08-01,Bronze Medal,1953935,Male,Cycling BMX Freestyle,Men's Kayak Single,ESP
+284,2024-08-01,Gold Medal,1972367,Male,Cycling BMX Freestyle,Men -100 kg,AZE
+285,2024-08-01,Silver Medal,1552370,Male,Cycling BMX Freestyle,Men -100 kg,GEO
+286,2024-08-01,Bronze Medal,1892957,Male,Cycling BMX Freestyle,Men -100 kg,ISR
+287,2024-08-01,Bronze Medal,1565754,Male,Cycling BMX Freestyle,Men -100 kg,UZB
+288,2024-08-01,Gold Medal,1925349,Female,Diving,Women -78 kg,ITA
+289,2024-08-01,Silver Medal,1892794,Female,Diving,Women -78 kg,ISR
+290,2024-08-01,Bronze Medal,1891067,Female,Diving,Women -78 kg,CHN
+291,2024-08-01,Bronze Medal,1943504,Female,Fencing,Women -78 kg,POR
+292,2024-08-01,Gold Medal,1913922,Male,Fencing,50m Rifle 3 Positions Men,CHN
+293,2024-08-01,Silver Medal,1555976,Male,Fencing,50m Rifle 3 Positions Men,UKR
+294,2024-08-01,Bronze Medal,1538084,Male,Judo,50m Rifle 3 Positions Men,IND
+295,2024-08-01,Gold Medal,1904977,Male,Judo,Men's 200m Backstroke,HUN
+296,2024-08-01,Silver Medal,1954557,Male,Judo,Men's 200m Backstroke,GRE
+297,2024-08-01,Bronze Medal,1977754,Male,Judo,Men's 200m Backstroke,SUI
+298,2024-08-01,Gold Medal,1935895,Female,Judo,Women's 200m Breaststroke,USA
+299,2024-08-01,Silver Medal,1962589,Female,Judo,Women's 200m Breaststroke,RSA
+300,2024-08-01,Bronze Medal,1972525,Female,Judo,Women's 200m Breaststroke,NED
+301,2024-08-01,Gold Medal,1967140,Female,Judo,Women's 200m BuTable Tennisrfly,CAN
+302,2024-08-01,Silver Medal,1935984,Female,Rowing,Women's 200m BuTable Tennisrfly,USA
+303,2024-08-01,Bronze Medal,1945125,Female,Rowing,Women's 200m BuTable Tennisrfly,CHN
+304,2024-08-02,Gold Medal,1970827,Male,Rowing,"Men's 10,000m",UGA
+305,2024-08-02,Silver Medal,1536998,Male,Rowing,"Men's 10,000m",ETH
+306,2024-08-02,Bronze Medal,1960959,Male,Rowing,"Men's 10,000m",USA
+307,2024-08-02,Gold Medal,1895661,Male,Rowing,Men,FRA
+308,2024-08-02,Silver Medal,1895640,Male,Shooting,Men,FRA
+309,2024-08-02,Bronze Medal,1895700,Male,Shooting,Men,FRA
+310,2024-08-02,Gold Medal,1940127,Female,Shooting,Women,AUS
+311,2024-08-02,Silver Medal,1969181,Female,Swimming,Women,NED
+312,2024-08-02,Bronze Medal,1976480,Female,Swimming,Women,SUI
+313,2024-08-02,Gold Medal,1891323,Male,Swimming,Men +100 kg,FRA
+314,2024-08-02,Silver Medal,1928072,Male,Swimming,Men +100 kg,KOR
+315,2024-08-02,Bronze Medal,1567512,Male,Swimming,Men +100 kg,TJK
+316,2024-08-02,Bronze Medal,1566931,Male,Swimming,Men +100 kg,UZB
+317,2024-08-02,Gold Medal,1953777,Female,Swimming,Women +78 kg,BRA
+318,2024-08-02,Silver Medal,1892796,Female,Swimming,Women +78 kg,ISR
+319,2024-08-02,Bronze Medal,1928070,Female,Swimming,Women +78 kg,KOR
+320,2024-08-02,Bronze Medal,1891300,Female,Swimming,Women +78 kg,FRA
+321,2024-08-02,Gold Medal,1977709,Female,Swimming,50m Rifle 3 Positions Women,SUI
+322,2024-08-02,Silver Medal,1944373,Female,Swimming,50m Rifle 3 Positions Women,USA
+323,2024-08-02,Bronze Medal,1913972,Female,Swimming,50m Rifle 3 Positions Women,CHN
+324,2024-08-02,Gold Medal,1909294,Male,Swimming,Men's 200m Individual Medley,FRA
+325,2024-08-02,Silver Medal,1903621,Male,Swimming,Men's 200m Individual Medley,GBR
+326,2024-08-02,Bronze Medal,1945186,Male,Triathlon,Men's 200m Individual Medley,CHN
+327,2024-08-02,Gold Medal,1946161,Male,Triathlon,Men's 50m Freestyle,AUS
+328,2024-08-02,Silver Medal,1903616,Male,Triathlon,Men's 50m Freestyle,GBR
+329,2024-08-02,Bronze Medal,1909292,Male,Triathlon,Men's 50m Freestyle,FRA
+330,2024-08-02,Gold Medal,1946198,Female,Triathlon,Women's 200m Backstroke,AUS
+331,2024-08-02,Silver Medal,1935984,Female,Triathlon,Women's 200m Backstroke,USA
+332,2024-08-02,Bronze Medal,1967104,Female,Artistic Gymnastics,Women's 200m Backstroke,CAN
+333,2024-08-02,Bronze Medal,1931815,Female,Artistic Gymnastics,Women's Singles,POL
+334,2024-08-02,Gold Medal,1937347,Male,Artistic Gymnastics,Men,AIN
+335,2024-08-02,Silver Medal,1918790,Male,Athletics,Men,CHN
+336,2024-08-02,Bronze Medal,1918789,Male,Athletics,Men,CHN
+337,2024-08-02,Gold Medal,1904745,Female,Athletics,Women,GBR
+338,2024-08-02,Silver Medal,1938437,Female,Athletics,Women,AIN
+339,2024-08-02,Bronze Medal,1973102,Female,Athletics,Women,CAN
+340,2024-08-03,Gold Medal,1902147,Female,Athletics,Women's Individual,KOR
+341,2024-08-03,Silver Medal,1902148,Female,Canoe Slalom,Women's Individual,KOR
+342,2024-08-03,Bronze Medal,1541265,Female,Canoe Slalom,Women's Individual,FRA
+343,2024-08-03,Gold Medal,1975874,Male,Canoe Slalom,Men's Floor Exercise,PHI
+344,2024-08-03,Silver Medal,1908195,Male,Fencing,Men's Floor Exercise,ISR
+345,2024-08-03,Bronze Medal,1904741,Male,Fencing,Men's Floor Exercise,GBR
+346,2024-08-03,Gold Medal,1539986,Male,Fencing,Men's Pommel Horse,IRL
+347,2024-08-03,Silver Medal,1931577,Male,Judo,Men's Pommel Horse,KAZ
+348,2024-08-03,Bronze Medal,1959865,Male,Judo,Men's Pommel Horse,USA
+349,2024-08-03,Gold Medal,1959861,Female,Judo,Women's Vault,USA
+350,2024-08-03,Silver Medal,1953634,Female,Judo,Women's Vault,BRA
+351,2024-08-03,Bronze Medal,1959819,Female,Judo,Women's Vault,USA
+352,2024-08-03,Gold Medal,1878353,Male,Judo,Men's DecAthleticslon,NOR
+353,2024-08-03,Silver Medal,1920180,Male,Judo,Men's DecAthleticslon,GER
+354,2024-08-03,Bronze Medal,1573388,Male,Judo,Men's DecAthleticslon,GRN
+355,2024-08-03,Gold Medal,1960688,Male,Rowing,Men's Shootingt Put,USA
+356,2024-08-03,Silver Medal,1965246,Male,Rowing,Men's Shootingt Put,USA
+357,2024-08-03,Bronze Medal,1564189,Male,Rowing,Men's Shootingt Put,JAM
+358,2024-08-03,Gold Medal,1537325,Female,Rowing,Women's 100m,LCA
+359,2024-08-03,Silver Medal,1960181,Female,Rowing,Women's 100m,USA
+360,2024-08-03,Bronze Medal,1961011,Female,Rowing,Women's 100m,USA
+361,2024-08-03,Gold Medal,1908333,Female,Rowing,Women's Triathlonple Jump,DMA
+362,2024-08-03,Silver Medal,1536885,Female,Rowing,Women's Triathlonple Jump,JAM
+363,2024-08-03,Bronze Medal,1965250,Female,Rowing,Women's Triathlonple Jump,USA
+364,2024-08-03,Bronze Medal,1887970,Female,Rowing,Women's 60kg,TPE
+365,2024-08-03,Bronze Medal,1952540,Female,Rowing,Women's 60kg,BRA
+366,2024-08-03,Gold Medal,1903136,Male,Rowing,Men's Road Race,BEL
+367,2024-08-03,Silver Medal,1895699,Male,Shooting,Men's Road Race,FRA
+368,2024-08-03,Bronze Medal,1895694,Male,Shooting,Men's Road Race,FRA
+369,2024-08-03,Gold Medal,1906515,Male,Shooting,Men's Single Sculls,GER
+370,2024-08-03,Silver Medal,1538160,Male,Swimming,Men's Single Sculls,AIN
+371,2024-08-03,Bronze Medal,1965599,Male,Swimming,Men's Single Sculls,NED
+372,2024-08-03,Gold Medal,1965558,Female,Swimming,Women's Single Sculls,NED
+373,2024-08-03,Silver Medal,1927027,Female,Swimming,Women's Single Sculls,NZL
+374,2024-08-03,Bronze Medal,1941956,Female,Swimming,Women's Single Sculls,LTU
+375,2024-08-03,Gold Medal,1927680,Male,Swimming,Men's Windsurfing,ISR
+376,2024-08-03,Silver Medal,1945982,Male,Swimming,Men's Windsurfing,AUS
+377,2024-08-03,Bronze Medal,1970505,Male,Swimming,Men's Windsurfing,NED
+378,2024-08-03,Gold Medal,1899653,Female,Swimming,Women's Windsurfing,ITA
+379,2024-08-03,Silver Medal,1927733,Female,Swimming,Women's Windsurfing,ISR
+380,2024-08-03,Bronze Medal,1899748,Female,Swimming,Women's Windsurfing,GBR
+381,2024-08-03,Gold Medal,1893995,Female,Swimming,25m Pistol Women,KOR
+382,2024-08-03,Silver Medal,1888429,Female,Archery,25m Pistol Women,FRA
+383,2024-08-03,Bronze Medal,1899493,Female,Archery,25m Pistol Women,HUN
+384,2024-08-03,Gold Medal,1944354,Male,Archery,Skeet Men,USA
+385,2024-08-03,Silver Medal,1944385,Male,Athletics,Skeet Men,USA
+386,2024-08-03,Bronze Medal,1569852,Male,Athletics,Skeet Men,TPE
+387,2024-08-03,Gold Medal,1905860,Male,Athletics,Men's 100m BuTable Tennisrfly,HUN
+388,2024-08-03,Silver Medal,1967069,Male,Badminton,Men's 100m BuTable Tennisrfly,CAN
+389,2024-08-03,Bronze Medal,1967058,Male,Badminton,Men's 100m BuTable Tennisrfly,CAN
+390,2024-08-03,Gold Medal,1967140,Female,Badminton,Women's 200m Individual Medley,CAN
+391,2024-08-03,Silver Medal,1935895,Female,Cycling BMX Racing,Women's 200m Individual Medley,USA
+392,2024-08-03,Bronze Medal,1946198,Female,Cycling BMX Racing,Women's 200m Individual Medley,AUS
+393,2024-08-03,Gold Medal,1935938,Female,Cycling BMX Racing,Women's 800m Freestyle,USA
+394,2024-08-03,Silver Medal,1946150,Female,Cycling BMX Racing,Women's 800m Freestyle,AUS
+395,2024-08-03,Bronze Medal,1935943,Female,Cycling BMX Racing,Women's 800m Freestyle,USA
+396,2024-08-03,Gold Medal,1902307,Female,Cycling BMX Racing,Women's Singles,CHN
+397,2024-08-03,Silver Medal,1902313,Female,Diving,Women's Singles,CHN
+398,2024-08-03,Bronze Medal,1931100,Female,Diving,Women's Singles,JPN
+399,2024-08-03,Bronze Medal,1562400,Male,Diving,Men's Singles,ITA
+400,2024-08-03,Gold Medal,1927709,Female,Equestrian,Women's Singles,CHN
+401,2024-08-03,Silver Medal,1554972,Female,Equestrian,Women's Singles,CRO
+402,2024-08-04,Gold Medal,1902135,Male,Equestrian,Men's Individual,KOR
+403,2024-08-04,Silver Medal,1955595,Male,Fencing,Men's Individual,USA
+404,2024-08-04,Bronze Medal,1902144,Male,Fencing,Men's Individual,KOR
+405,2024-08-04,Gold Medal,1918856,Male,Fencing,Men's Rings,CHN
+406,2024-08-04,Silver Medal,1918865,Male,Judo,Men's Rings,CHN
+407,2024-08-04,Bronze Medal,1961314,Male,Judo,Men's Rings,GRE
+408,2024-08-04,Gold Medal,1975874,Male,Judo,Men's Vault,PHI
+409,2024-08-04,Silver Medal,1915828,Male,Judo,Men's Vault,ARM
+410,2024-08-04,Bronze Medal,1904740,Male,Judo,Men's Vault,GBR
+411,2024-08-04,Gold Medal,1545688,Female,Judo,Women's Uneven Bars,ALG
+412,2024-08-04,Silver Medal,1918872,Female,Judo,Women's Uneven Bars,CHN
+413,2024-08-04,Bronze Medal,1959866,Female,Judo,Women's Uneven Bars,USA
+414,2024-08-04,Gold Medal,1960173,Male,Rowing,Men's 100m,USA
+415,2024-08-04,Silver Medal,1980161,Male,Rowing,Men's 100m,JAM
+416,2024-08-04,Bronze Medal,1960958,Male,Rowing,Men's 100m,USA
+417,2024-08-04,Gold Medal,1974151,Male,Rowing,Men's Hammer Throw,CAN
+418,2024-08-04,Silver Medal,1916814,Male,Rowing,Men's Hammer Throw,HUN
+419,2024-08-04,Bronze Medal,1571563,Male,Rowing,Men's Hammer Throw,UKR
+420,2024-08-04,Gold Medal,1571559,Female,Rowing,Women's High Jump,UKR
+421,2024-08-04,Silver Medal,1939838,Female,Rowing,Women's High Jump,AUS
+422,2024-08-04,Bronze Medal,1571577,Female,Rowing,Women's High Jump,UKR
+423,2024-08-04,Bronze Medal,1939763,Female,Rowing,Women's High Jump,AUS
+424,2024-08-04,Bronze Medal,1926315,Female,Rowing,Women's Singles,INA
+425,2024-08-04,Bronze Medal,1908817,Male,Rowing,Men's 51kg,DOM
+426,2024-08-04,Bronze Medal,1892464,Male,Sailing,Men's 51kg,CPV
+427,2024-08-04,Bronze Medal,1972293,Male,Sailing,Men's 63.5kg,CAN
+428,2024-08-04,Bronze Medal,1550184,Male,Sailing,Men's 63.5kg,GEO
+429,2024-08-04,Bronze Medal,1943368,Male,Sailing,Men's 80kg,DOM
+430,2024-08-04,Bronze Medal,1555548,Male,Sailing,Men's 80kg,CUB
+431,2024-08-04,Bronze Medal,1934790,Male,Sailing,Men's 92kg,ESP
+432,2024-08-04,Bronze Medal,1909011,Male,Shooting,Men's 92kg,TJK
+433,2024-08-04,Bronze Medal,1980125,Female,Shooting,Women's 54kg,PRK
+434,2024-08-04,Bronze Medal,1891890,Female,Shooting,Women's 54kg,KOR
+435,2024-08-04,Gold Medal,1955081,Female,Swimming,Women's Road Race,USA
+436,2024-08-04,Silver Medal,1969165,Female,Swimming,Women's Road Race,NED
+437,2024-08-04,Bronze Medal,1903120,Female,Swimming,Women's Road Race,BEL
+438,2024-08-04,Gold Medal,1914905,Female,Swimming,Dressage Individual,GER
+439,2024-08-04,Silver Medal,1914909,Female,Swimming,Dressage Individual,GER
+440,2024-08-04,Bronze Medal,1970905,Female,Swimming,Dressage Individual,GBR
+441,2024-08-04,Gold Medal,1951724,Male,Swimming,Men's Individual Stroke Play,USA
+442,2024-08-04,Silver Medal,1923629,Male,Swimming,Men's Individual Stroke Play,GBR
+443,2024-08-04,Bronze Medal,1961406,Male,Swimming,Men's Individual Stroke Play,JPN
+444,2024-08-04,Gold Medal,1937878,Female,Tennis,Skeet Women,CHI
+445,2024-08-04,Silver Medal,1977402,Female,Tennis,Skeet Women,GBR
+446,2024-08-04,Bronze Medal,1944397,Female,Tennis,Skeet Women,USA
+447,2024-08-04,Gold Medal,1935902,Male,Tennis,Men's 1500m Freestyle,USA
+448,2024-08-04,Silver Medal,1925630,Male,Trampoline Gymnastics,Men's 1500m Freestyle,ITA
+449,2024-08-04,Bronze Medal,1539969,Male,Trampoline Gymnastics,Men's 1500m Freestyle,IRL
+450,2024-08-04,Gold Medal,1572557,Female,Trampoline Gymnastics,Women's 50m Freestyle,SWE
+451,2024-08-04,Silver Medal,1946212,Female,Trampoline Gymnastics,Women's 50m Freestyle,AUS
+452,2024-08-04,Bronze Medal,1945125,Female,Trampoline Gymnastics,Women's 50m Freestyle,CHN
+453,2024-08-04,Gold Medal,1902295,Male,Trampoline Gymnastics,Men's Singles,CHN
+454,2024-08-04,Silver Medal,1563390,Male,Archery,Men's Singles,SWE
+455,2024-08-04,Bronze Medal,1889177,Male,Archery,Men's Singles,FRA
+456,2024-08-04,Gold Medal,1956398,Male,Archery,Men's Singles,SRB
+457,2024-08-04,Silver Medal,1563682,Male,Artistic Gymnastics,Men's Singles,ESP
+458,2024-08-05,Gold Medal,1919480,Male,Artistic Gymnastics,Men's Horizontal Bar,JPN
+459,2024-08-05,Silver Medal,1935685,Male,Artistic Gymnastics,Men's Horizontal Bar,COL
+460,2024-08-05,Bronze Medal,1918864,Male,Artistic Gymnastics,Men's Horizontal Bar,CHN
+461,2024-08-05,Bronze Medal,1878037,Male,Artistic Gymnastics,Men's Horizontal Bar,TPE
+462,2024-08-05,Gold Medal,1918865,Male,Artistic Gymnastics,Men's Parallel Bars,CHN
+463,2024-08-05,Silver Medal,1897555,Male,Artistic Gymnastics,Men's Parallel Bars,UKR
+464,2024-08-05,Bronze Medal,1919480,Male,Artistic Gymnastics,Men's Parallel Bars,JPN
+465,2024-08-05,Gold Medal,1551061,Female,Artistic Gymnastics,Women's Balance Beam,ITA
+466,2024-08-05,Silver Medal,1918881,Female,Athletics,Women's Balance Beam,CHN
+467,2024-08-05,Bronze Medal,1560762,Female,Athletics,Women's Balance Beam,ITA
+468,2024-08-05,Gold Medal,1953634,Female,Athletics,Women's Floor Exercise,BRA
+469,2024-08-05,Silver Medal,1959861,Female,Athletics,Women's Floor Exercise,USA
+470,2024-08-05,Bronze Medal,1550170,Female,Athletics,Women's Floor Exercise,ROU
+471,2024-08-05,Gold Medal,1569203,Male,Athletics,Men's Pole Vault,SWE
+472,2024-08-05,Silver Medal,1960178,Male,Athletics,Men's Pole Vault,USA
+473,2024-08-05,Bronze Medal,1961218,Male,Athletics,Men's Pole Vault,GRE
+474,2024-08-05,Gold Medal,1910560,Female,Athletics,Women's 5000m,KEN
+475,2024-08-05,Silver Medal,1910451,Female,Athletics,Women's 5000m,KEN
+476,2024-08-05,Bronze Medal,1972105,Female,Athletics,Women's 5000m,NED
+477,2024-08-05,Gold Medal,1924429,Female,Athletics,Women's 800m,GBR
+478,2024-08-05,Silver Medal,1536498,Female,Athletics,Women's 800m,ETH
+479,2024-08-05,Bronze Medal,1928047,Female,Athletics,Women's 800m,KEN
+480,2024-08-05,Gold Medal,1960721,Female,Athletics,Women's Discus Throw,USA
+481,2024-08-05,Silver Medal,1919067,Female,Badminton,Women's Discus Throw,CHN
+482,2024-08-05,Bronze Medal,1922205,Female,Badminton,Women's Discus Throw,CRO
+483,2024-08-05,Gold Medal,1888993,Male,Badminton,Men's Singles,DEN
+484,2024-08-05,Silver Medal,1926294,Male,Boxing,Men's Singles,THA
+485,2024-08-05,Bronze Medal,1566617,Male,Boxing,Men's Singles,MAS
+486,2024-08-05,Gold Medal,1891498,Female,Cycling Road,Women's Singles,KOR
+487,2024-08-05,Silver Medal,1913436,Female,Cycling Road,Women's Singles,CHN
+488,2024-08-05,Gold Medal,1945386,Male,Cycling Road,Men's Kayak Cross,NZL
+489,2024-08-05,Silver Medal,1896032,Male,Equestrian,Men's Kayak Cross,GBR
+490,2024-08-05,Bronze Medal,1913780,Male,Equestrian,Men's Kayak Cross,GER
+491,2024-08-05,Gold Medal,1940209,Female,Equestrian,Women's Kayak Cross,AUS
+492,2024-08-05,Silver Medal,1880483,Female,Fencing,Women's Kayak Cross,FRA
+493,2024-08-05,Bronze Medal,1896045,Female,Fencing,Women's Kayak Cross,GBR
+494,2024-08-05,Gold Medal,1913913,Male,Fencing,25m Rapid Fire Pistol Men,CHN
+495,2024-08-05,Silver Medal,1893852,Male,Judo,25m Rapid Fire Pistol Men,KOR
+496,2024-08-05,Bronze Medal,1913919,Male,Judo,25m Rapid Fire Pistol Men,CHN
+497,2024-08-05,Gold Medal,1567361,Male,Judo,Men,FRA
+498,2024-08-05,Silver Medal,1946129,Male,Judo,Men,AUS
+499,2024-08-05,Bronze Medal,1955778,Male,Rowing,Men,BRA
+500,2024-08-05,Gold Medal,1943206,Female,Rowing,Women,USA
+501,2024-08-05,Silver Medal,1955783,Female,Rowing,Women,BRA
+502,2024-08-05,Bronze Medal,1567359,Female,Rowing,Women,FRA
+503,2024-08-06,Gold Medal,1960933,Male,Rowing,Men's 1500m,USA
+504,2024-08-06,Silver Medal,1924440,Male,Rowing,Men's 1500m,GBR
+505,2024-08-06,Bronze Medal,1965327,Male,Rowing,Men's 1500m,USA
+506,2024-08-06,Gold Medal,1961246,Male,Rowing,Men's Long Jump,GRE
+507,2024-08-06,Silver Medal,1938899,Male,Rowing,Men's Long Jump,JAM
+508,2024-08-06,Bronze Medal,1552378,Male,Rowing,Men's Long Jump,ITA
+509,2024-08-06,Gold Medal,1965868,Female,Rowing,Women's 200m,USA
+510,2024-08-06,Silver Medal,1537325,Female,Rowing,Women's 200m,LCA
+511,2024-08-06,Bronze Medal,1960588,Female,Sailing,Women's 200m,USA
+512,2024-08-06,Gold Medal,1926102,Female,Sailing,Women's 3000m Steeplechase,BRN
+513,2024-08-06,Silver Medal,1971686,Female,Sailing,Women's 3000m Steeplechase,UGA
+514,2024-08-06,Bronze Medal,1910453,Female,Sailing,Women's 3000m Steeplechase,KEN
+515,2024-08-06,Gold Medal,1974290,Female,Sailing,Women's Hammer Throw,CAN
+516,2024-08-06,Silver Medal,1960899,Female,Sailing,Women's Hammer Throw,USA
+517,2024-08-06,Bronze Medal,1919077,Female,Shooting,Women's Hammer Throw,CHN
+518,2024-08-06,Bronze Medal,1955645,Male,Shooting,Men's 71kg,USA
+519,2024-08-06,Bronze Medal,1912009,Male,Shooting,Men's 71kg,GBR
+520,2024-08-06,Bronze Medal,1931331,Female,Shooting,Women's 50kg,KAZ
+521,2024-08-06,Bronze Medal,1979870,Female,Shooting,Women's 50kg,PHI
+522,2024-08-06,Gold Medal,1555098,Female,Shooting,Women's 60kg,IRL
+523,2024-08-06,Silver Medal,1926828,Female,Swimming,Women's 60kg,CHN
+524,2024-08-06,Bronze Medal,1898283,Female,Swimming,Women's 66kg,THA
+525,2024-08-06,Bronze Medal,1887975,Female,Swimming,Women's 66kg,TPE
+526,2024-08-06,Gold Medal,1901545,Female,Swimming,Women's 10m Platform,CHN
+527,2024-08-06,Silver Medal,1901544,Female,Swimming,Women's 10m Platform,CHN
+528,2024-08-06,Bronze Medal,1980115,Female,Swimming,Women's 10m Platform,PRK
+529,2024-08-06,Gold Medal,1914912,Male,Swimming,Jumping Individual,GER
+530,2024-08-06,Silver Medal,1976553,Male,Swimming,Jumping Individual,SUI
+531,2024-08-06,Bronze Medal,1976879,Male,Swimming,Jumping Individual,NED
+532,2024-08-06,Gold Medal,1946064,Female,Swimming,Women's Park,AUS
+533,2024-08-06,Silver Medal,1902075,Female,Swimming,Women's Park,JPN
+534,2024-08-06,Bronze Medal,1544123,Female,Swimming,Women's Park,GBR
+535,2024-08-06,Gold Medal,1571506,Male,Table Tennis,Men's Greco-Roman 130kg,CUB
+536,2024-08-06,Silver Medal,1935199,Male,Table Tennis,Men's Greco-Roman 130kg,CHI
+537,2024-08-06,Bronze Medal,1544882,Male,Table Tennis,Men's Greco-Roman 130kg,IRI
+538,2024-08-06,Bronze Medal,1919983,Male,Tennis,Men's Greco-Roman 130kg,CHN
+539,2024-08-06,Gold Medal,1939713,Male,Tennis,Men's Greco-Roman 60kg,JPN
+540,2024-08-06,Silver Medal,1919973,Male,Tennis,Men's Greco-Roman 60kg,CHN
+541,2024-08-06,Bronze Medal,1566631,Male,Tennis,Men's Greco-Roman 60kg,KGZ
+542,2024-08-06,Bronze Medal,1980153,Male,Tennis,Men's Greco-Roman 60kg,PRK
+543,2024-08-06,Gold Medal,1955304,Female,Tennis,Women's Freestyle 68kg,USA
+544,2024-08-06,Silver Medal,1568241,Female,Archery,Women's Freestyle 68kg,KGZ
+545,2024-08-06,Bronze Medal,1570415,Female,Archery,Women's Freestyle 68kg,TUR
+546,2024-08-06,Bronze Medal,1939709,Female,Archery,Women's Freestyle 68kg,JPN
+547,2024-08-07,Gold Medal,1555372,Male,Artistic Gymnastics,Men's 3000m Steeplechase,MAR
+548,2024-08-07,Silver Medal,1965896,Male,Artistic Gymnastics,Men's 3000m Steeplechase,USA
+549,2024-08-07,Bronze Medal,1910445,Male,Artistic Gymnastics,Men's 3000m Steeplechase,KEN
+550,2024-08-07,Gold Medal,1960177,Male,Artistic Gymnastics,Men's 400m,USA
+551,2024-08-07,Silver Medal,1924430,Male,Artistic Gymnastics,Men's 400m,GBR
+552,2024-08-07,Bronze Medal,1937531,Male,Artistic Gymnastics,Men's 400m,ZAM
+553,2024-08-07,Gold Medal,1912322,Male,Artistic Gymnastics,Men's Discus Throw,JAM
+554,2024-08-07,Silver Medal,1922593,Male,Artistic Gymnastics,Men's Discus Throw,LTU
+555,2024-08-07,Bronze Medal,1939824,Male,Artistic Gymnastics,Men's Discus Throw,AUS
+556,2024-08-07,Gold Medal,1939839,Female,Athletics,Women's Pole Vault,AUS
+557,2024-08-07,Silver Medal,1965268,Female,Athletics,Women's Pole Vault,USA
+558,2024-08-07,Bronze Medal,1974216,Female,Athletics,Women's Pole Vault,CAN
+559,2024-08-07,Bronze Medal,1895903,Male,Athletics,Men's +92kg,GER
+560,2024-08-07,Bronze Medal,1879120,Male,Athletics,Men's +92kg,FRA
+561,2024-08-07,Gold Medal,1555537,Male,Athletics,Men's 63.5kg,CUB
+562,2024-08-07,Silver Medal,1879111,Male,Athletics,Men's 63.5kg,FRA
+563,2024-08-07,Gold Medal,1564362,Male,Athletics,Men's 80kg,UKR
+564,2024-08-07,Silver Medal,1932824,Male,Athletics,Men's 80kg,KAZ
+565,2024-08-07,Bronze Medal,1568204,Female,Athletics,Women's 57kg,TUR
+566,2024-08-07,Bronze Medal,1979904,Female,Badminton,Women's 57kg,PHI
+567,2024-08-07,Gold Medal,1945990,Male,Badminton,Men's Dinghy,AUS
+568,2024-08-07,Silver Medal,1905347,Male,Badminton,Men's Dinghy,CYP
+569,2024-08-07,Bronze Medal,1944316,Male,Badminton,Men's Dinghy,PER
+570,2024-08-07,Gold Medal,1970500,Female,Boxing,Women's Dinghy,NED
+571,2024-08-07,Silver Medal,1895121,Female,Boxing,Women's Dinghy,DEN
+572,2024-08-07,Bronze Medal,1878602,Female,Boxing,Women's Dinghy,NOR
+573,2024-08-07,Gold Medal,1946074,Male,Boxing,Men's Park,AUS
+574,2024-08-07,Silver Medal,1944247,Male,Boxing,Men's Park,USA
+575,2024-08-07,Bronze Medal,1955669,Male,Boxing,Men's Park,BRA
+576,2024-08-07,Gold Medal,1563327,Female,Boxing,Women's Speed,POL
+577,2024-08-07,Silver Medal,1913702,Female,Boxing,Women's Speed,CHN
+578,2024-08-07,Bronze Medal,1563321,Female,Boxing,Women's Speed,POL
+579,2024-08-07,Gold Medal,1904040,Male,Boxing,Men -58kg,KOR
+580,2024-08-07,Silver Medal,1946883,Male,Cycling Road,Men -58kg,AZE
+581,2024-08-07,Bronze Medal,1893274,Male,Cycling Road,Men -58kg,FRA
+582,2024-08-07,Bronze Medal,1947736,Male,Cycling Road,Men -58kg,TUN
+583,2024-08-07,Gold Medal,1902841,Female,Equestrian,Women -49kg,THA
+584,2024-08-07,Silver Medal,1910372,Female,Equestrian,Women -49kg,CHN
+585,2024-08-07,Bronze Medal,1536064,Female,Equestrian,Women -49kg,IRI
+586,2024-08-07,Bronze Medal,1569986,Female,Fencing,Women -49kg,CRO
+587,2024-08-07,Gold Medal,1918372,Male,Fencing,Men's 61kg,CHN
+588,2024-08-07,Silver Medal,1898059,Male,Fencing,Men's 61kg,THA
+589,2024-08-07,Bronze Medal,1917153,Male,Golf,Men's 61kg,USA
+590,2024-08-07,Gold Medal,1918377,Female,Golf,Women's 49kg,CHN
+591,2024-08-07,Silver Medal,1550148,Female,Golf,Women's 49kg,ROU
+592,2024-08-07,Bronze Medal,1898024,Female,Shootingoting,Women's 49kg,THA
+593,2024-08-07,Gold Medal,1939692,Male,Shooting,Men's Greco-Roman 77kg,JPN
+594,2024-08-07,Silver Medal,1958652,Male,Shooting,Men's Greco-Roman 77kg,KAZ
+595,2024-08-07,Bronze Medal,1532873,Male,Swimming,Men's Greco-Roman 77kg,ARM
+596,2024-08-07,Bronze Medal,1566627,Male,Swimming,Men's Greco-Roman 77kg,KGZ
+597,2024-08-07,Gold Medal,1544897,Male,Swimming,Men's Greco-Roman 97kg,IRI
+598,2024-08-07,Silver Medal,1532872,Male,Swimming,Men's Greco-Roman 97kg,ARM
+599,2024-08-07,Bronze Medal,1571504,Male,Swimming,Men's Greco-Roman 97kg,CUB
+600,2024-08-07,Bronze Medal,1566601,Male,Swimming,Men's Greco-Roman 97kg,KGZ
+601,2024-08-07,Gold Medal,1955373,Female,Swimming,Women's Freestyle 50kg,USA
+602,2024-08-07,Silver Medal,1571747,Female,Swimming,Women's Freestyle 50kg,CUB
+603,2024-08-07,Bronze Medal,1939712,Female,Swimming,Women's Freestyle 50kg,JPN
+604,2024-08-07,Bronze Medal,1920000,Female,Swimming,Women's Freestyle 50kg,CHN
+605,2024-08-08,Gold Medal,1960961,Male,Swimming,Men's 110m Hurdles,USA
+606,2024-08-08,Silver Medal,1965223,Male,Swimming,Men's 110m Hurdles,USA
+607,2024-08-08,Bronze Medal,1901251,Male,Table Tennis,Men's 110m Hurdles,JAM
+608,2024-08-08,Gold Medal,1936983,Male,Table Tennis,Men's 200m,BOT
+609,2024-08-08,Silver Medal,1960659,Male,Table Tennis,Men's 200m,USA
+610,2024-08-08,Bronze Medal,1960173,Male,Tennis,Men's 200m,USA
+611,2024-08-08,Gold Medal,1878563,Male,Tennis,Men's Javelin Throw,PAK
+612,2024-08-08,Silver Medal,1550250,Male,Tennis,Men's Javelin Throw,IND
+613,2024-08-08,Bronze Medal,1573418,Male,Tennis,Men's Javelin Throw,GRN
+614,2024-08-08,Gold Medal,1965308,Female,Tennis,Women's 400m Hurdles,USA
+615,2024-08-08,Silver Medal,1960581,Female,3x3 Basketball,Women's 400m Hurdles,USA
+616,2024-08-08,Bronze Medal,1972078,Female,3x3 Basketball,Women's 400m Hurdles,NED
+617,2024-08-08,Gold Medal,1960711,Female,3x3 Basketball,Women's Long Jump,USA
+618,2024-08-08,Silver Medal,1920175,Female,3x3 Basketball,Women's Long Jump,GER
+619,2024-08-08,Bronze Medal,1965250,Female,3x3 Basketball,Women's Long Jump,USA
+620,2024-08-08,Gold Medal,1556045,Male,3x3 Basketball,Men's 51kg,UZB
+621,2024-08-08,Silver Medal,1879110,Male,Artistic Gymnastics,Men's 51kg,FRA
+622,2024-08-08,Bronze Medal,1940136,Male,Artistic Gymnastics,Men's 57kg,AUS
+623,2024-08-08,Bronze Medal,1555185,Male,Artistic Gymnastics,Men's 57kg,BUL
+624,2024-08-08,Gold Medal,1926832,Female,Artistic Gymnastics,Women's 54kg,CHN
+625,2024-08-08,Silver Medal,1568186,Female,Artistic Gymnastics,Women's 54kg,TUR
+626,2024-08-08,Bronze Medal,1940134,Female,Artistic Gymnastics,Women's 75kg,AUS
+627,2024-08-08,Bronze Medal,1894537,Female,Artistic Gymnastics,Women's 75kg,EOR
+628,2024-08-08,Gold Medal,1895717,Male,Artistic Gymnastics,Men's Omnium,FRA
+629,2024-08-08,Silver Medal,1933816,Male,Artistic Gymnastics,Men's Omnium,POR
+630,2024-08-08,Bronze Medal,1915370,Male,Artistic Gymnastics,Men's Omnium,BEL
+631,2024-08-08,Gold Medal,1945040,Female,Artistic Gymnastics,Women's Keirin,NZL
+632,2024-08-08,Silver Medal,1969180,Female,Artistic Gymnastics,Women's Keirin,NED
+633,2024-08-08,Bronze Medal,1912522,Female,Artistic Gymnastics,Women's Keirin,GBR
+634,2024-08-08,Gold Medal,1901550,Male,Athletics,Men's 3m Springboard,CHN
+635,2024-08-08,Silver Medal,1901549,Male,Athletics,Men's 3m Springboard,CHN
+636,2024-08-08,Bronze Medal,1535349,Male,Athletics,Men's 3m Springboard,MEX
+637,2024-08-08,Gold Medal,1972515,Female,Athletics,Women's 10km,NED
+638,2024-08-08,Silver Medal,1945588,Female,Athletics,Women's 10km,AUS
+639,2024-08-08,Bronze Medal,1925804,Female,Athletics,Women's 10km,ITA
+640,2024-08-08,Gold Medal,1899728,Female,Athletics,Women's Kite,GBR
+641,2024-08-08,Silver Medal,1559512,Female,Athletics,Women's Kite,FRA
+642,2024-08-08,Bronze Medal,1970517,Female,Athletics,Women's Kite,NED
+643,2024-08-08,Gold Medal,1940329,Male,Athletics,Men's Speed,INA
+644,2024-08-08,Silver Medal,1913699,Male,Athletics,Men's Speed,CHN
+645,2024-08-08,Bronze Medal,1950309,Male,Athletics,Men's Speed,USA
+646,2024-08-08,Gold Medal,1887714,Male,Badminton,Men -68kg,UZB
+647,2024-08-08,Silver Medal,1537401,Male,Badminton,Men -68kg,JOR
+648,2024-08-08,Bronze Medal,1910367,Male,Badminton,Men -68kg,CHN
+649,2024-08-08,Bronze Medal,1955815,Male,Badminton,Men -68kg,BRA
+650,2024-08-08,Gold Medal,1904038,Female,Badminton,Women -57kg,KOR
+651,2024-08-08,Silver Medal,1536067,Female,Canoe Slalom,Women -57kg,IRI
+652,2024-08-08,Bronze Medal,1966505,Female,Canoe Slalom,Women -57kg,CAN
+653,2024-08-08,Bronze Medal,2493835,Female,Canoe Slalom,Women -57kg,BUL
+654,2024-08-08,Gold Medal,1941786,Male,Canoe Slalom,Men's 73kg,INA
+655,2024-08-08,Silver Medal,1898067,Male,Canoe Slalom,Men's 73kg,THA
+656,2024-08-08,Bronze Medal,1902787,Male,Canoe Slalom,Men's 73kg,BUL
+657,2024-08-08,Gold Medal,1918379,Female,Cycling Track,Women's 59kg,CHN
+658,2024-08-08,Silver Medal,1965815,Female,Cycling Track,Women's 59kg,CAN
+659,2024-08-08,Bronze Medal,1569563,Female,Cycling Track,Women's 59kg,TPE
+660,2024-08-08,Gold Medal,1544928,Male,Shooting,Men's Greco-Roman 67kg,IRI
+661,2024-08-08,Silver Medal,1550119,Male,Shooting,Men's Greco-Roman 67kg,UKR
+662,2024-08-08,Bronze Medal,1981760,Male,Shooting,Men's Greco-Roman 67kg,AZE
+663,2024-08-08,Bronze Medal,1571498,Male,Shooting,Men's Greco-Roman 67kg,CUB
+664,2024-08-08,Gold Medal,1559471,Male,Shooting,Men's Greco-Roman 87kg,BUL
+665,2024-08-08,Silver Medal,1544880,Male,Shooting,Men's Greco-Roman 87kg,IRI
+666,2024-08-08,Bronze Medal,1550116,Male,Surfing,Men's Greco-Roman 87kg,UKR
+667,2024-08-08,Bronze Medal,1879518,Male,Surfing,Men's Greco-Roman 87kg,DEN
+668,2024-08-08,Gold Medal,1939711,Female,Surfing,Women's Freestyle 53kg,JPN
+669,2024-08-08,Silver Medal,1960228,Female,Surfing,Women's Freestyle 53kg,ECU
+670,2024-08-08,Bronze Medal,1980149,Female,Surfing,Women's Freestyle 53kg,PRK
+671,2024-08-08,Bronze Medal,1920006,Female,Surfing,Women's Freestyle 53kg,CHN
+672,2024-08-09,Gold Medal,1960684,Male,Triathlon,Men's 400m Hurdles,USA
+673,2024-08-09,Silver Medal,1894095,Male,Triathlon,Men's 400m Hurdles,NOR
+674,2024-08-09,Bronze Medal,1951913,Male,Triathlon,Men's 400m Hurdles,BRA
+675,2024-08-09,Gold Medal,1904099,Male,Athletics,Men's Triathlonple Jump,ESP
+676,2024-08-09,Silver Medal,1938792,Male,Athletics,Men's Triathlonple Jump,POR
+677,2024-08-09,Bronze Medal,1552375,Male,Athletics,Men's Triathlonple Jump,ITA
+678,2024-08-09,Gold Medal,1910560,Female,Athletics,"Women's 10,000m",KEN
+679,2024-08-09,Silver Medal,1552305,Female,Athletics,"Women's 10,000m",ITA
+680,2024-08-09,Bronze Medal,1972105,Female,Athletics,"Women's 10,000m",NED
+681,2024-08-09,Gold Medal,1899666,Female,Athletics,Women's 400m,DOM
+682,2024-08-09,Silver Medal,1915338,Female,Athletics,Women's 400m,BRN
+683,2024-08-09,Bronze Medal,1573098,Female,Athletics,Women's 400m,POL
+684,2024-08-09,Gold Medal,1920183,Female,Athletics,Women's Shootingt Put,GER
+685,2024-08-09,Silver Medal,1926695,Female,Athletics,Women's Shootingt Put,NZL
+686,2024-08-09,Bronze Medal,1919065,Female,Athletics,Women's Shootingt Put,CHN
+687,2024-08-09,Gold Medal,1556797,Male,Athletics,Men's 71kg,UZB
+688,2024-08-09,Silver Medal,1535187,Male,Athletics,Men's 71kg,MEX
+689,2024-08-09,Gold Medal,1556860,Male,Athletics,Men's 92kg,UZB
+690,2024-08-09,Silver Medal,1972343,Male,Boxing,Men's 92kg,AZE
+691,2024-08-09,Gold Medal,1926833,Female,Boxing,Women's 50kg,CHN
+692,2024-08-09,Silver Medal,1568182,Female,Boxing,Women's 50kg,TUR
+693,2024-08-09,Gold Medal,1540353,Female,Boxing,Women's 66kg,ALG
+694,2024-08-09,Silver Medal,1926827,Female,Boxing,Women's 66kg,CHN
+695,2024-08-09,Gold Medal,1953038,Female,Boxing,B-Girls,JPN
+696,2024-08-09,Silver Medal,1924559,Female,Boxing,B-Girls,LTU
+697,2024-08-09,Bronze Medal,1909907,Female,Boxing,B-Girls,CHN
+698,2024-08-09,Gold Medal,1878716,Male,Cycling Track,Men's Canoe Single 1000m,CZE
+699,2024-08-09,Silver Medal,1952595,Male,Cycling Track,Men's Canoe Single 1000m,BRA
+700,2024-08-09,Bronze Medal,1550295,Male,Cycling Track,Men's Canoe Single 1000m,MDA
+701,2024-08-09,Gold Medal,1969182,Male,Diving,Men's Sprint,NED
+702,2024-08-09,Silver Medal,1940263,Male,Diving,Men's Sprint,AUS
+703,2024-08-09,Bronze Medal,1912515,Male,Diving,Men's Sprint,GBR
+704,2024-08-09,Gold Medal,1901538,Female,Equestrian,Women's 3m Springboard,CHN
+705,2024-08-09,Silver Medal,1940414,Female,Equestrian,Women's 3m Springboard,AUS
+706,2024-08-09,Bronze Medal,1901539,Female,Equestrian,Women's 3m Springboard,CHN
+707,2024-08-09,Gold Medal,1909030,Male,Skateboarding,Men's 10km,HUN
+708,2024-08-09,Silver Medal,1907234,Male,Skateboarding,Men's 10km,GER
+709,2024-08-09,Bronze Medal,1902450,Male,Skateboarding,Men's 10km,HUN
+710,2024-08-09,Gold Medal,1566437,Male,Wrestling,Men's Kite,AUT
+711,2024-08-09,Silver Medal,1981549,Male,Wrestling,Men's Kite,SLO
+712,2024-08-09,Bronze Medal,1535852,Male,Wrestling,Men's Kite,SGP
+713,2024-08-09,Gold Medal,1544218,Male,Wrestling,Men's Boulder & Lead,GBR
+714,2024-08-09,Silver Medal,1892022,Male,Wrestling,Men's Boulder & Lead,JPN
+715,2024-08-09,Bronze Medal,1560677,Male,Wrestling,Men's Boulder & Lead,AUT
+716,2024-08-09,Gold Medal,1947737,Male,Wrestling,Men -80kg,TUN
+717,2024-08-09,Silver Medal,1536058,Male,Wrestling,Men -80kg,IRI
+718,2024-08-09,Bronze Medal,1929685,Male,Wrestling,Men -80kg,ITA
+719,2024-08-09,Bronze Medal,1914832,Male,Wrestling,Men -80kg,DEN
+720,2024-08-09,Gold Medal,1572318,Female,Wrestling,Women -67kg,HUN
+721,2024-08-09,Silver Medal,1956372,Female,Wrestling,Women -67kg,SRB
+722,2024-08-09,Bronze Medal,1930773,Female,Artistic Swimming,Women -67kg,USA
+723,2024-08-09,Bronze Medal,1903284,Female,Artistic Swimming,Women -67kg,BEL
+724,2024-08-09,Gold Medal,1903011,Male,Artistic Swimming,Men's 89kg,BUL
+725,2024-08-09,Silver Medal,1543506,Male,Athletics,Men's 89kg,COL
+726,2024-08-09,Bronze Medal,1568724,Male,Athletics,Men's 89kg,ITA
+727,2024-08-09,Gold Medal,1917154,Female,Athletics,Women's 71kg,USA
+728,2024-08-09,Silver Medal,1543509,Female,Athletics,Women's 71kg,COL
+729,2024-08-09,Bronze Medal,1940300,Female,Athletics,Women's 71kg,ECU
+730,2024-08-09,Gold Medal,1939714,Male,Athletics,Men's Freestyle 57kg,JPN
+731,2024-08-09,Silver Medal,1955415,Male,Athletics,Men's Freestyle 57kg,USA
+732,2024-08-09,Bronze Medal,1931496,Male,Athletics,Men's Freestyle 57kg,IND
+733,2024-08-09,Bronze Medal,1562157,Male,Athletics,Men's Freestyle 57kg,UZB
+734,2024-08-09,Gold Medal,1556873,Male,Athletics,Men's Freestyle 86kg,BUL
+735,2024-08-09,Silver Medal,1544803,Male,Athletics,Men's Freestyle 86kg,IRI
+736,2024-08-09,Bronze Medal,1955300,Male,Athletics,Men's Freestyle 86kg,USA
+737,2024-08-09,Bronze Medal,1963800,Male,Athletics,Men's Freestyle 86kg,GRE
+738,2024-08-09,Gold Medal,1939710,Female,Athletics,Women's Freestyle 57kg,JPN
+739,2024-08-09,Silver Medal,1572203,Female,Athletics,Women's Freestyle 57kg,MDA
+740,2024-08-09,Bronze Medal,1955426,Female,Boxing,Women's Freestyle 57kg,USA
+741,2024-08-09,Bronze Medal,1920010,Female,Boxing,Women's Freestyle 57kg,CHN
+742,2024-08-10,Gold Medal,1898250,Male,Boxing,Men's 5000m,NOR
+743,2024-08-10,Silver Medal,1963077,Male,Boxing,Men's 5000m,KEN
+744,2024-08-10,Bronze Medal,1960959,Male,Boxing,Men's 5000m,USA
+745,2024-08-10,Gold Medal,1910412,Male,Boxing,Men's 800m,KEN
+746,2024-08-10,Silver Medal,1974048,Male,Boxing,Men's 800m,CAN
+747,2024-08-10,Bronze Medal,1963520,Male,Boxing,Men's 800m,ALG
+748,2024-08-10,Gold Medal,1926713,Male,Cycling Track,Men's High Jump,NZL
+749,2024-08-10,Silver Medal,1965306,Male,Cycling Track,Men's High Jump,USA
+750,2024-08-10,Bronze Medal,1566681,Male,Cycling Track,Men's High Jump,QAT
+751,2024-08-10,Gold Medal,1901284,Male,Cycling Track,Men's MarAthleticson,ETH
+752,2024-08-10,Silver Medal,1942753,Male,Cycling Track,Men's MarAthleticson,BEL
+753,2024-08-10,Bronze Medal,1910555,Male,Cycling Track,Men's MarAthleticson,KEN
+754,2024-08-10,Gold Medal,1960169,Female,Sailing,Women's 100m Hurdles,USA
+755,2024-08-10,Silver Medal,1911932,Female,Sailing,Women's 100m Hurdles,FRA
+756,2024-08-10,Bronze Medal,1537183,Female,Sailing,Women's 100m Hurdles,PUR
+757,2024-08-10,Gold Medal,1910451,Female,Sailing,Women's 1500m,KEN
+758,2024-08-10,Silver Medal,1939795,Female,Sailing,Women's 1500m,AUS
+759,2024-08-10,Bronze Medal,1956840,Female,Sailing,Women's 1500m,GBR
+760,2024-08-10,Gold Medal,1919914,Female,Skateboarding,Women's Javelin Throw,JPN
+761,2024-08-10,Silver Medal,1981085,Female,Skateboarding,Women's Javelin Throw,RSA
+762,2024-08-10,Bronze Medal,1892137,Female,Skateboarding,Women's Javelin Throw,CZE
+763,2024-08-10,Gold Medal,1556869,Male,Sport Climbing,Men's +92kg,UZB
+764,2024-08-10,Silver Medal,1934775,Male,Sport Climbing,Men's +92kg,ESP
+765,2024-08-10,Gold Medal,1556049,Male,Sport Climbing,Men's 57kg,UZB
+766,2024-08-10,Silver Medal,1878687,Male,Taekwondo,Men's 57kg,KGZ
+767,2024-08-10,Gold Medal,1887963,Female,Taekwondo,Women's 57kg,TPE
+768,2024-08-10,Silver Medal,1568655,Female,Taekwondo,Women's 57kg,POL
+769,2024-08-10,Gold Medal,1926826,Female,Taekwondo,Women's 75kg,CHN
+770,2024-08-10,Silver Medal,1965679,Female,Taekwondo,Women's 75kg,PAN
+771,2024-08-10,Gold Medal,1958888,Male,Taekwondo,B-Boys,CAN
+772,2024-08-10,Silver Medal,1880191,Male,Taekwondo,B-Boys,FRA
+773,2024-08-10,Bronze Medal,1955590,Male,Taekwondo,B-Boys,USA
+774,2024-08-10,Gold Medal,1878715,Male,Weightlifting,Men's Kayak Single 1000m,CZE
+775,2024-08-10,Silver Medal,1570863,Male,Weightlifting,Men's Kayak Single 1000m,HUN
+776,2024-08-10,Bronze Medal,1569972,Male,Weightlifting,Men's Kayak Single 1000m,HUN
+777,2024-08-10,Gold Medal,1964547,Female,Weightlifting,Women's Canoe Single 200m,CAN
+778,2024-08-10,Silver Medal,1955126,Female,Weightlifting,Women's Canoe Single 200m,USA
+779,2024-08-10,Bronze Medal,1564506,Female,Weightlifting,Women's Canoe Single 200m,CUB
+780,2024-08-10,Gold Medal,1945383,Female,Wrestling,Women's Kayak Single 500m,NZL
+781,2024-08-10,Silver Medal,1568350,Female,Wrestling,Women's Kayak Single 500m,HUN
+782,2024-08-10,Bronze Medal,1892423,Female,Wrestling,Women's Kayak Single 500m,DEN
+783,2024-08-10,Gold Medal,1901556,Male,Wrestling,Men's 10m Platform,CHN
+784,2024-08-10,Silver Medal,1891685,Male,Wrestling,Men's 10m Platform,JPN
+785,2024-08-10,Bronze Medal,1900857,Male,Wrestling,Men's 10m Platform,GBR
+786,2024-08-10,Gold Medal,1939553,Female,Wrestling,Women's Individual Stroke Play,NZL
+787,2024-08-10,Silver Medal,1892506,Female,Wrestling,Women's Individual Stroke Play,GER
+788,2024-08-10,Bronze Medal,1913218,Female,Wrestling,Women's Individual Stroke Play,CHN
+789,2024-08-10,Gold Medal,1932649,Male,Wrestling,Men's Individual,EGY
+790,2024-08-10,Silver Medal,1887939,Male,Wrestling,Men's Individual,JPN
+791,2024-08-10,Bronze Medal,1553031,Male,Wrestling,Men's Individual,ITA
+792,2024-08-10,Gold Medal,1981131,Female,Athletics,Women's Boulder & Lead,SLO
+793,2024-08-10,Silver Medal,1950307,Female,Athletics,Women's Boulder & Lead,USA
+794,2024-08-10,Bronze Medal,1560673,Female,Athletics,Women's Boulder & Lead,AUT
+795,2024-08-10,Gold Medal,1536045,Male,Athletics,Men +80kg,IRI
+796,2024-08-10,Silver Medal,1896149,Male,Athletics,Men +80kg,GBR
+797,2024-08-10,Bronze Medal,1897088,Male,Athletics,Men +80kg,CUB
+798,2024-08-10,Bronze Medal,1548401,Male,Athletics,Men +80kg,CIV
+799,2024-08-10,Gold Medal,1893272,Female,Athletics,Women +67kg,FRA
+800,2024-08-10,Silver Medal,1887768,Female,Athletics,Women +67kg,UZB
+801,2024-08-10,Bronze Medal,1904039,Female,Athletics,Women +67kg,KOR
+802,2024-08-10,Bronze Medal,1566738,Female,Athletics,Women +67kg,TUR
+803,2024-08-10,Gold Medal,1551443,Male,Athletics,Men's +102kg,GEO
+804,2024-08-10,Silver Medal,1544424,Male,Athletics,Men's +102kg,ARM
+805,2024-08-10,Bronze Medal,1540334,Male,Athletics,Men's +102kg,BRN
+806,2024-08-10,Gold Medal,1918369,Male,Athletics,Men's 102kg,CHN
+807,2024-08-10,Silver Medal,1551307,Male,Boxing,Men's 102kg,UZB
+808,2024-08-10,Bronze Medal,1569832,Male,Boxing,Men's 102kg,AIN
+809,2024-08-10,Gold Medal,1878625,Female,Boxing,Women's 81kg,NOR
+810,2024-08-10,Silver Medal,1563010,Female,Boxing,Women's 81kg,EGY
+811,2024-08-10,Bronze Medal,1940308,Female,Boxing,Women's 81kg,ECU
+812,2024-08-10,Gold Medal,1554885,Male,Boxing,Men's Freestyle 125kg,GEO
+813,2024-08-10,Silver Medal,1543088,Male,Boxing,Men's Freestyle 125kg,IRI
+814,2024-08-10,Bronze Medal,1570546,Male,Boxing,Men's Freestyle 125kg,TUR
+815,2024-08-10,Bronze Medal,1947172,Male,Canoe Sprint,Men's Freestyle 125kg,AZE
+816,2024-08-10,Gold Medal,1562164,Male,Canoe Sprint,Men's Freestyle 74kg,UZB
+817,2024-08-10,Silver Medal,1939708,Male,Canoe Sprint,Men's Freestyle 74kg,JPN
+818,2024-08-10,Bronze Medal,1955345,Male,Canoe Sprint,Men's Freestyle 74kg,USA
+819,2024-08-10,Bronze Medal,3429662,Male,Canoe Sprint,Men's Freestyle 74kg,ALB
+820,2024-08-10,Gold Medal,1939702,Female,Canoe Sprint,Women's Freestyle 62kg,JPN
+821,2024-08-10,Silver Medal,1897022,Female,Canoe Sprint,Women's Freestyle 62kg,UKR
+822,2024-08-10,Bronze Medal,1902786,Female,Canoe Sprint,Women's Freestyle 62kg,KGZ
+823,2024-08-10,Bronze Medal,1878635,Female,Canoe Sprint,Women's Freestyle 62kg,NOR
+824,2024-08-11,Gold Medal,1972105,Female,Cycling Track,Women's MarAthleticson,NED
+825,2024-08-11,Silver Medal,1901487,Female,Cycling Track,Women's MarAthleticson,ETH
+826,2024-08-11,Bronze Medal,1932851,Female,Cycling Track,Women's MarAthleticson,KEN
+827,2024-08-11,Gold Medal,1969182,Male,Cycling Track,Men's Keirin,NED
+828,2024-08-11,Silver Medal,1940263,Male,Cycling Track,Men's Keirin,AUS
+829,2024-08-11,Bronze Medal,1940262,Male,Cycling Track,Men's Keirin,AUS
+830,2024-08-11,Gold Medal,1955106,Female,Diving,Women's Omnium,USA
+831,2024-08-11,Silver Medal,1572953,Female,Diving,Women's Omnium,POL
+832,2024-08-11,Bronze Medal,1945080,Female,Diving,Women's Omnium,NZL
+833,2024-08-11,Gold Medal,1945040,Female,Football,Women's Sprint,NZL
+834,2024-08-11,Silver Medal,1889704,Female,Hockeykey,Women's Sprint,GER
+835,2024-08-11,Bronze Medal,1912522,Female,Hockeykey,Women's Sprint,GBR
+836,2024-08-11,Gold Medal,1936619,Female,Hockeykey,Women's Individual,HUN
+837,2024-08-11,Silver Medal,1545116,Female,MarAthleticson Swimming,Women's Individual,FRA
+838,2024-08-11,Bronze Medal,1786902,Female,MarAthleticson Swimming,Women's Individual,KOR
+839,2024-08-11,Gold Medal,1918376,Female,MarAthleticson Swimming,Women's +81kg,CHN
+840,2024-08-11,Silver Medal,1894414,Female,Sailing,Women's +81kg,KOR
+841,2024-08-11,Bronze Medal,1544179,Female,Sailing,Women's +81kg,GBR
+842,2024-08-11,Gold Medal,1939700,Male,Sailing,Men's Freestyle 65kg,JPN
+843,2024-08-11,Silver Medal,1544830,Male,Sailing,Men's Freestyle 65kg,IRI
+844,2024-08-11,Bronze Medal,1537188,Male,Sailing,Men's Freestyle 65kg,PUR
+845,2024-08-11,Bronze Medal,1559387,Male,Sailing,Men's Freestyle 65kg,ALB
+846,2024-08-11,Gold Medal,1540305,Male,Sailing,Men's Freestyle 97kg,BRN
+847,2024-08-11,Silver Medal,1552495,Male,Sailing,Men's Freestyle 97kg,GEO
+848,2024-08-11,Bronze Medal,1981785,Male,Sailing,Men's Freestyle 97kg,AZE
+849,2024-08-11,Bronze Medal,1543095,Male,Sport Climbing,Men's Freestyle 97kg,IRI
+850,2024-08-11,Gold Medal,1939701,Female,Sport Climbing,Women's Freestyle 76kg,JPN
+851,2024-08-11,Silver Medal,1955344,Female,Sport Climbing,Women's Freestyle 76kg,USA
+852,2024-08-11,Bronze Medal,1571936,Female,Taekwondo,Women's Freestyle 76kg,CUB
+853,2024-08-11,Bronze Medal,1535513,Female,Taekwondo,Women's Freestyle 76kg,COL
+854,2024-08-09,Gold Medal,1896230,Female,Taekwondo,Individual All-Around,GER
+855,2024-08-09,Silver Medal,1548948,Female,Taekwondo,Individual All-Around,BUL
+856,2024-08-09,Bronze Medal,1923694,Female,Taekwondo,Individual All-Around,ITA
+857,2024-08-09,Gold Medal,1903112,Female,Taekwondo,Women's HeptAthleticslon,BEL
+858,2024-08-09,Silver Medal,1977926,Female,Taekwondo,Women's HeptAthleticslon,GBR
+859,2024-08-09,Bronze Medal,1895596,Female,Taekwondo,Women's HeptAthleticslon,BEL
+860,2024-07-27,Gold Medal,1901539,Female,Weightlifting,Women's Synchronised 3m Springboard,CHN
+861,2024-07-27,Gold Medal,1901538,Female,Weightlifting,Women's Synchronised 3m Springboard,CHN
+862,2024-07-27,Silver Medal,1954159,Female,Weightlifting,Women's Synchronised 3m Springboard,USA
+863,2024-07-27,Silver Medal,1954168,Female,Weightlifting,Women's Synchronised 3m Springboard,USA
+864,2024-07-27,Bronze Medal,1900841,Female,Weightlifting,Women's Synchronised 3m Springboard,GBR
+865,2024-07-27,Bronze Medal,1973355,Female,Weightlifting,Women's Synchronised 3m Springboard,GBR
+866,2024-07-27,Gold Medal,1879682,Male,Wrestling,Men,FRA
+867,2024-07-27,Gold Medal,1879687,Male,Wrestling,Men,FRA
+868,2024-07-27,Gold Medal,1879683,Male,Wrestling,Men,FRA
+869,2024-07-27,Gold Medal,1879671,Male,Wrestling,Men,FRA
+870,2024-07-27,Gold Medal,1879681,Male,Wrestling,Men,FRA
+871,2024-07-27,Gold Medal,1879684,Male,Wrestling,Men,FRA
+872,2024-07-27,Gold Medal,1879675,Male,Wrestling,Men,FRA
+873,2024-07-27,Gold Medal,1879692,Male,Wrestling,Men,FRA
+874,2024-07-27,Gold Medal,1879672,Male,Wrestling,Men,FRA
+875,2024-07-27,Gold Medal,1879661,Male,Wrestling,Men,FRA
+876,2024-07-27,Gold Medal,1879669,Male,Wrestling,Men,FRA
+877,2024-07-27,Gold Medal,1879685,Male,Wrestling,Men,FRA
+878,2024-07-27,Gold Medal,1879670,Male,Athletics,Men,FRA
+879,2024-07-27,Silver Medal,1908897,Male,Athletics,Men,FIJ
+880,2024-07-27,Silver Medal,1908838,Male,Athletics,Men,FIJ
+881,2024-07-27,Silver Medal,1913346,Male,Athletics,Men,FIJ
+882,2024-07-27,Silver Medal,1977633,Male,Athletics,Men,FIJ
+883,2024-07-27,Silver Medal,1913523,Male,Athletics,Men,FIJ
+884,2024-07-27,Silver Medal,1982069,Male,Athletics,Men,FIJ
+885,2024-07-27,Silver Medal,1913286,Male,Athletics,Men,FIJ
+886,2024-07-27,Silver Medal,1913334,Male,Athletics,Men,FIJ
+887,2024-07-27,Silver Medal,1908911,Male,Athletics,Men,FIJ
+888,2024-07-27,Silver Medal,1908835,Male,Athletics,Men,FIJ
+889,2024-07-27,Silver Medal,1908841,Male,Athletics,Men,FIJ
+890,2024-07-27,Silver Medal,2484588,Male,Athletics,Men,FIJ
+891,2024-07-27,Silver Medal,1982687,Male,Athletics,Men,FIJ
+892,2024-07-27,Silver Medal,1908901,Male,Athletics,Men,FIJ
+893,2024-07-27,Bronze Medal,1574106,Male,Athletics,Men,RSA
+894,2024-07-27,Bronze Medal,1574107,Male,Athletics,Men,RSA
+895,2024-07-27,Bronze Medal,1574108,Male,Athletics,Men,RSA
+896,2024-07-27,Bronze Medal,1574109,Male,Athletics,Men,RSA
+897,2024-07-27,Bronze Medal,1888936,Male,Athletics,Men,RSA
+898,2024-07-27,Bronze Medal,1574111,Male,Athletics,Men,RSA
+899,2024-07-27,Bronze Medal,1574134,Male,Beach Volleyball,Men,RSA
+900,2024-07-27,Bronze Medal,1888932,Male,Beach Volleyball,Men,RSA
+901,2024-07-27,Bronze Medal,1574114,Male,Beach Volleyball,Men,RSA
+902,2024-07-27,Bronze Medal,1574121,Male,Boxing,Men,RSA
+903,2024-07-27,Bronze Medal,1574118,Male,Boxing,Men,RSA
+904,2024-07-27,Bronze Medal,1574119,Male,Boxing,Men,RSA
+905,2024-07-27,Bronze Medal,1574112,Male,Boxing,Men,RSA
+906,2024-07-27,Gold Medal,1913945,Female,Boxing,10m Air Rifle Mixed Team,CHN
+907,2024-07-27,Gold Medal,1913899,Male,Boxing,10m Air Rifle Mixed Team,CHN
+908,2024-07-27,Silver Medal,1893896,Female,Boxing,10m Air Rifle Mixed Team,KOR
+909,2024-07-27,Silver Medal,1893976,Male,Boxing,10m Air Rifle Mixed Team,KOR
+910,2024-07-27,Bronze Medal,1930466,Female,Breaking,10m Air Rifle Mixed Team,KAZ
+911,2024-07-27,Bronze Medal,1930467,Male,Breaking,10m Air Rifle Mixed Team,KAZ
+912,2024-07-27,Gold Medal,1935916,Male,Breaking,Men's 4 x 100m Freestyle Relay,USA
+913,2024-07-27,Gold Medal,1935933,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,USA
+914,2024-07-27,Gold Medal,1935871,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,USA
+915,2024-07-27,Gold Medal,1935896,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,USA
+916,2024-07-27,Gold Medal,1935869,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,USA
+917,2024-07-27,Gold Medal,1935911,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,USA
+918,2024-07-27,Silver Medal,1946186,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,AUS
+919,2024-07-27,Silver Medal,1946235,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,AUS
+920,2024-07-27,Silver Medal,1946179,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,AUS
+921,2024-07-27,Silver Medal,1946200,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,AUS
+922,2024-07-27,Silver Medal,1946196,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,AUS
+923,2024-07-27,Bronze Medal,1925669,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,ITA
+924,2024-07-27,Bronze Medal,1925681,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,ITA
+925,2024-07-27,Bronze Medal,1925675,Male,Canoe Sprint,Men's 4 x 100m Freestyle Relay,ITA
+926,2024-07-27,Bronze Medal,1925634,Male,Cycling Track,Men's 4 x 100m Freestyle Relay,ITA
+927,2024-07-27,Bronze Medal,1925635,Male,Cycling Track,Men's 4 x 100m Freestyle Relay,ITA
+928,2024-07-27,Bronze Medal,1925636,Male,Cycling Track,Men's 4 x 100m Freestyle Relay,ITA
+929,2024-07-27,Gold Medal,1946221,Female,Cycling Track,Women's 4 x 100m Freestyle Relay,AUS
+930,2024-07-27,Gold Medal,1946159,Female,Cycling Track,Women's 4 x 100m Freestyle Relay,AUS
+931,2024-07-27,Gold Medal,1946212,Female,Cycling Track,Women's 4 x 100m Freestyle Relay,AUS
+932,2024-07-27,Gold Medal,1946177,Female,Diving,Women's 4 x 100m Freestyle Relay,AUS
+933,2024-07-27,Gold Medal,1946227,Female,Diving,Women's 4 x 100m Freestyle Relay,AUS
+934,2024-07-27,Gold Medal,1946218,Female,Diving,Women's 4 x 100m Freestyle Relay,AUS
+935,2024-07-27,Silver Medal,1935860,Female,Football,Women's 4 x 100m Freestyle Relay,USA
+936,2024-07-27,Silver Medal,1935945,Female,Football,Women's 4 x 100m Freestyle Relay,USA
+937,2024-07-27,Silver Medal,1935879,Female,Football,Women's 4 x 100m Freestyle Relay,USA
+938,2024-07-27,Silver Medal,1935895,Female,Hockeykey,Women's 4 x 100m Freestyle Relay,USA
+939,2024-07-27,Silver Medal,1935923,Female,Hockeykey,Women's 4 x 100m Freestyle Relay,USA
+940,2024-07-27,Silver Medal,1935998,Female,Hockeykey,Women's 4 x 100m Freestyle Relay,USA
+941,2024-07-27,Bronze Medal,1945230,Female,MarAthleticson Swimming,Women's 4 x 100m Freestyle Relay,CHN
+942,2024-07-27,Bronze Medal,1945206,Female,MarAthleticson Swimming,Women's 4 x 100m Freestyle Relay,CHN
+943,2024-07-27,Bronze Medal,1945164,Female,MarAthleticson Swimming,Women's 4 x 100m Freestyle Relay,CHN
+944,2024-07-27,Bronze Medal,1945159,Female,Sailing,Women's 4 x 100m Freestyle Relay,CHN
+945,2024-07-27,Bronze Medal,1945125,Female,Sailing,Women's 4 x 100m Freestyle Relay,CHN
+946,2024-07-28,Gold Medal,1902121,Female,Sailing,Women's Team,KOR
+947,2024-07-28,Gold Medal,1902147,Female,Sport Climbing,Women's Team,KOR
+948,2024-07-28,Gold Medal,1902148,Female,Sport Climbing,Women's Team,KOR
+949,2024-07-28,Silver Medal,1913382,Female,Sport Climbing,Women's Team,CHN
+950,2024-07-28,Silver Medal,1913372,Female,Table Tennis,Women's Team,CHN
+951,2024-07-28,Silver Medal,1913380,Female,Table Tennis,Women's Team,CHN
+952,2024-07-28,Bronze Medal,1535429,Female,Table Tennis,Women's Team,MEX
+953,2024-07-28,Bronze Medal,1535420,Female,Taekwondo,Women's Team,MEX
+954,2024-07-28,Bronze Medal,1536479,Female,Taekwondo,Women's Team,MEX
+955,2024-07-29,Gold Medal,1902130,Male,Taekwondo,Men's Team,KOR
+956,2024-07-29,Gold Medal,1902135,Male,Taekwondo,Men's Team,KOR
+957,2024-07-29,Gold Medal,1902144,Male,Taekwondo,Men's Team,KOR
+958,2024-07-29,Silver Medal,1541270,Male,Taekwondo,Men's Team,FRA
+959,2024-07-29,Silver Medal,1541272,Male,Taekwondo,Men's Team,FRA
+960,2024-07-29,Silver Medal,1541275,Male,Taekwondo,Men's Team,FRA
+961,2024-07-29,Bronze Medal,1565000,Male,Volleyball,Men's Team,TUR
+962,2024-07-29,Bronze Medal,1565002,Male,Weightlifting,Men's Team,TUR
+963,2024-07-29,Bronze Medal,1565006,Male,Weightlifting,Men's Team,TUR
+964,2024-07-29,Gold Medal,1919492,Male,Weightlifting,Men's Team,JPN
+965,2024-07-29,Gold Medal,1919491,Male,Weightlifting,Men's Team,JPN
+966,2024-07-29,Gold Medal,1919480,Male,Weightlifting,Men's Team,JPN
+967,2024-07-29,Gold Medal,1919479,Male,Weightlifting,Men's Team,JPN
+968,2024-07-29,Gold Medal,1919490,Male,Wrestling,Men's Team,JPN
+969,2024-07-29,Silver Medal,1918856,Male,Wrestling,Men's Team,CHN
+970,2024-07-29,Silver Medal,1918858,Male,Wrestling,Men's Team,CHN
+971,2024-07-29,Silver Medal,1918860,Male,Wrestling,Men's Team,CHN
+972,2024-07-29,Silver Medal,1918864,Male,Wrestling,Men's Team,CHN
+973,2024-07-29,Silver Medal,1918865,Male,Wrestling,Men's Team,CHN
+974,2024-07-29,Bronze Medal,1959781,Male,Wrestling,Men's Team,USA
+975,2024-07-29,Bronze Medal,1959855,Male,Wrestling,Men's Team,USA
+976,2024-07-29,Bronze Medal,1959823,Male,Wrestling,Men's Team,USA
+977,2024-07-29,Bronze Medal,1959865,Male,Wrestling,Men's Team,USA
+978,2024-07-29,Bronze Medal,1959811,Male,Wrestling,Men's Team,USA
+979,2024-07-29,Gold Medal,1901555,Male,Wrestling,Men's Synchronised 10m Platform,CHN
+980,2024-07-29,Gold Medal,1901554,Male,Artistic Swimming,Men's Synchronised 10m Platform,CHN
+981,2024-07-29,Silver Medal,1900838,Male,Artistic Swimming,Men's Synchronised 10m Platform,GBR
+982,2024-07-29,Silver Medal,1900857,Male,Artistic Swimming,Men's Synchronised 10m Platform,GBR
+983,2024-07-29,Bronze Medal,1959146,Male,Athletics,Men's Synchronised 10m Platform,CAN
+984,2024-07-29,Bronze Medal,1959132,Male,Athletics,Men's Synchronised 10m Platform,CAN
+985,2024-07-29,Gold Medal,1970917,Male,Athletics,Eventing Team,GBR
+986,2024-07-29,Gold Medal,1970898,Female,Athletics,Eventing Team,GBR
+987,2024-07-29,Gold Medal,1970892,Female,Athletics,Eventing Team,GBR
+988,2024-07-29,Gold Medal,1970912,Female,Athletics,Eventing Team,GBR
+989,2024-07-29,Silver Medal,1899846,Male,Athletics,Eventing Team,FRA
+990,2024-07-29,Silver Medal,1899847,Male,Athletics,Eventing Team,FRA
+991,2024-07-29,Silver Medal,1899866,Male,Athletics,Eventing Team,FRA
+992,2024-07-29,Silver Medal,1899848,Male,Athletics,Eventing Team,FRA
+993,2024-07-29,Bronze Medal,1946432,Male,Athletics,Eventing Team,JPN
+994,2024-07-29,Bronze Medal,1946434,Male,Athletics,Eventing Team,JPN
+995,2024-07-29,Bronze Medal,1946438,Male,Athletics,Eventing Team,JPN
+996,2024-07-29,Bronze Medal,1946428,Male,Athletics,Eventing Team,JPN
+997,2024-07-30,Gold Medal,1959861,Female,Athletics,Women's Team,USA
+998,2024-07-30,Gold Medal,1959819,Female,Athletics,Women's Team,USA
+999,2024-07-30,Gold Medal,1959825,Female,Athletics,Women's Team,USA
+1000,2024-07-30,Gold Medal,1959866,Female,Athletics,Women's Team,USA
+1001,2024-07-30,Gold Medal,1959814,Female,Athletics,Women's Team,USA
+1002,2024-07-30,Silver Medal,1560761,Female,Athletics,Women's Team,ITA
+1003,2024-07-30,Silver Medal,1551061,Female,Athletics,Women's Team,ITA
+1004,2024-07-30,Silver Medal,1560762,Female,Athletics,Women's Team,ITA
+1005,2024-07-30,Silver Medal,1560760,Female,Athletics,Women's Team,ITA
+1006,2024-07-30,Silver Medal,1560759,Female,Athletics,Women's Team,ITA
+1007,2024-07-30,Bronze Medal,1953634,Female,Athletics,Women's Team,BRA
+1008,2024-07-30,Bronze Medal,1953624,Female,Athletics,Women's Team,BRA
+1009,2024-07-30,Bronze Medal,1953630,Female,Athletics,Women's Team,BRA
+1010,2024-07-30,Bronze Medal,1953620,Female,Basketball,Women's Team,BRA
+1011,2024-07-30,Bronze Medal,1953626,Female,Basketball,Women's Team,BRA
+1012,2024-07-30,Gold Medal,1924585,Female,Basketball,Women's Épée Team,ITA
+1013,2024-07-30,Gold Medal,1924588,Female,Beach Volleyball,Women's Épée Team,ITA
+1014,2024-07-30,Gold Medal,1924587,Female,Beach Volleyball,Women's Épée Team,ITA
+1015,2024-07-30,Gold Medal,1924586,Female,Beach Volleyball,Women's Épée Team,ITA
+1016,2024-07-30,Silver Medal,1916182,Female,Boxing,Women's Épée Team,FRA
+1017,2024-07-30,Silver Medal,1916183,Female,Boxing,Women's Épée Team,FRA
+1018,2024-07-30,Silver Medal,1916184,Female,Boxing,Women's Épée Team,FRA
+1019,2024-07-30,Silver Medal,1916185,Female,Boxing,Women's Épée Team,FRA
+1020,2024-07-30,Bronze Medal,1894213,Female,Boxing,Women's Épée Team,POL
+1021,2024-07-30,Bronze Medal,1894214,Female,Boxing,Women's Épée Team,POL
+1022,2024-07-30,Bronze Medal,1894223,Female,Boxing,Women's Épée Team,POL
+1023,2024-07-30,Bronze Medal,1894217,Female,Boxing,Women's Épée Team,POL
+1024,2024-07-30,Gold Medal,1926596,Female,Breaking,Women,NZL
+1025,2024-07-30,Gold Medal,1926667,Female,Breaking,Women,NZL
+1026,2024-07-30,Gold Medal,1926592,Female,Breaking,Women,NZL
+1027,2024-07-30,Gold Medal,1926629,Female,Canoe Sprint,Women,NZL
+1028,2024-07-30,Gold Medal,1926632,Female,Canoe Sprint,Women,NZL
+1029,2024-07-30,Gold Medal,1926635,Female,Canoe Sprint,Women,NZL
+1030,2024-07-30,Gold Medal,1926644,Female,Canoe Sprint,Women,NZL
+1031,2024-07-30,Gold Medal,1926676,Female,Canoe Sprint,Women,NZL
+1032,2024-07-30,Gold Medal,1926634,Female,Canoe Sprint,Women,NZL
+1033,2024-07-30,Gold Medal,1926647,Female,Canoe Sprint,Women,NZL
+1034,2024-07-30,Gold Medal,1926646,Female,Canoe Sprint,Women,NZL
+1035,2024-07-30,Gold Medal,1926593,Female,Canoe Sprint,Women,NZL
+1036,2024-07-30,Silver Medal,1960779,Female,Cycling Track,Women,CAN
+1037,2024-07-30,Silver Medal,1960762,Female,Cycling Track,Women,CAN
+1038,2024-07-30,Silver Medal,1960778,Female,Cycling Track,Women,CAN
+1039,2024-07-30,Silver Medal,1960797,Female,Diving,Women,CAN
+1040,2024-07-30,Silver Medal,1960781,Female,Diving,Women,CAN
+1041,2024-07-30,Silver Medal,1960837,Female,Diving,Women,CAN
+1042,2024-07-30,Silver Medal,1960826,Female,Football,Women,CAN
+1043,2024-07-30,Silver Medal,1960812,Female,Football,Women,CAN
+1044,2024-07-30,Silver Medal,1960822,Female,Golf,Women,CAN
+1045,2024-07-30,Silver Medal,1960765,Female,Golf,Women,CAN
+1046,2024-07-30,Silver Medal,1960803,Female,Golf,Women,CAN
+1047,2024-07-30,Silver Medal,1960834,Female,Handball,Women,CAN
+1048,2024-07-30,Silver Medal,1960817,Female,Handball,Women,CAN
+1049,2024-07-30,Silver Medal,1960832,Female,Handball,Women,CAN
+1050,2024-07-30,Bronze Medal,1950500,Female,Modern PentAthleticslon,Women,USA
+1051,2024-07-30,Bronze Medal,1950498,Female,Modern PentAthleticslon,Women,USA
+1052,2024-07-30,Bronze Medal,1950485,Female,Modern PentAthleticslon,Women,USA
+1053,2024-07-30,Bronze Medal,1950504,Female,Sport Climbing,Women,USA
+1054,2024-07-30,Bronze Medal,1950494,Female,Sport Climbing,Women,USA
+1055,2024-07-30,Bronze Medal,1950487,Female,Sport Climbing,Women,USA
+1056,2024-07-30,Bronze Medal,1950505,Female,Table Tennis,Women,USA
+1057,2024-07-30,Bronze Medal,1950502,Female,Table Tennis,Women,USA
+1058,2024-07-30,Bronze Medal,1950499,Female,Table Tennis,Women,USA
+1059,2024-07-30,Bronze Medal,1950501,Female,Taekwondo,Women,USA
+1060,2024-07-30,Bronze Medal,1950496,Female,Taekwondo,Women,USA
+1061,2024-07-30,Bronze Medal,1950495,Female,Taekwondo,Women,USA
+1062,2024-07-30,Gold Medal,1956347,Female,Taekwondo,10m Air Pistol Mixed Team,SRB
+1063,2024-07-30,Gold Medal,1956356,Male,Taekwondo,10m Air Pistol Mixed Team,SRB
+1064,2024-07-30,Silver Medal,1564886,Female,Taekwondo,10m Air Pistol Mixed Team,TUR
+1065,2024-07-30,Silver Medal,1564893,Male,Taekwondo,10m Air Pistol Mixed Team,TUR
+1066,2024-07-30,Bronze Medal,1538159,Female,Taekwondo,10m Air Pistol Mixed Team,IND
+1067,2024-07-30,Bronze Medal,1545464,Male,Volleyball,10m Air Pistol Mixed Team,IND
+1068,2024-07-30,Gold Medal,1903552,Male,Volleyball,Men's 4 x 200m Freestyle Relay,GBR
+1069,2024-07-30,Gold Medal,1903602,Male,Volleyball,Men's 4 x 200m Freestyle Relay,GBR
+1070,2024-07-30,Gold Medal,1903531,Male,Water Polo,Men's 4 x 200m Freestyle Relay,GBR
+1071,2024-07-30,Gold Medal,1903546,Male,Water Polo,Men's 4 x 200m Freestyle Relay,GBR
+1072,2024-07-30,Gold Medal,1903617,Male,Water Polo,Men's 4 x 200m Freestyle Relay,GBR
+1073,2024-07-30,Gold Medal,1903621,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,GBR
+1074,2024-07-30,Silver Medal,1935931,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,USA
+1075,2024-07-30,Silver Medal,1935887,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,USA
+1076,2024-07-30,Silver Medal,1935968,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,USA
+1077,2024-07-30,Silver Medal,1935911,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,USA
+1078,2024-07-30,Silver Medal,1935903,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,USA
+1079,2024-07-30,Silver Medal,1935918,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,USA
+1080,2024-07-30,Silver Medal,1935982,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,USA
+1081,2024-07-30,Bronze Medal,1946196,Male,Weightlifting,Men's 4 x 200m Freestyle Relay,AUS
+1082,2024-07-30,Bronze Medal,1946237,Male,Wrestling,Men's 4 x 200m Freestyle Relay,AUS
+1083,2024-07-30,Bronze Medal,1946179,Male,Wrestling,Men's 4 x 200m Freestyle Relay,AUS
+1084,2024-07-30,Bronze Medal,1946231,Male,Wrestling,Men's 4 x 200m Freestyle Relay,AUS
+1085,2024-07-30,Bronze Medal,1946211,Male,Wrestling,Men's 4 x 200m Freestyle Relay,AUS
+1086,2024-07-30,Bronze Medal,1946172,Male,Wrestling,Men's 4 x 200m Freestyle Relay,AUS
+1087,2024-07-30,Gold Medal,1902301,Male,Wrestling,Mixed Doubles,CHN
+1088,2024-07-30,Gold Medal,1902313,Female,Wrestling,Mixed Doubles,CHN
+1089,2024-07-30,Silver Medal,1980143,Male,Wrestling,Mixed Doubles,PRK
+1090,2024-07-30,Silver Medal,1980142,Female,Wrestling,Mixed Doubles,PRK
+1091,2024-07-30,Bronze Medal,1936429,Male,Wrestling,Mixed Doubles,KOR
+1092,2024-07-30,Bronze Medal,1936435,Female,Wrestling,Mixed Doubles,KOR
+1093,2024-07-31,Gold Medal,1901544,Female,Wrestling,Women's Synchronised 10m Platform,CHN
+1094,2024-07-31,Gold Medal,1901545,Female,Athletics,Women's Synchronised 10m Platform,CHN
+1095,2024-07-31,Silver Medal,1980116,Female,Athletics,Women's Synchronised 10m Platform,PRK
+1096,2024-07-31,Silver Medal,1980115,Female,Athletics,Women's Synchronised 10m Platform,PRK
+1097,2024-07-31,Bronze Medal,1900855,Female,Basketball,Women's Synchronised 10m Platform,GBR
+1098,2024-07-31,Bronze Medal,1900856,Female,Basketball,Women's Synchronised 10m Platform,GBR
+1099,2024-07-31,Gold Medal,1927116,Male,Basketball,Men's Sabre Team,KOR
+1100,2024-07-31,Gold Medal,1927149,Male,Cycling Track,Men's Sabre Team,KOR
+1101,2024-07-31,Gold Medal,1927151,Male,Cycling Track,Men's Sabre Team,KOR
+1102,2024-07-31,Gold Medal,1927115,Male,Cycling Track,Men's Sabre Team,KOR
+1103,2024-07-31,Silver Medal,1946361,Male,Cycling Track,Men's Sabre Team,HUN
+1104,2024-07-31,Silver Medal,1946565,Male,Cycling Track,Men's Sabre Team,HUN
+1105,2024-07-31,Silver Medal,1946558,Male,Cycling Track,Men's Sabre Team,HUN
+1106,2024-07-31,Silver Medal,1946444,Male,Cycling Track,Men's Sabre Team,HUN
+1107,2024-07-31,Bronze Medal,1916230,Male,Cycling Track,Men's Sabre Team,FRA
+1108,2024-07-31,Bronze Medal,1916231,Male,Cycling Track,Men's Sabre Team,FRA
+1109,2024-07-31,Bronze Medal,1916232,Male,Handball,Men's Sabre Team,FRA
+1110,2024-07-31,Bronze Medal,1916234,Male,Handball,Men's Sabre Team,FRA
+1111,2024-07-31,Gold Medal,1965580,Male,Handball,Men's Quadruple Sculls,NED
+1112,2024-07-31,Gold Medal,1965600,Male,Modern PentAthleticslon,Men's Quadruple Sculls,NED
+1113,2024-07-31,Gold Medal,1965586,Male,Modern PentAthleticslon,Men's Quadruple Sculls,NED
+1114,2024-07-31,Gold Medal,1965584,Male,Modern PentAthleticslon,Men's Quadruple Sculls,NED
+1115,2024-07-31,Silver Medal,1547863,Male,Volleyball,Men's Quadruple Sculls,ITA
+1116,2024-07-31,Silver Medal,1560781,Male,Volleyball,Men's Quadruple Sculls,ITA
+1117,2024-07-31,Silver Medal,1547871,Male,Water Polo,Men's Quadruple Sculls,ITA
+1118,2024-07-31,Silver Medal,1947115,Male,Water Polo,Men's Quadruple Sculls,ITA
+1119,2024-07-31,Bronze Medal,1928529,Male,Water Polo,Men's Quadruple Sculls,POL
+1120,2024-07-31,Bronze Medal,1928520,Male,Weightlifting,Men's Quadruple Sculls,POL
+1121,2024-07-31,Bronze Medal,1928551,Male,Weightlifting,Men's Quadruple Sculls,POL
+1122,2024-07-31,Bronze Medal,1928530,Male,Weightlifting,Men's Quadruple Sculls,POL
+1123,2024-07-31,Gold Medal,1901074,Female,Wrestling,Women's Quadruple Sculls,GBR
+1124,2024-07-31,Gold Medal,1901091,Female,Wrestling,Women's Quadruple Sculls,GBR
+1125,2024-07-31,Gold Medal,1901027,Female,Wrestling,Women's Quadruple Sculls,GBR
+1126,2024-07-31,Gold Medal,1901039,Female,Wrestling,Women's Quadruple Sculls,GBR
+1127,2024-07-31,Silver Medal,1965563,Female,Wrestling,Women's Quadruple Sculls,NED
+1128,2024-07-31,Silver Medal,1965565,Female,Wrestling,Women's Quadruple Sculls,NED
+1129,2024-07-31,Silver Medal,1965572,Female,Wrestling,Women's Quadruple Sculls,NED
+1130,2024-07-31,Silver Medal,1965573,Female,Wrestling,Women's Quadruple Sculls,NED
+1131,2024-07-31,Bronze Medal,1906511,Female,Wrestling,Women's Quadruple Sculls,GER
+1132,2024-07-31,Bronze Medal,1906506,Female,Wrestling,Women's Quadruple Sculls,GER
+1133,2024-07-31,Bronze Medal,1906494,Female,Wrestling,Women's Quadruple Sculls,GER
+1134,2024-07-31,Bronze Medal,1906483,Female,Wrestling,Women's Quadruple Sculls,GER
+1135,2024-08-01,Gold Medal,1950643,Female,Rhythmic Gymnastics,Women's Foil Team,USA
+1136,2024-08-01,Gold Medal,1950611,Female,Rhythmic Gymnastics,Women's Foil Team,USA
+1137,2024-08-01,Gold Medal,1950584,Female,Rhythmic Gymnastics,Women's Foil Team,USA
+1138,2024-08-01,Gold Medal,1950659,Female,Rhythmic Gymnastics,Women's Foil Team,USA
+1139,2024-08-01,Silver Medal,1924276,Female,Rhythmic Gymnastics,Women's Foil Team,ITA
+1140,2024-08-01,Silver Medal,1924277,Female,Rhythmic Gymnastics,Women's Foil Team,ITA
+1141,2024-08-01,Silver Medal,1924275,Female,Athletics,Women's Foil Team,ITA
+1142,2024-08-01,Silver Medal,1924279,Female,Athletics,Women's Foil Team,ITA
+1143,2024-08-01,Bronze Medal,1896544,Female,Athletics,Women's Foil Team,JPN
+1144,2024-08-01,Bronze Medal,1896545,Female,Athletics,Women's Foil Team,JPN
+1145,2024-08-01,Bronze Medal,1896517,Female,Athletics,Women's Foil Team,JPN
+1146,2024-08-01,Bronze Medal,1896535,Female,Fencing,Women's Foil Team,JPN
+1147,2024-08-01,Gold Medal,1551186,Male,Rowing,Men's Double Sculls,ROU
+1148,2024-08-01,Gold Medal,1551238,Male,Rowing,Men's Double Sculls,ROU
+1149,2024-08-01,Silver Medal,1965589,Male,Rowing,Men's Double Sculls,NED
+1150,2024-08-01,Silver Medal,1965588,Male,Rowing,Men's Double Sculls,NED
+1151,2024-08-01,Bronze Medal,1544454,Male,Rowing,Men's Double Sculls,IRL
+1152,2024-08-01,Bronze Medal,1543317,Male,Rowing,Men's Double Sculls,IRL
+1153,2024-08-01,Gold Medal,1944727,Male,Rowing,Men's Four,USA
+1154,2024-08-01,Gold Medal,1944631,Male,Rowing,Men's Four,USA
+1155,2024-08-01,Gold Medal,1944681,Male,Rowing,Men's Four,USA
+1156,2024-08-01,Gold Medal,1944652,Male,Rowing,Men's Four,USA
+1157,2024-08-01,Silver Medal,1927001,Male,Rowing,Men's Four,NZL
+1158,2024-08-01,Silver Medal,1927020,Male,Rowing,Men's Four,NZL
+1159,2024-08-01,Silver Medal,1927019,Male,Rowing,Men's Four,NZL
+1160,2024-08-01,Silver Medal,1926991,Male,Rowing,Men's Four,NZL
+1161,2024-08-01,Bronze Medal,1901100,Male,Rowing,Men's Four,GBR
+1162,2024-08-01,Bronze Medal,1901026,Male,Rowing,Men's Four,GBR
+1163,2024-08-01,Bronze Medal,1901025,Male,Rowing,Men's Four,GBR
+1164,2024-08-01,Bronze Medal,1901050,Male,Rowing,Men's Four,GBR
+1165,2024-08-01,Gold Medal,1927028,Female,Rowing,Women's Double Sculls,NZL
+1166,2024-08-01,Gold Medal,1927024,Female,Rowing,Women's Double Sculls,NZL
+1167,2024-08-01,Silver Medal,1550303,Female,Rowing,Women's Double Sculls,ROU
+1168,2024-08-01,Silver Medal,1550560,Female,Rowing,Women's Double Sculls,ROU
+1169,2024-08-01,Bronze Medal,1901075,Female,Rowing,Women's Double Sculls,GBR
+1170,2024-08-01,Bronze Medal,1901099,Female,Rowing,Women's Double Sculls,GBR
+1171,2024-08-01,Gold Medal,1965560,Female,Rowing,Women's Four,NED
+1172,2024-08-01,Gold Medal,1965567,Female,Rowing,Women's Four,NED
+1173,2024-08-01,Gold Medal,1965566,Female,Rowing,Women's Four,NED
+1174,2024-08-01,Gold Medal,1965557,Female,Rowing,Women's Four,NED
+1175,2024-08-01,Silver Medal,1901028,Female,Rowing,Women's Four,GBR
+1176,2024-08-01,Silver Medal,1901037,Female,Rowing,Women's Four,GBR
+1177,2024-08-01,Silver Medal,1901086,Female,Rowing,Women's Four,GBR
+1178,2024-08-01,Silver Medal,1901092,Female,Rowing,Women's Four,GBR
+1179,2024-08-01,Bronze Medal,1926998,Female,Rowing,Women's Four,NZL
+1180,2024-08-01,Bronze Medal,1927007,Female,Rowing,Women's Four,NZL
+1181,2024-08-01,Bronze Medal,1927003,Female,Rowing,Women's Four,NZL
+1182,2024-08-01,Bronze Medal,1926999,Female,Rowing,Women's Four,NZL
+1183,2024-08-01,Gold Medal,1946201,Female,Swimming,Women's 4 x 200m Freestyle Relay,AUS
+1184,2024-08-01,Gold Medal,1946188,Female,Swimming,Women's 4 x 200m Freestyle Relay,AUS
+1185,2024-08-01,Gold Medal,1946157,Female,Swimming,Women's 4 x 200m Freestyle Relay,AUS
+1186,2024-08-01,Gold Medal,1946227,Female,Swimming,Women's 4 x 200m Freestyle Relay,AUS
+1187,2024-08-01,Gold Medal,1946218,Female,Swimming,Women's 4 x 200m Freestyle Relay,AUS
+1188,2024-08-01,Gold Medal,1946150,Female,Swimming,Women's 4 x 200m Freestyle Relay,AUS
+1189,2024-08-01,Silver Medal,1935967,Female,Swimming,Women's 4 x 200m Freestyle Relay,USA
+1190,2024-08-01,Silver Medal,1935907,Female,Swimming,Women's 4 x 200m Freestyle Relay,USA
+1191,2024-08-01,Silver Medal,1935945,Female,Swimming,Women's 4 x 200m Freestyle Relay,USA
+1192,2024-08-01,Silver Medal,1935979,Female,Swimming,Women's 4 x 200m Freestyle Relay,USA
+1193,2024-08-01,Silver Medal,1935938,Female,Swimming,Women's 4 x 200m Freestyle Relay,USA
+1194,2024-08-01,Silver Medal,1935943,Female,Swimming,Women's 4 x 200m Freestyle Relay,USA
+1195,2024-08-01,Silver Medal,1936000,Female,Swimming,Women's 4 x 200m Freestyle Relay,USA
+1196,2024-08-01,Bronze Medal,1945224,Female,Swimming,Women's 4 x 200m Freestyle Relay,CHN
+1197,2024-08-01,Bronze Medal,1945222,Female,Swimming,Women's 4 x 200m Freestyle Relay,CHN
+1198,2024-08-01,Bronze Medal,1945171,Female,Swimming,Women's 4 x 200m Freestyle Relay,CHN
+1199,2024-08-01,Bronze Medal,1945223,Female,Swimming,Women's 4 x 200m Freestyle Relay,CHN
+1200,2024-08-01,Bronze Medal,1945169,Female,Swimming,Women's 4 x 200m Freestyle Relay,CHN
+1201,2024-08-01,Bronze Medal,1945159,Female,Swimming,Women's 4 x 200m Freestyle Relay,CHN
+1202,2024-08-02,Gold Medal,1902147,Female,Archery,Mixed Team,KOR
+1203,2024-08-02,Gold Medal,1902135,Male,Archery,Mixed Team,KOR
+1204,2024-08-02,Silver Medal,1553258,Female,Archery,Mixed Team,GER
+1205,2024-08-02,Silver Medal,1553249,Male,Archery,Mixed Team,GER
+1206,2024-08-02,Bronze Medal,1955601,Female,Archery,Mixed Team,USA
+1207,2024-08-02,Bronze Medal,1955595,Male,Archery,Mixed Team,USA
+1208,2024-08-02,Gold Medal,1913418,Male,Badminton,Mixed Doubles,CHN
+1209,2024-08-02,Gold Medal,1913432,Female,Badminton,Mixed Doubles,CHN
+1210,2024-08-02,Silver Medal,1891507,Male,Badminton,Mixed Doubles,KOR
+1211,2024-08-02,Silver Medal,1891502,Female,Badminton,Mixed Doubles,KOR
+1212,2024-08-02,Bronze Medal,1541614,Male,Badminton,Mixed Doubles,JPN
+1213,2024-08-02,Bronze Medal,1541619,Female,Badminton,Mixed Doubles,JPN
+1214,2024-08-02,Gold Medal,1901551,Male,Diving,Men's Synchronised 3m Springboard,CHN
+1215,2024-08-02,Gold Medal,1901549,Male,Diving,Men's Synchronised 3m Springboard,CHN
+1216,2024-08-02,Silver Medal,1536197,Male,Diving,Men's Synchronised 3m Springboard,MEX
+1217,2024-08-02,Silver Medal,1535349,Male,Diving,Men's Synchronised 3m Springboard,MEX
+1218,2024-08-02,Bronze Medal,1900840,Male,Diving,Men's Synchronised 3m Springboard,GBR
+1219,2024-08-02,Bronze Medal,1900848,Male,Diving,Men's Synchronised 3m Springboard,GBR
+1220,2024-08-02,Gold Medal,1970891,Male,Equestrian,Jumping Team,GBR
+1221,2024-08-02,Gold Medal,1970896,Male,Equestrian,Jumping Team,GBR
+1222,2024-08-02,Gold Medal,1979168,Male,Equestrian,Jumping Team,GBR
+1223,2024-08-02,Gold Medal,1970925,Male,Equestrian,Jumping Team,GBR
+1224,2024-08-02,Silver Medal,1951875,Male,Equestrian,Jumping Team,USA
+1225,2024-08-02,Silver Medal,1951819,Male,Equestrian,Jumping Team,USA
+1226,2024-08-02,Silver Medal,1951840,Female,Equestrian,Jumping Team,USA
+1227,2024-08-02,Silver Medal,1951802,Male,Equestrian,Jumping Team,USA
+1228,2024-08-02,Bronze Medal,1899865,Male,Equestrian,Jumping Team,FRA
+1229,2024-08-02,Bronze Medal,1899843,Male,Equestrian,Jumping Team,FRA
+1230,2024-08-02,Bronze Medal,1899845,Male,Equestrian,Jumping Team,FRA
+1231,2024-08-02,Bronze Medal,1899856,Male,Equestrian,Jumping Team,FRA
+1232,2024-08-02,Gold Medal,1946450,Male,Fencing,Men's Épée Team,HUN
+1233,2024-08-02,Gold Medal,1946370,Male,Fencing,Men's Épée Team,HUN
+1234,2024-08-02,Gold Medal,1946278,Male,Fencing,Men's Épée Team,HUN
+1235,2024-08-02,Gold Medal,1946379,Male,Fencing,Men's Épée Team,HUN
+1236,2024-08-02,Silver Medal,1896548,Male,Fencing,Men's Épée Team,JPN
+1237,2024-08-02,Silver Medal,1896554,Male,Fencing,Men's Épée Team,JPN
+1238,2024-08-02,Silver Medal,1896549,Male,Fencing,Men's Épée Team,JPN
+1239,2024-08-02,Silver Medal,1896538,Male,Fencing,Men's Épée Team,JPN
+1240,2024-08-02,Bronze Medal,1914523,Male,Fencing,Men's Épée Team,CZE
+1241,2024-08-02,Bronze Medal,1914535,Male,Fencing,Men's Épée Team,CZE
+1242,2024-08-02,Bronze Medal,1914540,Male,Fencing,Men's Épée Team,CZE
+1243,2024-08-02,Bronze Medal,1914531,Male,Fencing,Men's Épée Team,CZE
+1244,2024-08-02,Gold Medal,1543322,Male,Rowing,Lightweight Men's Double Sculls,IRL
+1245,2024-08-02,Gold Medal,1572444,Male,Rowing,Lightweight Men's Double Sculls,IRL
+1246,2024-08-02,Silver Medal,1547870,Male,Rowing,Lightweight Men's Double Sculls,ITA
+1247,2024-08-02,Silver Medal,1547873,Male,Rowing,Lightweight Men's Double Sculls,ITA
+1248,2024-08-02,Bronze Medal,1977132,Male,Rowing,Lightweight Men's Double Sculls,GRE
+1249,2024-08-02,Bronze Medal,1977153,Male,Rowing,Lightweight Men's Double Sculls,GRE
+1250,2024-08-02,Gold Medal,1901048,Female,Rowing,Lightweight Women's Double Sculls,GBR
+1251,2024-08-02,Gold Medal,1901071,Female,Rowing,Lightweight Women's Double Sculls,GBR
+1252,2024-08-02,Silver Medal,1550661,Female,Rowing,Lightweight Women's Double Sculls,ROU
+1253,2024-08-02,Silver Medal,1550384,Female,Rowing,Lightweight Women's Double Sculls,ROU
+1254,2024-08-02,Bronze Medal,1977101,Female,Rowing,Lightweight Women's Double Sculls,GRE
+1255,2024-08-02,Bronze Medal,1977159,Female,Rowing,Lightweight Women's Double Sculls,GRE
+1256,2024-08-02,Gold Medal,1916685,Male,Rowing,Men's Pair,CRO
+1257,2024-08-02,Gold Medal,1921490,Male,Rowing,Men's Pair,CRO
+1258,2024-08-02,Silver Medal,1901101,Male,Rowing,Men's Pair,GBR
+1259,2024-08-02,Silver Medal,1901066,Male,Rowing,Men's Pair,GBR
+1260,2024-08-02,Bronze Medal,1977804,Male,Rowing,Men's Pair,SUI
+1261,2024-08-02,Bronze Medal,1976556,Male,Rowing,Men's Pair,SUI
+1262,2024-08-02,Gold Medal,1965559,Female,Rowing,Women's Pair,NED
+1263,2024-08-02,Gold Medal,1965556,Female,Rowing,Women's Pair,NED
+1264,2024-08-02,Silver Medal,1550789,Female,Rowing,Women's Pair,ROU
+1265,2024-08-02,Silver Medal,1550289,Female,Rowing,Women's Pair,ROU
+1266,2024-08-02,Bronze Medal,1945670,Female,Rowing,Women's Pair,AUS
+1267,2024-08-02,Bronze Medal,1945644,Female,Rowing,Women's Pair,AUS
+1268,2024-08-02,Gold Medal,1959270,Male,Sailing,Men's Skiff,ESP
+1269,2024-08-02,Gold Medal,1959294,Male,Sailing,Men's Skiff,ESP
+1270,2024-08-02,Silver Medal,1918833,Male,Sailing,Men's Skiff,NZL
+1271,2024-08-02,Silver Medal,1918834,Male,Sailing,Men's Skiff,NZL
+1272,2024-08-02,Bronze Medal,1950366,Male,Sailing,Men's Skiff,USA
+1273,2024-08-02,Bronze Medal,1950381,Male,Sailing,Men's Skiff,USA
+1274,2024-08-02,Gold Medal,1970495,Female,Sailing,Women's Skiff,NED
+1275,2024-08-02,Gold Medal,1970514,Female,Sailing,Women's Skiff,NED
+1276,2024-08-02,Silver Medal,1564653,Female,Sailing,Women's Skiff,SWE
+1277,2024-08-02,Silver Medal,1564657,Female,Sailing,Women's Skiff,SWE
+1278,2024-08-02,Bronze Medal,1559558,Female,Sailing,Women's Skiff,FRA
+1279,2024-08-02,Bronze Medal,1559559,Female,Sailing,Women's Skiff,FRA
+1280,2024-08-02,Gold Medal,1901342,Female,Tennis,Mixed Doubles,CZE
+1281,2024-08-02,Gold Medal,1901333,Male,Tennis,Mixed Doubles,CZE
+1282,2024-08-02,Silver Medal,1927719,Female,Tennis,Mixed Doubles,CHN
+1283,2024-08-02,Silver Medal,1927704,Male,Tennis,Mixed Doubles,CHN
+1284,2024-08-02,Bronze Medal,1972627,Female,Tennis,Mixed Doubles,CAN
+1285,2024-08-02,Bronze Medal,1972646,Male,Tennis,Mixed Doubles,CAN
+1286,2024-08-03,Gold Medal,1972116,Male,Athletics,4 x 400m Relay Mixed,NED
+1287,2024-08-03,Gold Medal,1972234,Male,Athletics,4 x 400m Relay Mixed,NED
+1288,2024-08-03,Gold Medal,1972078,Female,Athletics,4 x 400m Relay Mixed,NED
+1289,2024-08-03,Gold Medal,1972115,Female,Athletics,4 x 400m Relay Mixed,NED
+1290,2024-08-03,Gold Medal,1972240,Female,Athletics,4 x 400m Relay Mixed,NED
+1291,2024-08-03,Gold Medal,1972077,Male,Athletics,4 x 400m Relay Mixed,NED
+1292,2024-08-03,Silver Medal,1960590,Male,Athletics,4 x 400m Relay Mixed,USA
+1293,2024-08-03,Silver Medal,1960111,Male,Athletics,4 x 400m Relay Mixed,USA
+1294,2024-08-03,Silver Medal,4979564,Male,Athletics,4 x 400m Relay Mixed,USA
+1295,2024-08-03,Silver Medal,1960650,Female,Athletics,4 x 400m Relay Mixed,USA
+1296,2024-08-03,Silver Medal,1960179,Female,Athletics,4 x 400m Relay Mixed,USA
+1297,2024-08-03,Silver Medal,4979557,Female,Athletics,4 x 400m Relay Mixed,USA
+1298,2024-08-03,Bronze Medal,1924406,Male,Athletics,4 x 400m Relay Mixed,GBR
+1299,2024-08-03,Bronze Medal,1924426,Male,Athletics,4 x 400m Relay Mixed,GBR
+1300,2024-08-03,Bronze Medal,1956844,Male,Athletics,4 x 400m Relay Mixed,GBR
+1301,2024-08-03,Bronze Medal,1956853,Male,Athletics,4 x 400m Relay Mixed,GBR
+1302,2024-08-03,Bronze Medal,1924383,Female,Athletics,4 x 400m Relay Mixed,GBR
+1303,2024-08-03,Bronze Medal,1956846,Female,Athletics,4 x 400m Relay Mixed,GBR
+1304,2024-08-03,Bronze Medal,1924464,Female,Athletics,4 x 400m Relay Mixed,GBR
+1305,2024-08-03,Bronze Medal,1924506,Female,Athletics,4 x 400m Relay Mixed,GBR
+1306,2024-08-03,Bronze Medal,1924509,Female,Athletics,4 x 400m Relay Mixed,GBR
+1307,2024-08-03,Gold Medal,1913438,Female,Badminton,Women's Doubles,CHN
+1308,2024-08-03,Gold Medal,1913439,Female,Badminton,Women's Doubles,CHN
+1309,2024-08-03,Silver Medal,1913441,Female,Badminton,Women's Doubles,CHN
+1310,2024-08-03,Silver Medal,1913442,Female,Badminton,Women's Doubles,CHN
+1311,2024-08-03,Bronze Medal,1541630,Female,Badminton,Women's Doubles,JPN
+1312,2024-08-03,Bronze Medal,1541629,Female,Badminton,Women's Doubles,JPN
+1313,2024-08-03,Gold Medal,1914905,Female,Equestrian,Dressage Team,GER
+1314,2024-08-03,Gold Medal,1914936,Male,Equestrian,Dressage Team,GER
+1315,2024-08-03,Gold Medal,1914909,Female,Equestrian,Dressage Team,GER
+1316,2024-08-03,Gold Medal,1914907,Male,Equestrian,Dressage Team,GER
+1317,2024-08-03,Silver Medal,1892359,Male,Equestrian,Dressage Team,DEN
+1318,2024-08-03,Silver Medal,1892363,Female,Equestrian,Dressage Team,DEN
+1319,2024-08-03,Silver Medal,1892358,Female,Equestrian,Dressage Team,DEN
+1320,2024-08-03,Silver Medal,1892364,Female,Equestrian,Dressage Team,DEN
+1321,2024-08-03,Bronze Medal,1970905,Female,Equestrian,Dressage Team,GBR
+1322,2024-08-03,Bronze Medal,1970910,Male,Equestrian,Dressage Team,GBR
+1323,2024-08-03,Bronze Medal,1970921,Female,Equestrian,Dressage Team,GBR
+1324,2024-08-03,Bronze Medal,1970907,Male,Equestrian,Dressage Team,GBR
+1325,2024-08-03,Gold Medal,1897644,Female,Fencing,Women's Sabre Team,UKR
+1326,2024-08-03,Gold Medal,1897638,Female,Fencing,Women's Sabre Team,UKR
+1327,2024-08-03,Gold Medal,1897637,Female,Fencing,Women's Sabre Team,UKR
+1328,2024-08-03,Gold Medal,1897633,Female,Fencing,Women's Sabre Team,UKR
+1329,2024-08-03,Silver Medal,1927158,Female,Fencing,Women's Sabre Team,KOR
+1330,2024-08-03,Silver Medal,1927123,Female,Fencing,Women's Sabre Team,KOR
+1331,2024-08-03,Silver Medal,1927113,Female,Fencing,Women's Sabre Team,KOR
+1332,2024-08-03,Silver Medal,1927122,Female,Fencing,Women's Sabre Team,KOR
+1333,2024-08-03,Bronze Medal,1896542,Female,Fencing,Women's Sabre Team,JPN
+1334,2024-08-03,Bronze Medal,1896519,Female,Fencing,Women's Sabre Team,JPN
+1335,2024-08-03,Bronze Medal,1896541,Female,Fencing,Women's Sabre Team,JPN
+1336,2024-08-03,Bronze Medal,1896522,Female,Fencing,Women's Sabre Team,JPN
+1337,2024-08-03,Gold Medal,1891280,Female,Judo,Mixed Team,FRA
+1338,2024-08-03,Gold Medal,1891283,Female,Judo,Mixed Team,FRA
+1339,2024-08-03,Gold Medal,1891286,Female,Judo,Mixed Team,FRA
+1340,2024-08-03,Gold Medal,1891289,Female,Judo,Mixed Team,FRA
+1341,2024-08-03,Gold Medal,1891292,Female,Judo,Mixed Team,FRA
+1342,2024-08-03,Gold Medal,1891300,Female,Judo,Mixed Team,FRA
+1343,2024-08-03,Gold Medal,1891297,Female,Judo,Mixed Team,FRA
+1344,2024-08-03,Gold Medal,1891311,Male,Judo,Mixed Team,FRA
+1345,2024-08-03,Gold Medal,1891307,Male,Judo,Mixed Team,FRA
+1346,2024-08-03,Gold Medal,1891304,Male,Judo,Mixed Team,FRA
+1347,2024-08-03,Gold Medal,1891314,Male,Judo,Mixed Team,FRA
+1348,2024-08-03,Gold Medal,1891318,Male,Judo,Mixed Team,FRA
+1349,2024-08-03,Gold Medal,1891320,Male,Judo,Mixed Team,FRA
+1350,2024-08-03,Gold Medal,1891323,Male,Judo,Mixed Team,FRA
+1351,2024-08-03,Silver Medal,1896760,Female,Judo,Mixed Team,JPN
+1352,2024-08-03,Silver Medal,1896733,Female,Judo,Mixed Team,JPN
+1353,2024-08-03,Silver Medal,1896735,Female,Judo,Mixed Team,JPN
+1354,2024-08-03,Silver Medal,1896744,Female,Judo,Mixed Team,JPN
+1355,2024-08-03,Silver Medal,1896767,Female,Judo,Mixed Team,JPN
+1356,2024-08-03,Silver Medal,1896762,Female,Judo,Mixed Team,JPN
+1357,2024-08-03,Silver Medal,1896743,Female,Judo,Mixed Team,JPN
+1358,2024-08-03,Silver Medal,1896763,Male,Judo,Mixed Team,JPN
+1359,2024-08-03,Silver Medal,1896740,Male,Judo,Mixed Team,JPN
+1360,2024-08-03,Silver Medal,1896752,Male,Judo,Mixed Team,JPN
+1361,2024-08-03,Silver Medal,1896750,Male,Judo,Mixed Team,JPN
+1362,2024-08-03,Silver Medal,1896765,Male,Judo,Mixed Team,JPN
+1363,2024-08-03,Silver Medal,1896748,Male,Judo,Mixed Team,JPN
+1364,2024-08-03,Silver Medal,1896764,Male,Judo,Mixed Team,JPN
+1365,2024-08-03,Bronze Medal,1953817,Female,Judo,Mixed Team,BRA
+1366,2024-08-03,Bronze Medal,1953835,Female,Judo,Mixed Team,BRA
+1367,2024-08-03,Bronze Medal,1953812,Female,Judo,Mixed Team,BRA
+1368,2024-08-03,Bronze Medal,1953777,Female,Judo,Mixed Team,BRA
+1369,2024-08-03,Bronze Medal,1953781,Male,Judo,Mixed Team,BRA
+1370,2024-08-03,Bronze Medal,1953840,Male,Judo,Mixed Team,BRA
+1371,2024-08-03,Bronze Medal,1953832,Male,Judo,Mixed Team,BRA
+1372,2024-08-03,Bronze Medal,1953799,Male,Judo,Mixed Team,BRA
+1373,2024-08-03,Bronze Medal,1953816,Male,Judo,Mixed Team,BRA
+1374,2024-08-03,Bronze Medal,1953836,Male,Judo,Mixed Team,BRA
+1375,2024-08-03,Bronze Medal,1928067,Female,Judo,Mixed Team,KOR
+1376,2024-08-03,Bronze Medal,1940097,Female,Judo,Mixed Team,KOR
+1377,2024-08-03,Bronze Medal,1940098,Female,Judo,Mixed Team,KOR
+1378,2024-08-03,Bronze Medal,1928071,Female,Judo,Mixed Team,KOR
+1379,2024-08-03,Bronze Medal,1928070,Female,Judo,Mixed Team,KOR
+1380,2024-08-03,Bronze Medal,1928082,Female,Judo,Mixed Team,KOR
+1381,2024-08-03,Bronze Medal,1928064,Male,Judo,Mixed Team,KOR
+1382,2024-08-03,Bronze Medal,1928074,Male,Judo,Mixed Team,KOR
+1383,2024-08-03,Bronze Medal,1928066,Male,Judo,Mixed Team,KOR
+1384,2024-08-03,Bronze Medal,1928079,Male,Judo,Mixed Team,KOR
+1385,2024-08-03,Bronze Medal,1928072,Male,Judo,Mixed Team,KOR
+1386,2024-08-03,Gold Medal,1901045,Male,Rowing,Men's Eight,GBR
+1387,2024-08-03,Gold Medal,1901068,Male,Rowing,Men's Eight,GBR
+1388,2024-08-03,Gold Medal,1901036,Male,Rowing,Men's Eight,GBR
+1389,2024-08-03,Gold Medal,1901051,Male,Rowing,Men's Eight,GBR
+1390,2024-08-03,Gold Medal,1901062,Male,Rowing,Men's Eight,GBR
+1391,2024-08-03,Gold Medal,1901056,Male,Rowing,Men's Eight,GBR
+1392,2024-08-03,Gold Medal,1901089,Male,Rowing,Men's Eight,GBR
+1393,2024-08-03,Gold Medal,1901064,Male,Rowing,Men's Eight,GBR
+1394,2024-08-03,Gold Medal,1901041,Male,Rowing,Men's Eight,GBR
+1395,2024-08-03,Silver Medal,1965596,Male,Rowing,Men's Eight,NED
+1396,2024-08-03,Silver Medal,1965587,Male,Rowing,Men's Eight,NED
+1397,2024-08-03,Silver Medal,1965601,Male,Rowing,Men's Eight,NED
+1398,2024-08-03,Silver Medal,1965592,Male,Rowing,Men's Eight,NED
+1399,2024-08-03,Silver Medal,1965583,Male,Rowing,Men's Eight,NED
+1400,2024-08-03,Silver Medal,1965548,Male,Rowing,Men's Eight,NED
+1401,2024-08-03,Silver Medal,1965597,Male,Rowing,Men's Eight,NED
+1402,2024-08-03,Silver Medal,1965581,Male,Rowing,Men's Eight,NED
+1403,2024-08-03,Silver Medal,1965562,Female,Rowing,Men's Eight,NED
+1404,2024-08-03,Bronze Medal,1944696,Male,Rowing,Men's Eight,USA
+1405,2024-08-03,Bronze Medal,1944757,Male,Rowing,Men's Eight,USA
+1406,2024-08-03,Bronze Medal,1944764,Male,Rowing,Men's Eight,USA
+1407,2024-08-03,Bronze Medal,1944660,Male,Rowing,Men's Eight,USA
+1408,2024-08-03,Bronze Medal,1944642,Male,Rowing,Men's Eight,USA
+1409,2024-08-03,Bronze Medal,1944646,Male,Rowing,Men's Eight,USA
+1410,2024-08-03,Bronze Medal,1944625,Male,Rowing,Men's Eight,USA
+1411,2024-08-03,Bronze Medal,1944747,Male,Rowing,Men's Eight,USA
+1412,2024-08-03,Bronze Medal,1944731,Male,Rowing,Men's Eight,USA
+1413,2024-08-03,Gold Medal,1550630,Female,Rowing,Women's Eight,ROU
+1414,2024-08-03,Gold Medal,1550289,Female,Rowing,Women's Eight,ROU
+1415,2024-08-03,Gold Medal,1550303,Female,Rowing,Women's Eight,ROU
+1416,2024-08-03,Gold Medal,1550437,Female,Rowing,Women's Eight,ROU
+1417,2024-08-03,Gold Medal,1550285,Female,Rowing,Women's Eight,ROU
+1418,2024-08-03,Gold Medal,1550294,Female,Rowing,Women's Eight,ROU
+1419,2024-08-03,Gold Medal,1550789,Female,Rowing,Women's Eight,ROU
+1420,2024-08-03,Gold Medal,1550560,Female,Rowing,Women's Eight,ROU
+1421,2024-08-03,Gold Medal,1550542,Female,Rowing,Women's Eight,ROU
+1422,2024-08-03,Silver Medal,1967522,Female,Rowing,Women's Eight,CAN
+1423,2024-08-03,Silver Medal,4031142,Female,Rowing,Women's Eight,CAN
+1424,2024-08-03,Silver Medal,1967515,Female,Rowing,Women's Eight,CAN
+1425,2024-08-03,Silver Medal,1967511,Female,Rowing,Women's Eight,CAN
+1426,2024-08-03,Silver Medal,1967530,Female,Rowing,Women's Eight,CAN
+1427,2024-08-03,Silver Medal,1967517,Female,Rowing,Women's Eight,CAN
+1428,2024-08-03,Silver Medal,1967528,Female,Rowing,Women's Eight,CAN
+1429,2024-08-03,Silver Medal,1967508,Female,Rowing,Women's Eight,CAN
+1430,2024-08-03,Silver Medal,1967514,Female,Rowing,Women's Eight,CAN
+1431,2024-08-03,Bronze Medal,1901079,Female,Rowing,Women's Eight,GBR
+1432,2024-08-03,Bronze Medal,1901080,Female,Rowing,Women's Eight,GBR
+1433,2024-08-03,Bronze Medal,1901059,Female,Rowing,Women's Eight,GBR
+1434,2024-08-03,Bronze Medal,1901065,Female,Rowing,Women's Eight,GBR
+1435,2024-08-03,Bronze Medal,1901077,Female,Rowing,Women's Eight,GBR
+1436,2024-08-03,Bronze Medal,1901094,Female,Rowing,Women's Eight,GBR
+1437,2024-08-03,Bronze Medal,1901096,Female,Rowing,Women's Eight,GBR
+1438,2024-08-03,Bronze Medal,1901044,Female,Rowing,Women's Eight,GBR
+1439,2024-08-03,Bronze Medal,1901063,Male,Rowing,Women's Eight,GBR
+1440,2024-08-03,Gold Medal,1935984,Female,Swimming,Mixed 4 x 100m Medley Relay,USA
+1441,2024-08-03,Gold Medal,1935992,Male,Swimming,Mixed 4 x 100m Medley Relay,USA
+1442,2024-08-03,Gold Medal,1935896,Male,Swimming,Mixed 4 x 100m Medley Relay,USA
+1443,2024-08-03,Gold Medal,1935860,Female,Swimming,Mixed 4 x 100m Medley Relay,USA
+1444,2024-08-03,Gold Medal,1935901,Male,Swimming,Mixed 4 x 100m Medley Relay,USA
+1445,2024-08-03,Gold Medal,1935923,Female,Swimming,Mixed 4 x 100m Medley Relay,USA
+1446,2024-08-03,Gold Medal,1935957,Male,Swimming,Mixed 4 x 100m Medley Relay,USA
+1447,2024-08-03,Gold Medal,1935998,Female,Swimming,Mixed 4 x 100m Medley Relay,USA
+1448,2024-08-03,Silver Medal,1945132,Male,Swimming,Mixed 4 x 100m Medley Relay,CHN
+1449,2024-08-03,Silver Medal,1945200,Female,Swimming,Mixed 4 x 100m Medley Relay,CHN
+1450,2024-08-03,Silver Medal,1945125,Female,Swimming,Mixed 4 x 100m Medley Relay,CHN
+1451,2024-08-03,Silver Medal,1945148,Male,Swimming,Mixed 4 x 100m Medley Relay,CHN
+1452,2024-08-03,Silver Medal,1945128,Male,Swimming,Mixed 4 x 100m Medley Relay,CHN
+1453,2024-08-03,Silver Medal,1945159,Female,Swimming,Mixed 4 x 100m Medley Relay,CHN
+1454,2024-08-03,Bronze Medal,1946183,Female,Swimming,Mixed 4 x 100m Medley Relay,AUS
+1455,2024-08-03,Bronze Medal,1946185,Male,Swimming,Mixed 4 x 100m Medley Relay,AUS
+1456,2024-08-03,Bronze Medal,1946177,Female,Swimming,Mixed 4 x 100m Medley Relay,AUS
+1457,2024-08-03,Bronze Medal,1946200,Male,Swimming,Mixed 4 x 100m Medley Relay,AUS
+1458,2024-08-03,Bronze Medal,1946198,Female,Swimming,Mixed 4 x 100m Medley Relay,AUS
+1459,2024-08-03,Bronze Medal,1946218,Female,Swimming,Mixed 4 x 100m Medley Relay,AUS
+1460,2024-08-03,Bronze Medal,1946209,Male,Swimming,Mixed 4 x 100m Medley Relay,AUS
+1461,2024-08-03,Bronze Medal,1946195,Male,Swimming,Mixed 4 x 100m Medley Relay,AUS
+1462,2024-08-03,Gold Medal,1967767,Male,Tennis,Men's Doubles,AUS
+1463,2024-08-03,Gold Medal,1967762,Male,Tennis,Men's Doubles,AUS
+1464,2024-08-03,Silver Medal,1930790,Male,Tennis,Men's Doubles,USA
+1465,2024-08-03,Silver Medal,1930804,Male,Tennis,Men's Doubles,USA
+1466,2024-08-03,Bronze Medal,1930782,Male,Tennis,Men's Doubles,USA
+1467,2024-08-03,Bronze Medal,1930801,Male,Tennis,Men's Doubles,USA
+1468,2024-08-04,Gold Medal,1570107,Male,Badminton,Men's Doubles,TPE
+1469,2024-08-04,Gold Medal,1570105,Male,Badminton,Men's Doubles,TPE
+1470,2024-08-04,Silver Medal,1913424,Male,Badminton,Men's Doubles,CHN
+1471,2024-08-04,Silver Medal,1913429,Male,Badminton,Men's Doubles,CHN
+1472,2024-08-04,Bronze Medal,1566564,Male,Badminton,Men's Doubles,MAS
+1473,2024-08-04,Bronze Medal,1569961,Male,Badminton,Men's Doubles,MAS
+1474,2024-08-04,Gold Medal,1896550,Male,Fencing,Men's Foil Team,JPN
+1475,2024-08-04,Gold Medal,1896532,Male,Fencing,Men's Foil Team,JPN
+1476,2024-08-04,Gold Medal,1896553,Male,Fencing,Men's Foil Team,JPN
+1477,2024-08-04,Gold Medal,1896551,Male,Fencing,Men's Foil Team,JPN
+1478,2024-08-04,Silver Medal,1924291,Male,Fencing,Men's Foil Team,ITA
+1479,2024-08-04,Silver Medal,1924289,Male,Fencing,Men's Foil Team,ITA
+1480,2024-08-04,Silver Medal,1924287,Male,Fencing,Men's Foil Team,ITA
+1481,2024-08-04,Silver Medal,1924290,Male,Fencing,Men's Foil Team,ITA
+1482,2024-08-04,Bronze Medal,1916213,Male,Fencing,Men's Foil Team,FRA
+1483,2024-08-04,Bronze Medal,1916215,Male,Fencing,Men's Foil Team,FRA
+1484,2024-08-04,Bronze Medal,1916216,Male,Fencing,Men's Foil Team,FRA
+1485,2024-08-04,Bronze Medal,1916217,Male,Fencing,Men's Foil Team,FRA
+1486,2024-08-04,Gold Medal,1945132,Male,Swimming,Men's 4 x 100m Medley Relay,CHN
+1487,2024-08-04,Gold Medal,1945128,Male,Swimming,Men's 4 x 100m Medley Relay,CHN
+1488,2024-08-04,Gold Medal,1945149,Male,Swimming,Men's 4 x 100m Medley Relay,CHN
+1489,2024-08-04,Gold Medal,1945148,Male,Swimming,Men's 4 x 100m Medley Relay,CHN
+1490,2024-08-04,Gold Medal,1945127,Male,Swimming,Men's 4 x 100m Medley Relay,CHN
+1491,2024-08-04,Silver Medal,1935871,Male,Swimming,Men's 4 x 100m Medley Relay,USA
+1492,2024-08-04,Silver Medal,1935992,Male,Swimming,Men's 4 x 100m Medley Relay,USA
+1493,2024-08-04,Silver Medal,1935915,Male,Swimming,Men's 4 x 100m Medley Relay,USA
+1494,2024-08-04,Silver Medal,1935869,Male,Swimming,Men's 4 x 100m Medley Relay,USA
+1495,2024-08-04,Silver Medal,1935896,Male,Swimming,Men's 4 x 100m Medley Relay,USA
+1496,2024-08-04,Silver Medal,1935901,Male,Swimming,Men's 4 x 100m Medley Relay,USA
+1497,2024-08-04,Silver Medal,1935957,Male,Swimming,Men's 4 x 100m Medley Relay,USA
+1498,2024-08-04,Bronze Medal,1909299,Male,Swimming,Men's 4 x 100m Medley Relay,FRA
+1499,2024-08-04,Bronze Medal,1909294,Male,Swimming,Men's 4 x 100m Medley Relay,FRA
+1500,2024-08-04,Bronze Medal,1909307,Male,Swimming,Men's 4 x 100m Medley Relay,FRA
+1501,2024-08-04,Bronze Medal,1909278,Male,Swimming,Men's 4 x 100m Medley Relay,FRA
+1502,2024-08-04,Bronze Medal,1909284,Male,Swimming,Men's 4 x 100m Medley Relay,FRA
+1503,2024-08-04,Bronze Medal,1909292,Male,Swimming,Men's 4 x 100m Medley Relay,FRA
+1504,2024-08-04,Gold Medal,1935873,Female,Swimming,Women's 4 x 100m Medley Relay,USA
+1505,2024-08-04,Gold Medal,1935999,Female,Swimming,Women's 4 x 100m Medley Relay,USA
+1506,2024-08-04,Gold Medal,1935979,Female,Swimming,Women's 4 x 100m Medley Relay,USA
+1507,2024-08-04,Gold Medal,1935895,Female,Swimming,Women's 4 x 100m Medley Relay,USA
+1508,2024-08-04,Gold Medal,1935923,Female,Swimming,Women's 4 x 100m Medley Relay,USA
+1509,2024-08-04,Gold Medal,1935932,Female,Swimming,Women's 4 x 100m Medley Relay,USA
+1510,2024-08-04,Gold Medal,1935984,Female,Swimming,Women's 4 x 100m Medley Relay,USA
+1511,2024-08-04,Gold Medal,1935998,Female,Swimming,Women's 4 x 100m Medley Relay,USA
+1512,2024-08-04,Silver Medal,1946183,Female,Swimming,Women's 4 x 100m Medley Relay,AUS
+1513,2024-08-04,Silver Medal,1946174,Female,Swimming,Women's 4 x 100m Medley Relay,AUS
+1514,2024-08-04,Silver Medal,1946146,Female,Swimming,Women's 4 x 100m Medley Relay,AUS
+1515,2024-08-04,Silver Medal,1946212,Female,Swimming,Women's 4 x 100m Medley Relay,AUS
+1516,2024-08-04,Silver Medal,1946177,Female,Swimming,Women's 4 x 100m Medley Relay,AUS
+1517,2024-08-04,Silver Medal,1946198,Female,Swimming,Women's 4 x 100m Medley Relay,AUS
+1518,2024-08-04,Silver Medal,1946218,Female,Swimming,Women's 4 x 100m Medley Relay,AUS
+1519,2024-08-04,Silver Medal,1946190,Female,Swimming,Women's 4 x 100m Medley Relay,AUS
+1520,2024-08-04,Bronze Medal,1945157,Female,Swimming,Women's 4 x 100m Medley Relay,CHN
+1521,2024-08-04,Bronze Medal,1945200,Female,Swimming,Women's 4 x 100m Medley Relay,CHN
+1522,2024-08-04,Bronze Medal,1945164,Female,Swimming,Women's 4 x 100m Medley Relay,CHN
+1523,2024-08-04,Bronze Medal,1945206,Female,Swimming,Women's 4 x 100m Medley Relay,CHN
+1524,2024-08-04,Bronze Medal,1945202,Female,Swimming,Women's 4 x 100m Medley Relay,CHN
+1525,2024-08-04,Bronze Medal,1945159,Female,Swimming,Women's 4 x 100m Medley Relay,CHN
+1526,2024-08-04,Bronze Medal,1945125,Female,Swimming,Women's 4 x 100m Medley Relay,CHN
+1527,2024-08-04,Gold Medal,1562409,Female,Tennis,Women's Doubles,ITA
+1528,2024-08-04,Gold Medal,1910330,Female,Tennis,Women's Doubles,ITA
+1529,2024-08-04,Silver Medal,1979734,Female,Tennis,Women's Doubles,AIN
+1530,2024-08-04,Silver Medal,1979732,Female,Tennis,Women's Doubles,AIN
+1531,2024-08-04,Bronze Medal,1563687,Female,Tennis,Women's Doubles,ESP
+1532,2024-08-04,Bronze Medal,1563681,Female,Tennis,Women's Doubles,ESP
+1533,2024-08-05,Gold Medal,1970800,Male,3x3 Basketball,Men,NED
+1534,2024-08-05,Gold Medal,1970792,Male,3x3 Basketball,Men,NED
+1535,2024-08-05,Gold Medal,1970796,Male,3x3 Basketball,Men,NED
+1536,2024-08-05,Gold Medal,1970797,Male,3x3 Basketball,Men,NED
+1537,2024-08-05,Silver Medal,1568595,Male,3x3 Basketball,Men,FRA
+1538,2024-08-05,Silver Medal,1568603,Male,3x3 Basketball,Men,FRA
+1539,2024-08-05,Silver Medal,1568606,Male,3x3 Basketball,Men,FRA
+1540,2024-08-05,Silver Medal,1568608,Male,3x3 Basketball,Men,FRA
+1541,2024-08-05,Bronze Medal,1943480,Male,3x3 Basketball,Men,LTU
+1542,2024-08-05,Bronze Medal,1943486,Male,3x3 Basketball,Men,LTU
+1543,2024-08-05,Bronze Medal,1943471,Male,3x3 Basketball,Men,LTU
+1544,2024-08-05,Bronze Medal,1943515,Male,3x3 Basketball,Men,LTU
+1545,2024-08-05,Gold Medal,1898807,Female,3x3 Basketball,Women,GER
+1546,2024-08-05,Gold Medal,1898816,Female,3x3 Basketball,Women,GER
+1547,2024-08-05,Gold Medal,1898835,Female,3x3 Basketball,Women,GER
+1548,2024-08-05,Gold Medal,1898870,Female,3x3 Basketball,Women,GER
+1549,2024-08-05,Silver Medal,1958461,Female,3x3 Basketball,Women,ESP
+1550,2024-08-05,Silver Medal,1958573,Female,3x3 Basketball,Women,ESP
+1551,2024-08-05,Silver Medal,1958504,Female,3x3 Basketball,Women,ESP
+1552,2024-08-05,Silver Medal,1958475,Female,3x3 Basketball,Women,ESP
+1553,2024-08-05,Bronze Medal,1954736,Female,3x3 Basketball,Women,USA
+1554,2024-08-05,Bronze Medal,1954768,Female,3x3 Basketball,Women,USA
+1555,2024-08-05,Bronze Medal,1954785,Female,3x3 Basketball,Women,USA
+1556,2024-08-05,Bronze Medal,1954738,Female,3x3 Basketball,Women,USA
+1557,2024-08-05,Gold Medal,1957082,Female,Cycling Track,Women's Team Sprint,GBR
+1558,2024-08-05,Gold Medal,1912522,Female,Cycling Track,Women's Team Sprint,GBR
+1559,2024-08-05,Gold Medal,1912514,Female,Cycling Track,Women's Team Sprint,GBR
+1560,2024-08-05,Gold Medal,1912564,Female,Cycling Track,Women's Team Sprint,GBR
+1561,2024-08-05,Silver Medal,1945040,Female,Cycling Track,Women's Team Sprint,NZL
+1562,2024-08-05,Silver Medal,1945068,Female,Cycling Track,Women's Team Sprint,NZL
+1563,2024-08-05,Silver Medal,1945035,Female,Cycling Track,Women's Team Sprint,NZL
+1564,2024-08-05,Silver Medal,1945038,Female,Cycling Track,Women's Team Sprint,NZL
+1565,2024-08-05,Bronze Medal,1889702,Female,Cycling Track,Women's Team Sprint,GER
+1566,2024-08-05,Bronze Medal,1889704,Female,Cycling Track,Women's Team Sprint,GER
+1567,2024-08-05,Bronze Medal,1889703,Female,Cycling Track,Women's Team Sprint,GER
+1568,2024-08-05,Bronze Medal,1889705,Female,Cycling Track,Women's Team Sprint,GER
+1569,2024-08-05,Gold Medal,1915325,Female,Shooting,Skeet Mixed Team,ITA
+1570,2024-08-05,Gold Medal,1915333,Male,Shooting,Skeet Mixed Team,ITA
+1571,2024-08-05,Silver Medal,1944397,Female,Shooting,Skeet Mixed Team,USA
+1572,2024-08-05,Silver Medal,1944354,Male,Shooting,Skeet Mixed Team,USA
+1573,2024-08-05,Bronze Medal,1913978,Female,Shooting,Skeet Mixed Team,CHN
+1574,2024-08-05,Bronze Medal,1961747,Male,Shooting,Skeet Mixed Team,CHN
+1575,2024-08-05,Gold Medal,1558780,Male,Triathlon,Mixed Relay,GER
+1576,2024-08-05,Gold Medal,1558784,Female,Triathlon,Mixed Relay,GER
+1577,2024-08-05,Gold Medal,1558775,Male,Triathlon,Mixed Relay,GER
+1578,2024-08-05,Gold Medal,1558773,Female,Triathlon,Mixed Relay,GER
+1579,2024-08-05,Silver Medal,1930750,Male,Triathlon,Mixed Relay,USA
+1580,2024-08-05,Silver Medal,1930752,Female,Triathlon,Mixed Relay,USA
+1581,2024-08-05,Silver Medal,1930747,Male,Triathlon,Mixed Relay,USA
+1582,2024-08-05,Silver Medal,1930739,Female,Triathlon,Mixed Relay,USA
+1583,2024-08-05,Bronze Medal,1904251,Male,Triathlon,Mixed Relay,GBR
+1584,2024-08-05,Bronze Medal,1904248,Female,Triathlon,Mixed Relay,GBR
+1585,2024-08-05,Bronze Medal,1904232,Male,Triathlon,Mixed Relay,GBR
+1586,2024-08-05,Bronze Medal,1904244,Female,Triathlon,Mixed Relay,GBR
+1587,2024-08-06,Gold Medal,1969218,Male,Cycling Track,Men's Team Sprint,NED
+1588,2024-08-06,Gold Medal,1969182,Male,Cycling Track,Men's Team Sprint,NED
+1589,2024-08-06,Gold Medal,1969203,Male,Cycling Track,Men's Team Sprint,NED
+1590,2024-08-06,Gold Medal,1969204,Male,Cycling Track,Men's Team Sprint,NED
+1591,2024-08-06,Silver Medal,1912515,Male,Cycling Track,Men's Team Sprint,GBR
+1592,2024-08-06,Silver Medal,1912568,Male,Cycling Track,Men's Team Sprint,GBR
+1593,2024-08-06,Silver Medal,1912536,Male,Cycling Track,Men's Team Sprint,GBR
+1594,2024-08-06,Silver Medal,1912567,Male,Cycling Track,Men's Team Sprint,GBR
+1595,2024-08-06,Bronze Medal,1940262,Male,Cycling Track,Men's Team Sprint,AUS
+1596,2024-08-06,Bronze Medal,1940263,Male,Cycling Track,Men's Team Sprint,AUS
+1597,2024-08-06,Bronze Medal,1940260,Male,Cycling Track,Men's Team Sprint,AUS
+1598,2024-08-06,Bronze Medal,1940267,Male,Cycling Track,Men's Team Sprint,AUS
+1599,2024-08-07,Gold Medal,1908847,Female, Artistic Swimming,Team,CHN
+1600,2024-08-07,Gold Medal,1908846,Female, Artistic Swimming,Team,CHN
+1601,2024-08-07,Gold Medal,1908853,Female, Artistic Swimming,Team,CHN
+1602,2024-08-07,Gold Medal,1908850,Female, Artistic Swimming,Team,CHN
+1603,2024-08-07,Gold Medal,1908852,Female, Artistic Swimming,Team,CHN
+1604,2024-08-07,Gold Medal,1908855,Female, Artistic Swimming,Team,CHN
+1605,2024-08-07,Gold Medal,1908854,Female, Artistic Swimming,Team,CHN
+1606,2024-08-07,Gold Medal,1908851,Female, Artistic Swimming,Team,CHN
+1607,2024-08-07,Gold Medal,1908848,Female, Artistic Swimming,Team,CHN
+1608,2024-08-07,Silver Medal,1943038,Female, Artistic Swimming,Team,USA
+1609,2024-08-07,Silver Medal,1943040,Female, Artistic Swimming,Team,USA
+1610,2024-08-07,Silver Medal,1943042,Female, Artistic Swimming,Team,USA
+1611,2024-08-07,Silver Medal,1943043,Female, Artistic Swimming,Team,USA
+1612,2024-08-07,Silver Medal,1943044,Female, Artistic Swimming,Team,USA
+1613,2024-08-07,Silver Medal,1943046,Female, Artistic Swimming,Team,USA
+1614,2024-08-07,Silver Medal,1943048,Female, Artistic Swimming,Team,USA
+1615,2024-08-07,Silver Medal,1943049,Female, Artistic Swimming,Team,USA
+1616,2024-08-07,Silver Medal,1943045,Female, Artistic Swimming,Team,USA
+1617,2024-08-07,Bronze Medal,1954818,Female, Artistic Swimming,Team,ESP
+1618,2024-08-07,Bronze Medal,1954815,Female, Artistic Swimming,Team,ESP
+1619,2024-08-07,Bronze Medal,1954814,Female, Artistic Swimming,Team,ESP
+1620,2024-08-07,Bronze Medal,1954819,Female, Artistic Swimming,Team,ESP
+1621,2024-08-07,Bronze Medal,1954816,Female, Artistic Swimming,Team,ESP
+1622,2024-08-07,Bronze Medal,1954813,Female, Artistic Swimming,Team,ESP
+1623,2024-08-07,Bronze Medal,1954811,Female, Artistic Swimming,Team,ESP
+1624,2024-08-07,Bronze Medal,1954809,Female, Artistic Swimming,Team,ESP
+1625,2024-08-07,Bronze Medal,1954817,Female, Artistic Swimming,Team,ESP
+1626,2024-08-07,Gold Medal,1904165,Male,Athletics,MarAthleticson Race Walk Relay Mixed,ESP
+1627,2024-08-07,Gold Medal,1905369,Female,Athletics,MarAthleticson Race Walk Relay Mixed,ESP
+1628,2024-08-07,Silver Medal,1929767,Male,Athletics,MarAthleticson Race Walk Relay Mixed,ECU
+1629,2024-08-07,Silver Medal,1930407,Female,Athletics,MarAthleticson Race Walk Relay Mixed,ECU
+1630,2024-08-07,Bronze Medal,1939848,Male,Athletics,MarAthleticson Race Walk Relay Mixed,AUS
+1631,2024-08-07,Bronze Medal,1939791,Female,Athletics,MarAthleticson Race Walk Relay Mixed,AUS
+1632,2024-08-07,Gold Medal,1940264,Male,Cycling Track,Men's Team Pursuit,AUS
+1633,2024-08-07,Gold Medal,1940258,Male,Cycling Track,Men's Team Pursuit,AUS
+1634,2024-08-07,Gold Medal,1940265,Male,Cycling Track,Men's Team Pursuit,AUS
+1635,2024-08-07,Gold Medal,1940253,Male,Cycling Track,Men's Team Pursuit,AUS
+1636,2024-08-07,Gold Medal,1940256,Male,Cycling Track,Men's Team Pursuit,AUS
+1637,2024-08-07,Silver Medal,1912571,Male,Cycling Track,Men's Team Pursuit,GBR
+1638,2024-08-07,Silver Medal,1912575,Male,Cycling Track,Men's Team Pursuit,GBR
+1639,2024-08-07,Silver Medal,1912510,Male,Cycling Track,Men's Team Pursuit,GBR
+1640,2024-08-07,Silver Medal,1912560,Male,Cycling Track,Men's Team Pursuit,GBR
+1641,2024-08-07,Silver Medal,1957081,Male,Cycling Track,Men's Team Pursuit,GBR
+1642,2024-08-07,Silver Medal,1912557,Male,Cycling Track,Men's Team Pursuit,GBR
+1643,2024-08-07,Bronze Medal,1923518,Male,Cycling Track,Men's Team Pursuit,ITA
+1644,2024-08-07,Bronze Medal,1923520,Male,Cycling Track,Men's Team Pursuit,ITA
+1645,2024-08-07,Bronze Medal,1923517,Male,Cycling Track,Men's Team Pursuit,ITA
+1646,2024-08-07,Bronze Medal,1923529,Male,Cycling Track,Men's Team Pursuit,ITA
+1647,2024-08-07,Bronze Medal,1923521,Male,Cycling Track,Men's Team Pursuit,ITA
+1648,2024-08-07,Gold Medal,1955077,Female,Cycling Track,Women's Team Pursuit,USA
+1649,2024-08-07,Gold Medal,1955080,Female,Cycling Track,Women's Team Pursuit,USA
+1650,2024-08-07,Gold Medal,1955081,Female,Cycling Track,Women's Team Pursuit,USA
+1651,2024-08-07,Gold Medal,1955106,Female,Cycling Track,Women's Team Pursuit,USA
+1652,2024-08-07,Gold Medal,1955108,Female,Cycling Track,Women's Team Pursuit,USA
+1653,2024-08-07,Gold Medal,1955079,Female,Cycling Track,Women's Team Pursuit,USA
+1654,2024-08-07,Silver Medal,1945056,Female,Cycling Track,Women's Team Pursuit,NZL
+1655,2024-08-07,Silver Medal,1945080,Female,Cycling Track,Women's Team Pursuit,NZL
+1656,2024-08-07,Silver Medal,1945081,Female,Cycling Track,Women's Team Pursuit,NZL
+1657,2024-08-07,Silver Medal,1945061,Female,Cycling Track,Women's Team Pursuit,NZL
+1658,2024-08-07,Silver Medal,1945066,Female,Cycling Track,Women's Team Pursuit,NZL
+1659,2024-08-07,Bronze Medal,1912519,Female,Cycling Track,Women's Team Pursuit,GBR
+1660,2024-08-07,Bronze Medal,1912507,Female,Cycling Track,Women's Team Pursuit,GBR
+1661,2024-08-07,Bronze Medal,1912532,Female,Cycling Track,Women's Team Pursuit,GBR
+1662,2024-08-07,Bronze Medal,1912538,Female,Cycling Track,Women's Team Pursuit,GBR
+1663,2024-08-07,Bronze Medal,1957083,Female,Cycling Track,Women's Team Pursuit,GBR
+1664,2024-08-07,Bronze Medal,1912508,Female,Cycling Track,Women's Team Pursuit,GBR
+1665,2024-08-08,Gold Medal,1927393,Male,Canoe Sprint,Men's Canoe Double 500m,CHN
+1666,2024-08-08,Gold Medal,1927392,Male,Canoe Sprint,Men's Canoe Double 500m,CHN
+1667,2024-08-08,Silver Medal,1548871,Male,Canoe Sprint,Men's Canoe Double 500m,ITA
+1668,2024-08-08,Silver Medal,1548868,Male,Canoe Sprint,Men's Canoe Double 500m,ITA
+1669,2024-08-08,Bronze Medal,1954023,Male,Canoe Sprint,Men's Canoe Double 500m,ESP
+1670,2024-08-08,Bronze Medal,1953996,Male,Canoe Sprint,Men's Canoe Double 500m,ESP
+1671,2024-08-08,Gold Medal,1913740,Male,Canoe Sprint,Men's Kayak Four 500m,GER
+1672,2024-08-08,Gold Medal,1913736,Male,Canoe Sprint,Men's Kayak Four 500m,GER
+1673,2024-08-08,Gold Medal,1913746,Male,Canoe Sprint,Men's Kayak Four 500m,GER
+1674,2024-08-08,Gold Medal,1913737,Male,Canoe Sprint,Men's Kayak Four 500m,GER
+1675,2024-08-08,Silver Medal,1940222,Male,Canoe Sprint,Men's Kayak Four 500m,AUS
+1676,2024-08-08,Silver Medal,1940221,Male,Canoe Sprint,Men's Kayak Four 500m,AUS
+1677,2024-08-08,Silver Medal,1940217,Male,Canoe Sprint,Men's Kayak Four 500m,AUS
+1678,2024-08-08,Silver Medal,1940220,Male,Canoe Sprint,Men's Kayak Four 500m,AUS
+1679,2024-08-08,Bronze Medal,1953992,Male,Canoe Sprint,Men's Kayak Four 500m,ESP
+1680,2024-08-08,Bronze Medal,1953983,Male,Canoe Sprint,Men's Kayak Four 500m,ESP
+1681,2024-08-08,Bronze Medal,1954051,Male,Canoe Sprint,Men's Kayak Four 500m,ESP
+1682,2024-08-08,Bronze Medal,1954008,Male,Canoe Sprint,Men's Kayak Four 500m,ESP
+1683,2024-08-08,Gold Medal,1945383,Female,Canoe Sprint,Women's Kayak Four 500m,NZL
+1684,2024-08-08,Gold Medal,1945378,Female,Canoe Sprint,Women's Kayak Four 500m,NZL
+1685,2024-08-08,Gold Medal,1945392,Female,Canoe Sprint,Women's Kayak Four 500m,NZL
+1686,2024-08-08,Gold Medal,1945375,Female,Canoe Sprint,Women's Kayak Four 500m,NZL
+1687,2024-08-08,Silver Medal,1913800,Female,Canoe Sprint,Women's Kayak Four 500m,GER
+1688,2024-08-08,Silver Medal,1913749,Female,Canoe Sprint,Women's Kayak Four 500m,GER
+1689,2024-08-08,Silver Medal,1913793,Female,Canoe Sprint,Women's Kayak Four 500m,GER
+1690,2024-08-08,Silver Medal,1913743,Female,Canoe Sprint,Women's Kayak Four 500m,GER
+1691,2024-08-08,Bronze Medal,1570556,Female,Canoe Sprint,Women's Kayak Four 500m,HUN
+1692,2024-08-08,Bronze Medal,1568745,Female,Canoe Sprint,Women's Kayak Four 500m,HUN
+1693,2024-08-08,Bronze Medal,1568350,Female,Canoe Sprint,Women's Kayak Four 500m,HUN
+1694,2024-08-08,Bronze Medal,1568750,Female,Canoe Sprint,Women's Kayak Four 500m,HUN
+1695,2024-08-08,Bronze Medal,1974002,Male,Football,Men,MAR
+1696,2024-08-08,Bronze Medal,1970338,Male,Football,Men,MAR
+1697,2024-08-08,Bronze Medal,1966721,Male,Football,Men,MAR
+1698,2024-08-08,Bronze Medal,1965671,Male,Football,Men,MAR
+1699,2024-08-08,Bronze Medal,1974721,Male,Football,Men,MAR
+1700,2024-08-08,Bronze Medal,1965956,Male,Football,Men,MAR
+1701,2024-08-08,Bronze Medal,1967241,Male,Football,Men,MAR
+1702,2024-08-08,Bronze Medal,1966630,Male,Football,Men,MAR
+1703,2024-08-08,Bronze Medal,1970731,Male,Football,Men,MAR
+1704,2024-08-08,Bronze Medal,1965995,Male,Football,Men,MAR
+1705,2024-08-08,Bronze Medal,1965809,Male,Football,Men,MAR
+1706,2024-08-08,Bronze Medal,1965515,Male,Football,Men,MAR
+1707,2024-08-08,Bronze Medal,1966539,Male,Football,Men,MAR
+1708,2024-08-08,Bronze Medal,1966919,Male,Football,Men,MAR
+1709,2024-08-08,Bronze Medal,1967172,Male,Football,Men,MAR
+1710,2024-08-08,Bronze Medal,1966639,Male,Football,Men,MAR
+1711,2024-08-08,Bronze Medal,1966642,Male,Football,Men,MAR
+1712,2024-08-08,Bronze Medal,1966624,Male,Football,Men,MAR
+1713,2024-08-08,Bronze Medal,1967053,Male,Football,Men,MAR
+1714,2024-08-08,Gold Medal,1971941,Male,Hockey,Men,NED
+1715,2024-08-08,Gold Medal,1971905,Male,Hockey,Men,NED
+1716,2024-08-08,Gold Medal,1971929,Male,Hockey,Men,NED
+1717,2024-08-08,Gold Medal,1971922,Male,Hockey,Men,NED
+1718,2024-08-08,Gold Medal,1971917,Male,Hockey,Men,NED
+1719,2024-08-08,Gold Medal,1971904,Male,Hockey,Men,NED
+1720,2024-08-08,Gold Medal,1971921,Male,Hockey,Men,NED
+1721,2024-08-08,Gold Medal,1971911,Male,Hockey,Men,NED
+1722,2024-08-08,Gold Medal,1971976,Male,Hockey,Men,NED
+1723,2024-08-08,Gold Medal,1971980,Male,Hockey,Men,NED
+1724,2024-08-08,Gold Medal,1971934,Male,Hockey,Men,NED
+1725,2024-08-08,Gold Medal,1971909,Male,Hockey,Men,NED
+1726,2024-08-08,Gold Medal,1971956,Male,Hockey,Men,NED
+1727,2024-08-08,Gold Medal,1971932,Male,Hockey,Men,NED
+1728,2024-08-08,Gold Medal,1971910,Male,Hockey,Men,NED
+1729,2024-08-08,Gold Medal,1971963,Male,Hockey,Men,NED
+1730,2024-08-08,Gold Medal,1971968,Male,Hockey,Men,NED
+1731,2024-08-08,Gold Medal,1971952,Male,Hockey,Men,NED
+1732,2024-08-08,Silver Medal,1561321,Male,Hockey,Men,GER
+1733,2024-08-08,Silver Medal,1561319,Male,Hockey,Men,GER
+1734,2024-08-08,Silver Medal,1561323,Male,Hockey,Men,GER
+1735,2024-08-08,Silver Medal,1561318,Male,Hockey,Men,GER
+1736,2024-08-08,Silver Medal,1561325,Male,Hockey,Men,GER
+1737,2024-08-08,Silver Medal,1561362,Male,Hockey,Men,GER
+1738,2024-08-08,Silver Medal,1561360,Male,Hockey,Men,GER
+1739,2024-08-08,Silver Medal,1561365,Male,Hockey,Men,GER
+1740,2024-08-08,Silver Medal,1561316,Male,Hockey,Men,GER
+1741,2024-08-08,Silver Medal,1561413,Male,Hockey,Men,GER
+1742,2024-08-08,Silver Medal,1561322,Male,Hockey,Men,GER
+1743,2024-08-08,Silver Medal,1561381,Male,Hockey,Men,GER
+1744,2024-08-08,Silver Medal,1561320,Male,Hockey,Men,GER
+1745,2024-08-08,Silver Medal,1561324,Male,Hockey,Men,GER
+1746,2024-08-08,Silver Medal,1561377,Male,Hockey,Men,GER
+1747,2024-08-08,Silver Medal,1561374,Male,Hockey,Men,GER
+1748,2024-08-08,Silver Medal,1561386,Male,Hockey,Men,GER
+1749,2024-08-08,Silver Medal,1561402,Male,Hockey,Men,GER
+1750,2024-08-08,Bronze Medal,1543019,Male,Hockey,Men,IND
+1751,2024-08-08,Bronze Medal,1543026,Male,Hockey,Men,IND
+1752,2024-08-08,Bronze Medal,1543059,Male,Hockey,Men,IND
+1753,2024-08-08,Bronze Medal,1543020,Male,Hockey,Men,IND
+1754,2024-08-08,Bronze Medal,1543033,Male,Hockey,Men,IND
+1755,2024-08-08,Bronze Medal,1543061,Male,Hockey,Men,IND
+1756,2024-08-08,Bronze Medal,1543022,Male,Hockey,Men,IND
+1757,2024-08-08,Bronze Medal,1543017,Male,Hockey,Men,IND
+1758,2024-08-08,Bronze Medal,1543028,Male,Hockey,Men,IND
+1759,2024-08-08,Bronze Medal,1543015,Male,Hockey,Men,IND
+1760,2024-08-08,Bronze Medal,1543064,Male,Hockey,Men,IND
+1761,2024-08-08,Bronze Medal,1543024,Male,Hockey,Men,IND
+1762,2024-08-08,Bronze Medal,1543029,Male,Hockey,Men,IND
+1763,2024-08-08,Bronze Medal,1543031,Male,Hockey,Men,IND
+1764,2024-08-08,Bronze Medal,1543021,Male,Hockey,Men,IND
+1765,2024-08-08,Bronze Medal,1543030,Male,Hockey,Men,IND
+1766,2024-08-08,Gold Medal,1566451,Female,Sailing,Mixed Dinghy,AUT
+1767,2024-08-08,Gold Medal,1566447,Male,Sailing,Mixed Dinghy,AUT
+1768,2024-08-08,Silver Medal,1941435,Male,Sailing,Mixed Dinghy,JPN
+1769,2024-08-08,Silver Medal,1941438,Female,Sailing,Mixed Dinghy,JPN
+1770,2024-08-08,Bronze Medal,1564652,Male,Sailing,Mixed Dinghy,SWE
+1771,2024-08-08,Bronze Medal,1564651,Female,Sailing,Mixed Dinghy,SWE
+1772,2024-08-08,Gold Medal,1899650,Male,Sailing,Mixed Multihull,ITA
+1773,2024-08-08,Gold Medal,1899647,Female,Sailing,Mixed Multihull,ITA
+1774,2024-08-08,Silver Medal,1538041,Male,Sailing,Mixed Multihull,ARG
+1775,2024-08-08,Silver Medal,1538028,Female,Sailing,Mixed Multihull,ARG
+1776,2024-08-08,Bronze Medal,1918835,Male,Sailing,Mixed Multihull,NZL
+1777,2024-08-08,Bronze Medal,1918832,Female,Sailing,Mixed Multihull,NZL
+1778,2024-08-09,Gold Medal,1974038,Male,Athletics,Men's 4 x 100m Relay,CAN
+1779,2024-08-09,Gold Medal,1974049,Male,Athletics,Men's 4 x 100m Relay,CAN
+1780,2024-08-09,Gold Medal,1974065,Male,Athletics,Men's 4 x 100m Relay,CAN
+1781,2024-08-09,Gold Medal,1974072,Male,Athletics,Men's 4 x 100m Relay,CAN
+1782,2024-08-09,Gold Medal,1974096,Male,Athletics,Men's 4 x 100m Relay,CAN
+1783,2024-08-09,Gold Medal,1974289,Male,Athletics,Men's 4 x 100m Relay,CAN
+1784,2024-08-09,Silver Medal,1981059,Male,Athletics,Men's 4 x 100m Relay,RSA
+1785,2024-08-09,Silver Medal,4343340,Male,Athletics,Men's 4 x 100m Relay,RSA
+1786,2024-08-09,Silver Medal,1981060,Male,Athletics,Men's 4 x 100m Relay,RSA
+1787,2024-08-09,Silver Medal,1981055,Male,Athletics,Men's 4 x 100m Relay,RSA
+1788,2024-08-09,Silver Medal,4339445,Male,Athletics,Men's 4 x 100m Relay,RSA
+1789,2024-08-09,Bronze Medal,1924439,Male,Athletics,Men's 4 x 100m Relay,GBR
+1790,2024-08-09,Bronze Medal,3557190,Male,Athletics,Men's 4 x 100m Relay,GBR
+1791,2024-08-09,Bronze Medal,1924431,Male,Athletics,Men's 4 x 100m Relay,GBR
+1792,2024-08-09,Bronze Medal,1924442,Male,Athletics,Men's 4 x 100m Relay,GBR
+1793,2024-08-09,Bronze Medal,1924457,Male,Athletics,Men's 4 x 100m Relay,GBR
+1794,2024-08-09,Gold Medal,1960709,Female,Athletics,Women's 4 x 100m Relay,USA
+1795,2024-08-09,Gold Medal,1960115,Female,Athletics,Women's 4 x 100m Relay,USA
+1796,2024-08-09,Gold Medal,1961011,Female,Athletics,Women's 4 x 100m Relay,USA
+1797,2024-08-09,Gold Medal,1960181,Female,Athletics,Women's 4 x 100m Relay,USA
+1798,2024-08-09,Gold Medal,1965942,Female,Athletics,Women's 4 x 100m Relay,USA
+1799,2024-08-09,Gold Medal,1965868,Female,Athletics,Women's 4 x 100m Relay,USA
+1800,2024-08-09,Silver Medal,1924384,Female,Athletics,Women's 4 x 100m Relay,GBR
+1801,2024-08-09,Silver Medal,1956843,Female,Athletics,Women's 4 x 100m Relay,GBR
+1802,2024-08-09,Silver Medal,1924432,Female,Athletics,Women's 4 x 100m Relay,GBR
+1803,2024-08-09,Silver Medal,1924446,Female,Athletics,Women's 4 x 100m Relay,GBR
+1804,2024-08-09,Silver Medal,1924460,Female,Athletics,Women's 4 x 100m Relay,GBR
+1805,2024-08-09,Silver Medal,1924507,Female,Athletics,Women's 4 x 100m Relay,GBR
+1806,2024-08-09,Bronze Medal,1920096,Female,Athletics,Women's 4 x 100m Relay,GER
+1807,2024-08-09,Bronze Medal,1920119,Female,Athletics,Women's 4 x 100m Relay,GER
+1808,2024-08-09,Bronze Medal,1920142,Female,Athletics,Women's 4 x 100m Relay,GER
+1809,2024-08-09,Bronze Medal,1920164,Female,Athletics,Women's 4 x 100m Relay,GER
+1810,2024-08-09,Bronze Medal,1920169,Female,Athletics,Women's 4 x 100m Relay,GER
+1811,2024-08-09,Gold Medal,1964058,Female,Beach Volleyball,Women,BRA
+1812,2024-08-09,Gold Medal,1964088,Female,Beach Volleyball,Women,BRA
+1813,2024-08-09,Silver Medal,1967340,Female,Beach Volleyball,Women,CAN
+1814,2024-08-09,Silver Medal,1967346,Female,Beach Volleyball,Women,CAN
+1815,2024-08-09,Bronze Medal,1976570,Female,Beach Volleyball,Women,SUI
+1816,2024-08-09,Bronze Medal,1976465,Female,Beach Volleyball,Women,SUI
+1817,2024-08-09,Gold Medal,1913746,Male,Canoe Sprint,Men's Kayak Double 500m,GER
+1818,2024-08-09,Gold Medal,1913736,Male,Canoe Sprint,Men's Kayak Double 500m,GER
+1819,2024-08-09,Silver Medal,1570441,Male,Canoe Sprint,Men's Kayak Double 500m,HUN
+1820,2024-08-09,Silver Medal,1570845,Male,Canoe Sprint,Men's Kayak Double 500m,HUN
+1821,2024-08-09,Bronze Medal,1940218,Male,Canoe Sprint,Men's Kayak Double 500m,AUS
+1822,2024-08-09,Bronze Medal,1940223,Male,Canoe Sprint,Men's Kayak Double 500m,AUS
+1823,2024-08-09,Gold Medal,1927382,Female,Canoe Sprint,Women's Canoe Double 500m,CHN
+1824,2024-08-09,Gold Medal,1927383,Female,Canoe Sprint,Women's Canoe Double 500m,CHN
+1825,2024-08-09,Silver Medal,1897153,Female,Canoe Sprint,Women's Canoe Double 500m,UKR
+1826,2024-08-09,Silver Medal,1897155,Female,Canoe Sprint,Women's Canoe Double 500m,UKR
+1827,2024-08-09,Bronze Medal,1964583,Female,Canoe Sprint,Women's Canoe Double 500m,CAN
+1828,2024-08-09,Bronze Medal,1964547,Female,Canoe Sprint,Women's Canoe Double 500m,CAN
+1829,2024-08-09,Gold Medal,1945383,Female,Canoe Sprint,Women's Kayak Double 500m,NZL
+1830,2024-08-09,Gold Medal,1945378,Female,Canoe Sprint,Women's Kayak Double 500m,NZL
+1831,2024-08-09,Silver Medal,1568350,Female,Canoe Sprint,Women's Kayak Double 500m,HUN
+1832,2024-08-09,Silver Medal,1568750,Female,Canoe Sprint,Women's Kayak Double 500m,HUN
+1833,2024-08-09,Bronze Medal,1913800,Female,Canoe Sprint,Women's Kayak Double 500m,GER
+1834,2024-08-09,Bronze Medal,1913749,Female,Canoe Sprint,Women's Kayak Double 500m,GER
+1835,2024-08-09,Bronze Medal,1570556,Female,Canoe Sprint,Women's Kayak Double 500m,HUN
+1836,2024-08-09,Bronze Medal,1568745,Female,Canoe Sprint,Women's Kayak Double 500m,HUN
+1837,2024-08-09,Gold Medal,1923042,Female,Cycling Track,Women's Madison,ITA
+1838,2024-08-09,Gold Medal,1923048,Female,Cycling Track,Women's Madison,ITA
+1839,2024-08-09,Silver Medal,1912519,Female,Cycling Track,Women's Madison,GBR
+1840,2024-08-09,Silver Medal,1912507,Female,Cycling Track,Women's Madison,GBR
+1841,2024-08-09,Bronze Medal,1969170,Female,Cycling Track,Women's Madison,NED
+1842,2024-08-09,Bronze Medal,1969173,Female,Cycling Track,Women's Madison,NED
+1843,2024-08-09,Gold Medal,1942296,Male,Football,Men,ESP
+1844,2024-08-09,Gold Medal,1942269,Male,Football,Men,ESP
+1845,2024-08-09,Gold Medal,1942241,Male,Football,Men,ESP
+1846,2024-08-09,Gold Medal,1942076,Male,Football,Men,ESP
+1847,2024-08-09,Gold Medal,1942056,Male,Football,Men,ESP
+1848,2024-08-09,Gold Medal,1942037,Male,Football,Men,ESP
+1849,2024-08-09,Gold Medal,1942222,Male,Football,Men,ESP
+1850,2024-08-09,Gold Medal,1942301,Male,Football,Men,ESP
+1851,2024-08-09,Gold Medal,1942280,Male,Football,Men,ESP
+1852,2024-08-09,Gold Medal,1942033,Male,Football,Men,ESP
+1853,2024-08-09,Gold Medal,1942221,Male,Football,Men,ESP
+1854,2024-08-09,Gold Medal,1942259,Male,Football,Men,ESP
+1855,2024-08-09,Gold Medal,1942077,Male,Football,Men,ESP
+1856,2024-08-09,Gold Medal,1942257,Male,Football,Men,ESP
+1857,2024-08-09,Gold Medal,1942099,Male,Football,Men,ESP
+1858,2024-08-09,Gold Medal,1942039,Male,Football,Men,ESP
+1859,2024-08-09,Gold Medal,1942089,Male,Football,Men,ESP
+1860,2024-08-09,Gold Medal,1942256,Male,Football,Men,ESP
+1861,2024-08-09,Gold Medal,1942248,Male,Football,Men,ESP
+1862,2024-08-09,Gold Medal,1942289,Male,Football,Men,ESP
+1863,2024-08-09,Gold Medal,1942046,Male,Football,Men,ESP
+1864,2024-08-09,Gold Medal,1942104,Male,Football,Men,ESP
+1865,2024-08-09,Silver Medal,1900695,Male,Football,Men,FRA
+1866,2024-08-09,Silver Medal,1900683,Male,Football,Men,FRA
+1867,2024-08-09,Silver Medal,1900718,Male,Football,Men,FRA
+1868,2024-08-09,Silver Medal,4669223,Male,Football,Men,FRA
+1869,2024-08-09,Silver Medal,1900709,Male,Football,Men,FRA
+1870,2024-08-09,Silver Medal,1900672,Male,Football,Men,FRA
+1871,2024-08-09,Silver Medal,1900699,Male,Football,Men,FRA
+1872,2024-08-09,Silver Medal,1900626,Male,Football,Men,FRA
+1873,2024-08-09,Silver Medal,1900668,Male,Football,Men,FRA
+1874,2024-08-09,Silver Medal,1900674,Male,Football,Men,FRA
+1875,2024-08-09,Silver Medal,1900653,Male,Football,Men,FRA
+1876,2024-08-09,Silver Medal,1900694,Male,Football,Men,FRA
+1877,2024-08-09,Silver Medal,1900644,Male,Football,Men,FRA
+1878,2024-08-09,Silver Medal,3549727,Male,Football,Men,FRA
+1879,2024-08-09,Silver Medal,1900682,Male,Football,Men,FRA
+1880,2024-08-09,Silver Medal,1900702,Male,Football,Men,FRA
+1881,2024-08-09,Silver Medal,1900684,Male,Football,Men,FRA
+1882,2024-08-09,Silver Medal,1900641,Male,Football,Men,FRA
+1883,2024-08-09,Silver Medal,1900690,Male,Football,Men,FRA
+1884,2024-08-09,Silver Medal,1900651,Male,Football,Men,FRA
+1885,2024-08-09,Silver Medal,1900680,Male,Football,Men,FRA
+1886,2024-08-09,Bronze Medal,1880591,Female,Football,Women,GER
+1887,2024-08-09,Bronze Medal,1880576,Female,Football,Women,GER
+1888,2024-08-09,Bronze Medal,1880566,Female,Football,Women,GER
+1889,2024-08-09,Bronze Medal,1880606,Female,Football,Women,GER
+1890,2024-08-09,Bronze Medal,1880595,Female,Football,Women,GER
+1891,2024-08-09,Bronze Medal,1880574,Female,Football,Women,GER
+1892,2024-08-09,Bronze Medal,1880572,Female,Football,Women,GER
+1893,2024-08-09,Bronze Medal,1880581,Female,Football,Women,GER
+1894,2024-08-09,Bronze Medal,1880584,Female,Football,Women,GER
+1895,2024-08-09,Bronze Medal,1880573,Female,Football,Women,GER
+1896,2024-08-09,Bronze Medal,1880564,Female,Football,Women,GER
+1897,2024-08-09,Bronze Medal,1880602,Female,Football,Women,GER
+1898,2024-08-09,Bronze Medal,1880565,Female,Football,Women,GER
+1899,2024-08-09,Bronze Medal,1880609,Female,Football,Women,GER
+1900,2024-08-09,Bronze Medal,1880575,Female,Football,Women,GER
+1901,2024-08-09,Bronze Medal,1880592,Female,Football,Women,GER
+1902,2024-08-09,Bronze Medal,1880583,Female,Football,Women,GER
+1903,2024-08-09,Bronze Medal,1880610,Female,Football,Women,GER
+1904,2024-08-09,Bronze Medal,1880571,Female,Football,Women,GER
+1905,2024-08-09,Bronze Medal,1880578,Female,Football,Women,GER
+1906,2024-08-09,Gold Medal,1971974,Female,Hockey,Women,NED
+1907,2024-08-09,Gold Medal,1971927,Female,Hockey,Women,NED
+1908,2024-08-09,Gold Medal,1971955,Female,Hockey,Women,NED
+1909,2024-08-09,Gold Medal,1971960,Female,Hockey,Women,NED
+1910,2024-08-09,Gold Medal,1971978,Female,Hockey,Women,NED
+1911,2024-08-09,Gold Medal,1971940,Female,Hockey,Women,NED
+1912,2024-08-09,Gold Medal,1971948,Female,Hockey,Women,NED
+1913,2024-08-09,Gold Medal,1971903,Female,Hockey,Women,NED
+1914,2024-08-09,Gold Medal,1971975,Female,Hockey,Women,NED
+1915,2024-08-09,Gold Medal,1971945,Female,Hockey,Women,NED
+1916,2024-08-09,Gold Medal,1971950,Female,Hockey,Women,NED
+1917,2024-08-09,Gold Medal,1971919,Female,Hockey,Women,NED
+1918,2024-08-09,Gold Medal,1971942,Female,Hockey,Women,NED
+1919,2024-08-09,Gold Medal,1971965,Female,Hockey,Women,NED
+1920,2024-08-09,Gold Medal,1971973,Female,Hockey,Women,NED
+1921,2024-08-09,Gold Medal,1971958,Female,Hockey,Women,NED
+1922,2024-08-09,Gold Medal,1971923,Female,Hockey,Women,NED
+1923,2024-08-09,Silver Medal,1926915,Female,Hockey,Women,CHN
+1924,2024-08-09,Silver Medal,1926896,Female,Hockey,Women,CHN
+1925,2024-08-09,Silver Medal,1926914,Female,Hockey,Women,CHN
+1926,2024-08-09,Silver Medal,1926920,Female,Hockey,Women,CHN
+1927,2024-08-09,Silver Medal,1926893,Female,Hockey,Women,CHN
+1928,2024-08-09,Silver Medal,1926908,Female,Hockey,Women,CHN
+1929,2024-08-09,Silver Medal,1926901,Female,Hockey,Women,CHN
+1930,2024-08-09,Silver Medal,1926909,Female,Hockey,Women,CHN
+1931,2024-08-09,Silver Medal,1926894,Female,Hockey,Women,CHN
+1932,2024-08-09,Silver Medal,1926923,Female,Hockey,Women,CHN
+1933,2024-08-09,Silver Medal,1926898,Female,Hockey,Women,CHN
+1934,2024-08-09,Silver Medal,1926895,Female,Hockey,Women,CHN
+1935,2024-08-09,Silver Medal,1926926,Female,Hockey,Women,CHN
+1936,2024-08-09,Silver Medal,1926912,Female,Hockey,Women,CHN
+1937,2024-08-09,Silver Medal,1926922,Female,Hockey,Women,CHN
+1938,2024-08-09,Silver Medal,1926910,Female,Hockey,Women,CHN
+1939,2024-08-09,Silver Medal,1926916,Female,Hockey,Women,CHN
+1940,2024-08-09,Bronze Medal,1538304,Female,Hockey,Women,ARG
+1941,2024-08-09,Bronze Medal,1538274,Female,Hockey,Women,ARG
+1942,2024-08-09,Bronze Medal,1538294,Female,Hockey,Women,ARG
+1943,2024-08-09,Bronze Medal,1538253,Female,Hockey,Women,ARG
+1944,2024-08-09,Bronze Medal,1538244,Female,Hockey,Women,ARG
+1945,2024-08-09,Bronze Medal,1538276,Female,Hockey,Women,ARG
+1946,2024-08-09,Bronze Medal,1538266,Female,Hockey,Women,ARG
+1947,2024-08-09,Bronze Medal,1538295,Female,Hockey,Women,ARG
+1948,2024-08-09,Bronze Medal,1538299,Female,Hockey,Women,ARG
+1949,2024-08-09,Bronze Medal,1538261,Female,Hockey,Women,ARG
+1950,2024-08-09,Bronze Medal,1538305,Female,Hockey,Women,ARG
+1951,2024-08-09,Bronze Medal,1538262,Female,Hockey,Women,ARG
+1952,2024-08-09,Bronze Medal,1538263,Female,Hockey,Women,ARG
+1953,2024-08-09,Bronze Medal,1538260,Female,Hockey,Women,ARG
+1954,2024-08-09,Bronze Medal,1538277,Female,Hockey,Women,ARG
+1955,2024-08-09,Bronze Medal,1900397,Female,Hockey,Women,ARG
+1956,2024-08-09,Gold Medal,1902295,Male,Table Tennis,Men's Team,CHN
+1957,2024-08-09,Gold Medal,1902300,Male,Table Tennis,Men's Team,CHN
+1958,2024-08-09,Gold Medal,1902301,Male,Table Tennis,Men's Team,CHN
+1959,2024-08-09,Silver Medal,1563381,Male,Table Tennis,Men's Team,SWE
+1960,2024-08-09,Silver Medal,1563386,Male,Table Tennis,Men's Team,SWE
+1961,2024-08-09,Silver Medal,1563390,Male,Table Tennis,Men's Team,SWE
+1962,2024-08-09,Bronze Medal,1889178,Male,Table Tennis,Men's Team,FRA
+1963,2024-08-09,Bronze Medal,1889176,Male,Table Tennis,Men's Team,FRA
+1964,2024-08-09,Bronze Medal,1889177,Male,Table Tennis,Men's Team,FRA
+1965,2024-08-09,Bronze Medal,1917987,Male,Volleyball,Men,USA
+1966,2024-08-09,Bronze Medal,1917988,Male,Volleyball,Men,USA
+1967,2024-08-09,Bronze Medal,1917991,Male,Volleyball,Men,USA
+1968,2024-08-09,Bronze Medal,1917993,Male,Volleyball,Men,USA
+1969,2024-08-09,Bronze Medal,1918000,Male,Volleyball,Men,USA
+1970,2024-08-09,Bronze Medal,1918002,Male,Volleyball,Men,USA
+1971,2024-08-09,Bronze Medal,1918003,Male,Volleyball,Men,USA
+1972,2024-08-09,Bronze Medal,1917982,Male,Volleyball,Men,USA
+1973,2024-08-09,Bronze Medal,1918007,Male,Volleyball,Men,USA
+1974,2024-08-09,Bronze Medal,1918009,Male,Volleyball,Men,USA
+1975,2024-08-09,Bronze Medal,1918011,Male,Volleyball,Men,USA
+1976,2024-08-09,Bronze Medal,1918012,Male,Volleyball,Men,USA
+1977,2024-08-09,Bronze Medal,1917994,Male,Volleyball,Men,USA
+1978,2024-08-10,Gold Medal,1908852,Female, Artistic Swimming,Duet,CHN
+1979,2024-08-10,Gold Medal,1908853,Female, Artistic Swimming,Duet,CHN
+1980,2024-08-10,Silver Medal,1544151,Female, Artistic Swimming,Duet,GBR
+1981,2024-08-10,Silver Medal,1980935,Female, Artistic Swimming,Duet,GBR
+1982,2024-08-10,Bronze Medal,1972513,Female, Artistic Swimming,Duet,NED
+1983,2024-08-10,Bronze Medal,1972512,Female, Artistic Swimming,Duet,NED
+1984,2024-08-10,Gold Medal,1960604,Male,Athletics,Men's 4 x 400m Relay,USA
+1985,2024-08-10,Gold Medal,1960684,Male,Athletics,Men's 4 x 400m Relay,USA
+1986,2024-08-10,Gold Medal,1960590,Male,Athletics,Men's 4 x 400m Relay,USA
+1987,2024-08-10,Gold Medal,1960177,Male,Athletics,Men's 4 x 400m Relay,USA
+1988,2024-08-10,Gold Medal,1965202,Male,Athletics,Men's 4 x 400m Relay,USA
+1989,2024-08-10,Gold Medal,1965289,Male,Athletics,Men's 4 x 400m Relay,USA
+1990,2024-08-10,Gold Medal,1960111,Male,Athletics,Men's 4 x 400m Relay,USA
+1991,2024-08-10,Gold Medal,4979564,Male,Athletics,Men's 4 x 400m Relay,USA
+1992,2024-08-10,Silver Medal,4975921,Male,Athletics,Men's 4 x 400m Relay,BOT
+1993,2024-08-10,Silver Medal,1950939,Male,Athletics,Men's 4 x 400m Relay,BOT
+1994,2024-08-10,Silver Medal,1950897,Male,Athletics,Men's 4 x 400m Relay,BOT
+1995,2024-08-10,Silver Medal,1951506,Male,Athletics,Men's 4 x 400m Relay,BOT
+1996,2024-08-10,Silver Medal,1950918,Male,Athletics,Men's 4 x 400m Relay,BOT
+1997,2024-08-10,Silver Medal,1936983,Male,Athletics,Men's 4 x 400m Relay,BOT
+1998,2024-08-10,Bronze Medal,1924406,Male,Athletics,Men's 4 x 400m Relay,GBR
+1999,2024-08-10,Bronze Medal,1924409,Male,Athletics,Men's 4 x 400m Relay,GBR
+2000,2024-08-10,Bronze Medal,4663897,Male,Athletics,Men's 4 x 400m Relay,GBR
+2001,2024-08-10,Bronze Medal,1924426,Male,Athletics,Men's 4 x 400m Relay,GBR
+2002,2024-08-10,Bronze Medal,1924430,Male,Athletics,Men's 4 x 400m Relay,GBR
+2003,2024-08-10,Bronze Medal,1956853,Male,Athletics,Men's 4 x 400m Relay,GBR
+2004,2024-08-10,Bronze Medal,1924402,Male,Athletics,Men's 4 x 400m Relay,GBR
+2005,2024-08-10,Gold Medal,1960650,Female,Athletics,Women's 4 x 400m Relay,USA
+2006,2024-08-10,Gold Medal,4979555,Female,Athletics,Women's 4 x 400m Relay,USA
+2007,2024-08-10,Gold Medal,1960984,Female,Athletics,Women's 4 x 400m Relay,USA
+2008,2024-08-10,Gold Medal,1961016,Female,Athletics,Women's 4 x 400m Relay,USA
+2009,2024-08-10,Gold Medal,1960909,Female,Athletics,Women's 4 x 400m Relay,USA
+2010,2024-08-10,Gold Medal,1960179,Female,Athletics,Women's 4 x 400m Relay,USA
+2011,2024-08-10,Gold Medal,1965308,Female,Athletics,Women's 4 x 400m Relay,USA
+2012,2024-08-10,Gold Medal,1965868,Female,Athletics,Women's 4 x 400m Relay,USA
+2013,2024-08-10,Silver Medal,1972078,Female,Athletics,Women's 4 x 400m Relay,NED
+2014,2024-08-10,Silver Medal,1972288,Female,Athletics,Women's 4 x 400m Relay,NED
+2015,2024-08-10,Silver Medal,1972115,Female,Athletics,Women's 4 x 400m Relay,NED
+2016,2024-08-10,Silver Medal,1972240,Female,Athletics,Women's 4 x 400m Relay,NED
+2017,2024-08-10,Silver Medal,1972248,Female,Athletics,Women's 4 x 400m Relay,NED
+2018,2024-08-10,Silver Medal,4980004,Female,Athletics,Women's 4 x 400m Relay,NED
+2019,2024-08-10,Silver Medal,1972251,Female,Athletics,Women's 4 x 400m Relay,NED
+2020,2024-08-10,Bronze Medal,1924383,Female,Athletics,Women's 4 x 400m Relay,GBR
+2021,2024-08-10,Bronze Medal,1924437,Female,Athletics,Women's 4 x 400m Relay,GBR
+2022,2024-08-10,Bronze Medal,1956846,Female,Athletics,Women's 4 x 400m Relay,GBR
+2023,2024-08-10,Bronze Medal,1924464,Female,Athletics,Women's 4 x 400m Relay,GBR
+2024,2024-08-10,Bronze Medal,1924463,Female,Athletics,Women's 4 x 400m Relay,GBR
+2025,2024-08-10,Bronze Medal,1924470,Female,Athletics,Women's 4 x 400m Relay,GBR
+2026,2024-08-10,Bronze Medal,1924506,Female,Athletics,Women's 4 x 400m Relay,GBR
+2027,2024-08-10,Bronze Medal,1924509,Female,Athletics,Women's 4 x 400m Relay,GBR
+2028,2024-08-10,Gold Medal,1954698,Male,Basketball,Men,USA
+2029,2024-08-10,Gold Medal,1954701,Male,Basketball,Men,USA
+2030,2024-08-10,Gold Medal,1954714,Male,Basketball,Men,USA
+2031,2024-08-10,Gold Medal,1954700,Male,Basketball,Men,USA
+2032,2024-08-10,Gold Medal,1954724,Male,Basketball,Men,USA
+2033,2024-08-10,Gold Medal,1954705,Male,Basketball,Men,USA
+2034,2024-08-10,Gold Medal,1954684,Male,Basketball,Men,USA
+2035,2024-08-10,Gold Medal,1954683,Male,Basketball,Men,USA
+2036,2024-08-10,Gold Medal,1954709,Male,Basketball,Men,USA
+2037,2024-08-10,Gold Medal,1954688,Male,Basketball,Men,USA
+2038,2024-08-10,Gold Medal,1954699,Male,Basketball,Men,USA
+2039,2024-08-10,Gold Medal,1954687,Male,Basketball,Men,USA
+2040,2024-08-10,Silver Medal,1573636,Male,Basketball,Men,FRA
+2041,2024-08-10,Silver Medal,1573628,Male,Basketball,Men,FRA
+2042,2024-08-10,Silver Medal,1573627,Male,Basketball,Men,FRA
+2043,2024-08-10,Silver Medal,1573638,Male,Basketball,Men,FRA
+2044,2024-08-10,Silver Medal,1573640,Male,Basketball,Men,FRA
+2045,2024-08-10,Silver Medal,1573632,Male,Basketball,Men,FRA
+2046,2024-08-10,Silver Medal,1573630,Male,Basketball,Men,FRA
+2047,2024-08-10,Silver Medal,1573634,Male,Basketball,Men,FRA
+2048,2024-08-10,Silver Medal,1573633,Male,Basketball,Men,FRA
+2049,2024-08-10,Silver Medal,1573639,Male,Basketball,Men,FRA
+2050,2024-08-10,Silver Medal,1573660,Male,Basketball,Men,FRA
+2051,2024-08-10,Silver Medal,1573642,Male,Basketball,Men,FRA
+2052,2024-08-10,Bronze Medal,1948421,Male,Basketball,Men,SRB
+2053,2024-08-10,Bronze Medal,1948420,Male,Basketball,Men,SRB
+2054,2024-08-10,Bronze Medal,1948413,Male,Basketball,Men,SRB
+2055,2024-08-10,Bronze Medal,1948404,Male,Basketball,Men,SRB
+2056,2024-08-10,Bronze Medal,1948416,Male,Basketball,Men,SRB
+2057,2024-08-10,Bronze Medal,1948407,Male,Basketball,Men,SRB
+2058,2024-08-10,Bronze Medal,1948411,Male,Basketball,Men,SRB
+2059,2024-08-10,Bronze Medal,1948417,Male,Basketball,Men,SRB
+2060,2024-08-10,Bronze Medal,1948408,Male,Basketball,Men,SRB
+2061,2024-08-10,Bronze Medal,1948405,Male,Basketball,Men,SRB
+2062,2024-08-10,Bronze Medal,1948402,Male,Basketball,Men,SRB
+2063,2024-08-10,Bronze Medal,1948418,Male,Basketball,Men,SRB
+2064,2024-08-10,Gold Medal,1934586,Male,Beach Volleyball,Men,SWE
+2065,2024-08-10,Gold Medal,1934579,Male,Beach Volleyball,Men,SWE
+2066,2024-08-10,Silver Medal,1562864,Male,Beach Volleyball,Men,GER
+2067,2024-08-10,Silver Medal,1562868,Male,Beach Volleyball,Men,GER
+2068,2024-08-10,Bronze Medal,1878383,Male,Beach Volleyball,Men,NOR
+2069,2024-08-10,Bronze Medal,1878386,Male,Beach Volleyball,Men,NOR
+2070,2024-08-10,Gold Medal,1933816,Male,Cycling Track,Men's Madison,POR
+2071,2024-08-10,Gold Medal,1933821,Male,Cycling Track,Men's Madison,POR
+2072,2024-08-10,Silver Medal,1923518,Male,Cycling Track,Men's Madison,ITA
+2073,2024-08-10,Silver Medal,1923519,Male,Cycling Track,Men's Madison,ITA
+2074,2024-08-10,Bronze Medal,1879180,Male,Cycling Track,Men's Madison,DEN
+2075,2024-08-10,Bronze Medal,1879160,Male,Cycling Track,Men's Madison,DEN
+2076,2024-08-10,Gold Medal,1943575,Female,Football,Women,USA
+2077,2024-08-10,Gold Medal,1943553,Female,Football,Women,USA
+2078,2024-08-10,Gold Medal,1943542,Female,Football,Women,USA
+2079,2024-08-10,Gold Medal,1943555,Female,Football,Women,USA
+2080,2024-08-10,Gold Medal,1943580,Female,Football,Women,USA
+2081,2024-08-10,Gold Medal,1943566,Female,Football,Women,USA
+2082,2024-08-10,Gold Medal,1943588,Female,Football,Women,USA
+2083,2024-08-10,Gold Medal,1943596,Female,Football,Women,USA
+2084,2024-08-10,Gold Medal,1943591,Female,Football,Women,USA
+2085,2024-08-10,Gold Medal,1943558,Female,Football,Women,USA
+2086,2024-08-10,Gold Medal,1943586,Female,Football,Women,USA
+2087,2024-08-10,Gold Medal,1943550,Female,Football,Women,USA
+2088,2024-08-10,Gold Medal,1943576,Female,Football,Women,USA
+2089,2024-08-10,Gold Medal,1943587,Female,Football,Women,USA
+2090,2024-08-10,Gold Medal,1943585,Female,Football,Women,USA
+2091,2024-08-10,Gold Medal,1943567,Female,Football,Women,USA
+2092,2024-08-10,Gold Medal,1943547,Female,Football,Women,USA
+2093,2024-08-10,Gold Medal,1943574,Female,Football,Women,USA
+2094,2024-08-10,Gold Medal,4665325,Female,Football,Women,USA
+2095,2024-08-10,Gold Medal,1943569,Female,Football,Women,USA
+2096,2024-08-10,Silver Medal,1967608,Female,Football,Women,BRA
+2097,2024-08-10,Silver Medal,1967575,Female,Football,Women,BRA
+2098,2024-08-10,Silver Medal,1967629,Female,Football,Women,BRA
+2099,2024-08-10,Silver Medal,1967625,Female,Football,Women,BRA
+2100,2024-08-10,Silver Medal,1967616,Female,Football,Women,BRA
+2101,2024-08-10,Silver Medal,1967626,Female,Football,Women,BRA
+2102,2024-08-10,Silver Medal,1967602,Female,Football,Women,BRA
+2103,2024-08-10,Silver Medal,1967635,Female,Football,Women,BRA
+2104,2024-08-10,Silver Medal,1967574,Female,Football,Women,BRA
+2105,2024-08-10,Silver Medal,1967617,Female,Football,Women,BRA
+2106,2024-08-10,Silver Medal,1967599,Female,Football,Women,BRA
+2107,2024-08-10,Silver Medal,1967630,Female,Football,Women,BRA
+2108,2024-08-10,Silver Medal,1967636,Female,Football,Women,BRA
+2109,2024-08-10,Silver Medal,1967612,Female,Football,Women,BRA
+2110,2024-08-10,Silver Medal,1967628,Female,Football,Women,BRA
+2111,2024-08-10,Silver Medal,1967594,Female,Football,Women,BRA
+2112,2024-08-10,Silver Medal,1967565,Female,Football,Women,BRA
+2113,2024-08-10,Silver Medal,1967593,Female,Football,Women,BRA
+2114,2024-08-10,Silver Medal,1967623,Female,Football,Women,BRA
+2115,2024-08-10,Silver Medal,1967567,Female,Football,Women,BRA
+2116,2024-08-10,Silver Medal,1967606,Female,Football,Women,BRA
+2117,2024-08-10,Silver Medal,1967607,Female,Football,Women,BRA
+2118,2024-08-10,Gold Medal,1878514,Female,Handball,Women,NOR
+2119,2024-08-10,Gold Medal,1878518,Female,Handball,Women,NOR
+2120,2024-08-10,Gold Medal,1878496,Female,Handball,Women,NOR
+2121,2024-08-10,Gold Medal,1878486,Female,Handball,Women,NOR
+2122,2024-08-10,Gold Medal,1878515,Female,Handball,Women,NOR
+2123,2024-08-10,Gold Medal,1878492,Female,Handball,Women,NOR
+2124,2024-08-10,Gold Medal,1878516,Female,Handball,Women,NOR
+2125,2024-08-10,Gold Medal,1878511,Female,Handball,Women,NOR
+2126,2024-08-10,Gold Medal,1878493,Female,Handball,Women,NOR
+2127,2024-08-10,Gold Medal,1878509,Female,Handball,Women,NOR
+2128,2024-08-10,Gold Medal,1878501,Female,Handball,Women,NOR
+2129,2024-08-10,Gold Medal,1878487,Female,Handball,Women,NOR
+2130,2024-08-10,Gold Medal,1878500,Female,Handball,Women,NOR
+2131,2024-08-10,Gold Medal,1878495,Female,Handball,Women,NOR
+2132,2024-08-10,Gold Medal,1878490,Female,Handball,Women,NOR
+2133,2024-08-10,Silver Medal,1879834,Female,Handball,Women,FRA
+2134,2024-08-10,Silver Medal,1879845,Female,Handball,Women,FRA
+2135,2024-08-10,Silver Medal,1879853,Female,Handball,Women,FRA
+2136,2024-08-10,Silver Medal,1879854,Female,Handball,Women,FRA
+2137,2024-08-10,Silver Medal,1879842,Female,Handball,Women,FRA
+2138,2024-08-10,Silver Medal,1879856,Female,Handball,Women,FRA
+2139,2024-08-10,Silver Medal,1879826,Female,Handball,Women,FRA
+2140,2024-08-10,Silver Medal,1879830,Female,Handball,Women,FRA
+2141,2024-08-10,Silver Medal,1879839,Female,Handball,Women,FRA
+2142,2024-08-10,Silver Medal,1893824,Female,Handball,Women,FRA
+2143,2024-08-10,Silver Medal,1879831,Female,Handball,Women,FRA
+2144,2024-08-10,Silver Medal,1879846,Female,Handball,Women,FRA
+2145,2024-08-10,Silver Medal,1879847,Female,Handball,Women,FRA
+2146,2024-08-10,Silver Medal,1879836,Female,Handball,Women,FRA
+2147,2024-08-10,Silver Medal,1946320,Female,Handball,Women,FRA
+2148,2024-08-10,Silver Medal,1879835,Female,Handball,Women,FRA
+2149,2024-08-10,Silver Medal,1879851,Female,Handball,Women,FRA
+2150,2024-08-10,Bronze Medal,1895245,Female,Handball,Women,DEN
+2151,2024-08-10,Bronze Medal,1895210,Female,Handball,Women,DEN
+2152,2024-08-10,Bronze Medal,1895215,Female,Handball,Women,DEN
+2153,2024-08-10,Bronze Medal,1895159,Female,Handball,Women,DEN
+2154,2024-08-10,Bronze Medal,1895232,Female,Handball,Women,DEN
+2155,2024-08-10,Bronze Medal,1895250,Female,Handball,Women,DEN
+2156,2024-08-10,Bronze Medal,1895246,Female,Handball,Women,DEN
+2157,2024-08-10,Bronze Medal,1895168,Female,Handball,Women,DEN
+2158,2024-08-10,Bronze Medal,1895224,Female,Handball,Women,DEN
+2159,2024-08-10,Bronze Medal,1895214,Female,Handball,Women,DEN
+2160,2024-08-10,Bronze Medal,1895187,Female,Handball,Women,DEN
+2161,2024-08-10,Bronze Medal,1895213,Female,Handball,Women,DEN
+2162,2024-08-10,Bronze Medal,1895152,Female,Handball,Women,DEN
+2163,2024-08-10,Bronze Medal,1895226,Female,Handball,Women,DEN
+2164,2024-08-10,Bronze Medal,1895166,Female,Handball,Women,DEN
+2165,2024-08-10,Gold Medal,1902307,Female,Table Tennis,Women's Team,CHN
+2166,2024-08-10,Gold Medal,1902313,Female,Table Tennis,Women's Team,CHN
+2167,2024-08-10,Gold Medal,1902314,Female,Table Tennis,Women's Team,CHN
+2168,2024-08-10,Silver Medal,1931100,Female,Table Tennis,Women's Team,JPN
+2169,2024-08-10,Silver Medal,1931098,Female,Table Tennis,Women's Team,JPN
+2170,2024-08-10,Silver Medal,1931101,Female,Table Tennis,Women's Team,JPN
+2171,2024-08-10,Bronze Medal,1936435,Female,Table Tennis,Women's Team,KOR
+2172,2024-08-10,Bronze Medal,1936419,Female,Table Tennis,Women's Team,KOR
+2173,2024-08-10,Bronze Medal,1936425,Female,Table Tennis,Women's Team,KOR
+2174,2024-08-10,Gold Medal,1574049,Male,Volleyball,Men,FRA
+2175,2024-08-10,Gold Medal,1574045,Male,Volleyball,Men,FRA
+2176,2024-08-10,Gold Medal,1574055,Male,Volleyball,Men,FRA
+2177,2024-08-10,Gold Medal,1574057,Male,Volleyball,Men,FRA
+2178,2024-08-10,Gold Medal,1574048,Male,Volleyball,Men,FRA
+2179,2024-08-10,Gold Medal,1574061,Male,Volleyball,Men,FRA
+2180,2024-08-10,Gold Medal,1574041,Male,Volleyball,Men,FRA
+2181,2024-08-10,Gold Medal,1574067,Male,Volleyball,Men,FRA
+2182,2024-08-10,Gold Medal,1574046,Male,Volleyball,Men,FRA
+2183,2024-08-10,Gold Medal,1574058,Male,Volleyball,Men,FRA
+2184,2024-08-10,Gold Medal,1574060,Male,Volleyball,Men,FRA
+2185,2024-08-10,Gold Medal,1574065,Male,Volleyball,Men,FRA
+2186,2024-08-10,Gold Medal,1574043,Male,Volleyball,Men,FRA
+2187,2024-08-10,Silver Medal,1902882,Male,Volleyball,Men,POL
+2188,2024-08-10,Silver Medal,1902890,Male,Volleyball,Men,POL
+2189,2024-08-10,Silver Medal,1902892,Male,Volleyball,Men,POL
+2190,2024-08-10,Silver Medal,1902902,Male,Volleyball,Men,POL
+2191,2024-08-10,Silver Medal,1902893,Male,Volleyball,Men,POL
+2192,2024-08-10,Silver Medal,1902886,Male,Volleyball,Men,POL
+2193,2024-08-10,Silver Medal,1902901,Male,Volleyball,Men,POL
+2194,2024-08-10,Silver Medal,1902910,Male,Volleyball,Men,POL
+2195,2024-08-10,Silver Medal,1902881,Male,Volleyball,Men,POL
+2196,2024-08-10,Silver Medal,1902869,Male,Volleyball,Men,POL
+2197,2024-08-10,Silver Medal,1902875,Male,Volleyball,Men,POL
+2198,2024-08-10,Silver Medal,1902880,Male,Volleyball,Men,POL
+2199,2024-08-10,Silver Medal,1902870,Male,Volleyball,Men,POL
+2200,2024-08-10,Bronze Medal,1964076,Female,Volleyball,Women,BRA
+2201,2024-08-10,Bronze Medal,1964152,Female,Volleyball,Women,BRA
+2202,2024-08-10,Bronze Medal,1964140,Female,Volleyball,Women,BRA
+2203,2024-08-10,Bronze Medal,1964180,Female,Volleyball,Women,BRA
+2204,2024-08-10,Bronze Medal,1964167,Female,Volleyball,Women,BRA
+2205,2024-08-10,Bronze Medal,1964169,Female,Volleyball,Women,BRA
+2206,2024-08-10,Bronze Medal,1964094,Female,Volleyball,Women,BRA
+2207,2024-08-10,Bronze Medal,1964065,Female,Volleyball,Women,BRA
+2208,2024-08-10,Bronze Medal,1964063,Female,Volleyball,Women,BRA
+2209,2024-08-10,Bronze Medal,1964106,Female,Volleyball,Women,BRA
+2210,2024-08-10,Bronze Medal,1964183,Female,Volleyball,Women,BRA
+2211,2024-08-10,Bronze Medal,1964136,Female,Volleyball,Women,BRA
+2212,2024-08-10,Bronze Medal,1964151,Female,Volleyball,Women,BRA
+2213,2024-08-10,Gold Medal,1954878,Female,Water Polo,Women,ESP
+2214,2024-08-10,Gold Medal,1954897,Female,Water Polo,Women,ESP
+2215,2024-08-10,Gold Medal,1954877,Female,Water Polo,Women,ESP
+2216,2024-08-10,Gold Medal,1954893,Female,Water Polo,Women,ESP
+2217,2024-08-10,Gold Medal,1954895,Female,Water Polo,Women,ESP
+2218,2024-08-10,Gold Medal,1954875,Female,Water Polo,Women,ESP
+2219,2024-08-10,Gold Medal,1954900,Female,Water Polo,Women,ESP
+2220,2024-08-10,Gold Medal,1954894,Female,Water Polo,Women,ESP
+2221,2024-08-10,Gold Medal,1954880,Female,Water Polo,Women,ESP
+2222,2024-08-10,Gold Medal,1954874,Female,Water Polo,Women,ESP
+2223,2024-08-10,Gold Medal,1954881,Female,Water Polo,Women,ESP
+2224,2024-08-10,Gold Medal,1954886,Female,Water Polo,Women,ESP
+2225,2024-08-10,Gold Medal,1954903,Female,Water Polo,Women,ESP
+2226,2024-08-10,Silver Medal,1947514,Female,Water Polo,Women,AUS
+2227,2024-08-10,Silver Medal,1947523,Female,Water Polo,Women,AUS
+2228,2024-08-10,Silver Medal,1947513,Female,Water Polo,Women,AUS
+2229,2024-08-10,Silver Medal,1947506,Female,Water Polo,Women,AUS
+2230,2024-08-10,Silver Medal,1947540,Female,Water Polo,Women,AUS
+2231,2024-08-10,Silver Medal,1947497,Female,Water Polo,Women,AUS
+2232,2024-08-10,Silver Medal,1947508,Female,Water Polo,Women,AUS
+2233,2024-08-10,Silver Medal,1947541,Female,Water Polo,Women,AUS
+2234,2024-08-10,Silver Medal,1947546,Female,Water Polo,Women,AUS
+2235,2024-08-10,Silver Medal,1947498,Female,Water Polo,Women,AUS
+2236,2024-08-10,Silver Medal,1947528,Female,Water Polo,Women,AUS
+2237,2024-08-10,Silver Medal,1947512,Female,Water Polo,Women,AUS
+2238,2024-08-10,Silver Medal,1947515,Female,Water Polo,Women,AUS
+2239,2024-08-10,Bronze Medal,1968845,Female,Water Polo,Women,NED
+2240,2024-08-10,Bronze Medal,1968848,Female,Water Polo,Women,NED
+2241,2024-08-10,Bronze Medal,1968857,Female,Water Polo,Women,NED
+2242,2024-08-10,Bronze Medal,1968858,Female,Water Polo,Women,NED
+2243,2024-08-10,Bronze Medal,1968860,Female,Water Polo,Women,NED
+2244,2024-08-10,Bronze Medal,1968855,Female,Water Polo,Women,NED
+2245,2024-08-10,Bronze Medal,1968851,Female,Water Polo,Women,NED
+2246,2024-08-10,Bronze Medal,1968847,Female,Water Polo,Women,NED
+2247,2024-08-10,Bronze Medal,1968856,Female,Water Polo,Women,NED
+2248,2024-08-10,Bronze Medal,1968850,Female,Water Polo,Women,NED
+2249,2024-08-10,Bronze Medal,1968854,Female,Water Polo,Women,NED
+2250,2024-08-10,Bronze Medal,1968853,Female,Water Polo,Women,NED
+2251,2024-08-10,Bronze Medal,1968846,Female,Water Polo,Women,NED
+2252,2024-08-11,Gold Medal,1954742,Female,Basketball,Women,USA
+2253,2024-08-11,Gold Medal,1954748,Female,Basketball,Women,USA
+2254,2024-08-11,Gold Medal,1954739,Female,Basketball,Women,USA
+2255,2024-08-11,Gold Medal,1954730,Female,Basketball,Women,USA
+2256,2024-08-11,Gold Medal,1954734,Female,Basketball,Women,USA
+2257,2024-08-11,Gold Medal,1954757,Female,Basketball,Women,USA
+2258,2024-08-11,Gold Medal,1954752,Female,Basketball,Women,USA
+2259,2024-08-11,Gold Medal,1954729,Female,Basketball,Women,USA
+2260,2024-08-11,Gold Medal,1954753,Female,Basketball,Women,USA
+2261,2024-08-11,Gold Medal,1954758,Female,Basketball,Women,USA
+2262,2024-08-11,Gold Medal,1954754,Female,Basketball,Women,USA
+2263,2024-08-11,Gold Medal,1954735,Female,Basketball,Women,USA
+2264,2024-08-11,Silver Medal,1573445,Female,Basketball,Women,FRA
+2265,2024-08-11,Silver Medal,1573442,Female,Basketball,Women,FRA
+2266,2024-08-11,Silver Medal,1573452,Female,Basketball,Women,FRA
+2267,2024-08-11,Silver Medal,1573439,Female,Basketball,Women,FRA
+2268,2024-08-11,Silver Medal,1573454,Female,Basketball,Women,FRA
+2269,2024-08-11,Silver Medal,1573455,Female,Basketball,Women,FRA
+2270,2024-08-11,Silver Medal,1573451,Female,Basketball,Women,FRA
+2271,2024-08-11,Silver Medal,1573457,Female,Basketball,Women,FRA
+2272,2024-08-11,Silver Medal,1573440,Female,Basketball,Women,FRA
+2273,2024-08-11,Silver Medal,1573448,Female,Basketball,Women,FRA
+2274,2024-08-11,Silver Medal,1573449,Female,Basketball,Women,FRA
+2275,2024-08-11,Silver Medal,1573441,Female,Basketball,Women,FRA
+2276,2024-08-11,Bronze Medal,1939955,Female,Basketball,Women,AUS
+2277,2024-08-11,Bronze Medal,1939956,Female,Basketball,Women,AUS
+2278,2024-08-11,Bronze Medal,1939970,Female,Basketball,Women,AUS
+2279,2024-08-11,Bronze Medal,1939971,Female,Basketball,Women,AUS
+2280,2024-08-11,Bronze Medal,1939943,Female,Basketball,Women,AUS
+2281,2024-08-11,Bronze Medal,1939952,Female,Basketball,Women,AUS
+2282,2024-08-11,Bronze Medal,1939964,Female,Basketball,Women,AUS
+2283,2024-08-11,Bronze Medal,1939948,Female,Basketball,Women,AUS
+2284,2024-08-11,Bronze Medal,1939946,Female,Basketball,Women,AUS
+2285,2024-08-11,Bronze Medal,1939954,Female,Basketball,Women,AUS
+2286,2024-08-11,Bronze Medal,1939959,Female,Basketball,Women,AUS
+2287,2024-08-11,Bronze Medal,1939967,Female,Basketball,Women,AUS
+2288,2024-08-11,Gold Medal,1895223,Male,Handball,Men,DEN
+2289,2024-08-11,Gold Medal,1895248,Male,Handball,Men,DEN
+2290,2024-08-11,Gold Medal,1895241,Male,Handball,Men,DEN
+2291,2024-08-11,Gold Medal,1895238,Male,Handball,Men,DEN
+2292,2024-08-11,Gold Medal,1895239,Male,Handball,Men,DEN
+2293,2024-08-11,Gold Medal,1895202,Male,Handball,Men,DEN
+2294,2024-08-11,Gold Medal,1895227,Male,Handball,Men,DEN
+2295,2024-08-11,Gold Medal,1895228,Male,Handball,Men,DEN
+2296,2024-08-11,Gold Medal,1895237,Male,Handball,Men,DEN
+2297,2024-08-11,Gold Medal,1895172,Male,Handball,Men,DEN
+2298,2024-08-11,Gold Medal,1895235,Male,Handball,Men,DEN
+2299,2024-08-11,Gold Medal,1895161,Male,Handball,Men,DEN
+2300,2024-08-11,Gold Medal,1895178,Male,Handball,Men,DEN
+2301,2024-08-11,Gold Medal,1895234,Male,Handball,Men,DEN
+2302,2024-08-11,Gold Medal,1895236,Male,Handball,Men,DEN
+2303,2024-08-11,Gold Medal,1895180,Male,Handball,Men,DEN
+2304,2024-08-11,Silver Medal,1899256,Male,Handball,Men,GER
+2305,2024-08-11,Silver Medal,1899239,Male,Handball,Men,GER
+2306,2024-08-11,Silver Medal,1899226,Male,Handball,Men,GER
+2307,2024-08-11,Silver Medal,1899206,Male,Handball,Men,GER
+2308,2024-08-11,Silver Medal,1899237,Male,Handball,Men,GER
+2309,2024-08-11,Silver Medal,1899214,Male,Handball,Men,GER
+2310,2024-08-11,Silver Medal,1899227,Male,Handball,Men,GER
+2311,2024-08-11,Silver Medal,1899231,Male,Handball,Men,GER
+2312,2024-08-11,Silver Medal,1899185,Male,Handball,Men,GER
+2313,2024-08-11,Silver Medal,1899247,Male,Handball,Men,GER
+2314,2024-08-11,Silver Medal,1899193,Male,Handball,Men,GER
+2315,2024-08-11,Silver Medal,1899181,Male,Handball,Men,GER
+2316,2024-08-11,Silver Medal,1899252,Male,Handball,Men,GER
+2317,2024-08-11,Silver Medal,1899246,Male,Handball,Men,GER
+2318,2024-08-11,Silver Medal,3546884,Male,Handball,Men,GER
+2319,2024-08-11,Silver Medal,1899187,Male,Handball,Men,GER
+2320,2024-08-11,Bronze Medal,1948272,Male,Handball,Men,ESP
+2321,2024-08-11,Bronze Medal,1948260,Male,Handball,Men,ESP
+2322,2024-08-11,Bronze Medal,1948239,Male,Handball,Men,ESP
+2323,2024-08-11,Bronze Medal,1948238,Male,Handball,Men,ESP
+2324,2024-08-11,Bronze Medal,1948246,Male,Handball,Men,ESP
+2325,2024-08-11,Bronze Medal,1948251,Male,Handball,Men,ESP
+2326,2024-08-11,Bronze Medal,1948281,Male,Handball,Men,ESP
+2327,2024-08-11,Bronze Medal,1948233,Male,Handball,Men,ESP
+2328,2024-08-11,Bronze Medal,1948252,Male,Handball,Men,ESP
+2329,2024-08-11,Bronze Medal,1948288,Male,Handball,Men,ESP
+2330,2024-08-11,Bronze Medal,1948280,Male,Handball,Men,ESP
+2331,2024-08-11,Bronze Medal,1948240,Male,Handball,Men,ESP
+2332,2024-08-11,Bronze Medal,1948268,Male,Handball,Men,ESP
+2333,2024-08-11,Bronze Medal,1948244,Male,Handball,Men,ESP
+2334,2024-08-11,Bronze Medal,1948278,Male,Handball,Men,ESP
+2335,2024-08-11,Gold Medal,1921740,Female,Volleyball,Women,ITA
+2336,2024-08-11,Gold Medal,1921757,Female,Volleyball,Women,ITA
+2337,2024-08-11,Gold Medal,1921738,Female,Volleyball,Women,ITA
+2338,2024-08-11,Gold Medal,1921747,Female,Volleyball,Women,ITA
+2339,2024-08-11,Gold Medal,1921751,Female,Volleyball,Women,ITA
+2340,2024-08-11,Gold Medal,1921746,Female,Volleyball,Women,ITA
+2341,2024-08-11,Gold Medal,1921742,Female,Volleyball,Women,ITA
+2342,2024-08-11,Gold Medal,1921752,Female,Volleyball,Women,ITA
+2343,2024-08-11,Gold Medal,1921743,Female,Volleyball,Women,ITA
+2344,2024-08-11,Gold Medal,1969716,Female,Volleyball,Women,ITA
+2345,2024-08-11,Gold Medal,1921761,Female,Volleyball,Women,ITA
+2346,2024-08-11,Gold Medal,1921753,Female,Volleyball,Women,ITA
+2347,2024-08-11,Gold Medal,1921749,Female,Volleyball,Women,ITA
+2348,2024-08-11,Silver Medal,1917762,Female,Volleyball,Women,USA
+2349,2024-08-11,Silver Medal,1917759,Female,Volleyball,Women,USA
+2350,2024-08-11,Silver Medal,1917760,Female,Volleyball,Women,USA
+2351,2024-08-11,Silver Medal,1917765,Female,Volleyball,Women,USA
+2352,2024-08-11,Silver Medal,1917766,Female,Volleyball,Women,USA
+2353,2024-08-11,Silver Medal,1917769,Female,Volleyball,Women,USA
+2354,2024-08-11,Silver Medal,1917758,Female,Volleyball,Women,USA
+2355,2024-08-11,Silver Medal,1917738,Female,Volleyball,Women,USA
+2356,2024-08-11,Silver Medal,1917752,Female,Volleyball,Women,USA
+2357,2024-08-11,Silver Medal,1917741,Female,Volleyball,Women,USA
+2358,2024-08-11,Silver Medal,1917757,Female,Volleyball,Women,USA
+2359,2024-08-11,Silver Medal,1917756,Female,Volleyball,Women,USA
+2360,2024-08-11,Silver Medal,1917746,Female,Volleyball,Women,USA
+2361,2024-08-11,Gold Medal,1956434,Male,Water Polo,Men,SRB
+2362,2024-08-11,Gold Medal,1956444,Male,Water Polo,Men,SRB
+2363,2024-08-11,Gold Medal,1956459,Male,Water Polo,Men,SRB
+2364,2024-08-11,Gold Medal,1956456,Male,Water Polo,Men,SRB
+2365,2024-08-11,Gold Medal,1956426,Male,Water Polo,Men,SRB
+2366,2024-08-11,Gold Medal,1956427,Male,Water Polo,Men,SRB
+2367,2024-08-11,Gold Medal,1956432,Male,Water Polo,Men,SRB
+2368,2024-08-11,Gold Medal,1956440,Male,Water Polo,Men,SRB
+2369,2024-08-11,Gold Medal,1956466,Male,Water Polo,Men,SRB
+2370,2024-08-11,Gold Medal,1956465,Male,Water Polo,Men,SRB
+2371,2024-08-11,Gold Medal,1956457,Male,Water Polo,Men,SRB
+2372,2024-08-11,Gold Medal,1956438,Male,Water Polo,Men,SRB
+2373,2024-08-11,Gold Medal,1956448,Male,Water Polo,Men,SRB
+2374,2024-08-11,Silver Medal,1915766,Male,Water Polo,Men,CRO
+2375,2024-08-11,Silver Medal,1915768,Male,Water Polo,Men,CRO
+2376,2024-08-11,Silver Medal,1915778,Male,Water Polo,Men,CRO
+2377,2024-08-11,Silver Medal,1915781,Male,Water Polo,Men,CRO
+2378,2024-08-11,Silver Medal,1915784,Male,Water Polo,Men,CRO
+2379,2024-08-11,Silver Medal,1915769,Male,Water Polo,Men,CRO
+2380,2024-08-11,Silver Medal,1915792,Male,Water Polo,Men,CRO
+2381,2024-08-11,Silver Medal,1915791,Male,Water Polo,Men,CRO
+2382,2024-08-11,Silver Medal,1915802,Male,Water Polo,Men,CRO
+2383,2024-08-11,Silver Medal,1915790,Male,Water Polo,Men,CRO
+2384,2024-08-11,Silver Medal,1915801,Male,Water Polo,Men,CRO
+2385,2024-08-11,Silver Medal,1915782,Male,Water Polo,Men,CRO
+2386,2024-08-11,Silver Medal,1915793,Male,Water Polo,Men,CRO
+2387,2024-08-11,Bronze Medal,1908370,Male,Water Polo,Men,USA
+2388,2024-08-11,Bronze Medal,1908360,Male,Water Polo,Men,USA
+2389,2024-08-11,Bronze Medal,1908369,Male,Water Polo,Men,USA
+2390,2024-08-11,Bronze Medal,1908365,Male,Water Polo,Men,USA
+2391,2024-08-11,Bronze Medal,1908353,Male,Water Polo,Men,USA
+2392,2024-08-11,Bronze Medal,1908352,Male,Water Polo,Men,USA
+2393,2024-08-11,Bronze Medal,1908357,Male,Water Polo,Men,USA
+2394,2024-08-11,Bronze Medal,1908371,Male,Water Polo,Men,USA
+2395,2024-08-11,Bronze Medal,1908350,Male,Water Polo,Men,USA
+2396,2024-08-11,Bronze Medal,1908354,Male,Water Polo,Men,USA
+2397,2024-08-11,Bronze Medal,1908355,Male,Water Polo,Men,USA
+2398,2024-08-11,Bronze Medal,1908361,Male,Water Polo,Men,USA
+2399,2024-08-11,Bronze Medal,1908359,Male,Water Polo,Men,USA
+2400,2024-08-10,Gold Medal,1927515,Female,Rhythmic Gymnastics,Group All-Around,CHN
+2401,2024-08-10,Gold Medal,1927516,Female,Rhythmic Gymnastics,Group All-Around,CHN
+2402,2024-08-10,Gold Medal,1927517,Female,Rhythmic Gymnastics,Group All-Around,CHN
+2403,2024-08-10,Gold Medal,1927518,Female,Rhythmic Gymnastics,Group All-Around,CHN
+2404,2024-08-10,Gold Medal,1927519,Female,Rhythmic Gymnastics,Group All-Around,CHN
+2405,2024-08-10,Silver Medal,1908226,Female,Rhythmic Gymnastics,Group All-Around,ISR
+2406,2024-08-10,Silver Medal,1908240,Female,Rhythmic Gymnastics,Group All-Around,ISR
+2407,2024-08-10,Silver Medal,1908233,Female,Rhythmic Gymnastics,Group All-Around,ISR
+2408,2024-08-10,Silver Medal,1908235,Female,Rhythmic Gymnastics,Group All-Around,ISR
+2409,2024-08-10,Silver Medal,1908230,Female,Rhythmic Gymnastics,Group All-Around,ISR
+2410,2024-08-10,Bronze Medal,1923700,Female,Rhythmic Gymnastics,Group All-Around,ITA
+2411,2024-08-10,Bronze Medal,1923701,Female,Rhythmic Gymnastics,Group All-Around,ITA
+2412,2024-08-10,Bronze Medal,1923699,Female,Rhythmic Gymnastics,Group All-Around,ITA
+2413,2024-08-10,Bronze Medal,1923703,Female,Rhythmic Gymnastics,Group All-Around,ITA
+2414,2024-08-10,Bronze Medal,1923704,Female,Rhythmic Gymnastics,Group All-Around,ITA
