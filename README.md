@@ -1,0 +1,1 @@
+This project examines key aspects of the 2024 Olympic Games, including events, athletes, venues, teams, and medal outcomes. It provides structured data on participants, schedules, sports, and countries, offering an organised overview of one of the world’s most significant sporting events
